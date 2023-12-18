@@ -1,4 +1,4 @@
-<span style="color:#4f3e11"><player></span> means that it's a required argument while <span style="color:#0e5c18">[player]</span> means that it's an optional one.
+<player> means that it's a required argument while [player] means that it's an optional one. 
 
 {| class="wikitable"
 |-
