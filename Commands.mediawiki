@@ -28,21 +28,21 @@
 |-
 | /class customize || player || Opens an in-game editor for customizing all of the plugin's GUIs with options for pages, dimensions, positioning, which icons to include, etc.</br>Use tools.yml to create extra items for GUIs.
 |-
-| /class exp <span style="color:#0e5c18">[player]</code> <code><amount></code> || player/console || Gives experience to yourself or a specified player
+| /class exp <code>[player]</code> <code><amount></code> || player/console || Gives experience to yourself or a specified player
 |-
-| /class info <span style="color:#0e5c18">[player]</code> || player/console || Displays class information about yourself or a specified player
+| /class info <code>[player]</code> || player/console || Displays class information about yourself or a specified player
 |-
-| /class level <span style="color:#0e5c18">[player]</code> <code><amount></code> || player/console || Gives levels to yourself or a specified player
+| /class level <code>[player]</code> <code><amount></code> || player/console || Gives levels to yourself or a specified player
 |-
-| /class list <span style="color:#0e5c18">[player]</code> || player/console || Provides a list of the player's accounts along with what their main class and level is
+| /class list <code>[player]</code> || player/console || Provides a list of the player's accounts along with what their main class and level is
 |-
 | /class lore <code><lore></code> || player/console || Adds a line of lore to the held item (mostly for testing purposes)
 |-
-| /class mana <span style="color:#0e5c18">[player]</code> <code><amount></code> || player/console || Gives yourself or a specified player mana that cannot exceed their max amount
+| /class mana <code>[player]</code> <code><amount></code> || player/console || Gives yourself or a specified player mana that cannot exceed their max amount
 |-
 | /class options || player || Displays the available classes that the player can turn into
 |-
-| /class points <span style="color:#0e5c18">[player]</code> <code><amount></code> || player/console || Gives a player skill points for all classes that accept command points
+| /class points <code>[player]</code> <code><amount></code> || player/console || Gives a player skill points for all classes that accept command points
 |-
 | /class profess <code><class></code> || player || Changes the player's class to the specified one unless they are not able to do so at the time
 |-
@@ -62,13 +62,13 @@
 |-
 | /class forceaccount <code><player></code> <code><accountId></code> || console || Sets the active account for a specified player
 |-
-| /class forceattr <code><player></code> <span style="color:#0e5c18">[attr]</code> <span style="color:#0e5c18">[amount]</code> || console || Resets all attributes for a specified player</br>Resets a specific attribute for a player if an attribute is specified</br>Gives a player attribute points if an attribute and an amount is specified
+| /class forceattr <code><player></code> <code>[attr]</code> <code>[amount]</code> || console || Resets all attributes for a specified player</br>Resets a specific attribute for a player if an attribute is specified</br>Gives a player attribute points if an attribute and an amount is specified
 |-
-| /class forcecast <code><player></code> <code><skill></code> <span style="color:#0e5c18">[level]</code> || console || Causes a player to cast a skill, ignoring any requirements to do so
+| /class forcecast <code><player></code> <code><skill></code> <code>[level]</code> || console || Causes a player to cast a skill, ignoring any requirements to do so
 |-
 | /class forceprofess <code><player></code> <code><class></code> || console || Forces a player to try to profess as the specified class
 |-
-| /class forcereset <code><player></code> <span style="color:#0e5c18">[accountId]</code> || console || Forces a player to reset all of their progress on their current or specified account
+| /class forcereset <code><player></code> <code>[accountId]</code> || console || Forces a player to reset all of their progress on their current or specified account
 |-
 | /class forceskill <code><player></code> <code><up/down/reset></code> <code><skill></code> || console || "up" causes the skill to be upgraded</br>"down" causes the skill to be downgraded</br>"reset" causes the skill to be fully refunded
 |}
