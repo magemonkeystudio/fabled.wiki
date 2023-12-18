@@ -1,4 +1,4 @@
-<player> means that it's a required argument while [player] means that it's an optional one.
+<code><player></code> means that it's a required argument while [player] means that it's an optional one.
 
 {| class="wikitable"
 |-
