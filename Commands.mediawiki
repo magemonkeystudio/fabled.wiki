@@ -18,7 +18,7 @@
 |-
 | /class cast <code><skill></code> || player || Causes the player to cast the skill if all conditions are met
 |-
-| /class mobcast <mob.uuid> <skill> || console || When using plugins like MythicMobs you can use this command to let the mob cast Proskillapi skills.
+| /class mobcast <mob.uuid> <code><skill></code> || console || When using plugins like MythicMobs you can use this command to let the mob cast Proskillapi skills.
 |-
 | /class changeclass <code><player></code> <code><group></code> <code><class></code> || player || Changes the class of a player within the specified group to the target class. Levels remain the same.
 |-
