@@ -2,11 +2,14 @@
 
 # Commands & Permissions
 ***
-Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
-* /hd 
-* Everyone has access to this command.  
+Main command of the plugin. 
+`skillapi.basic` is the base permission for any player using the API.
+This grants access to professing into classes, unlocking skills, and using them.
+Without this, a player cannot use the features of the API. This is given to everyone by default. 
+* /class 
+* skillapi.basic  
 ***
 Shows the main commands of the plugin, hovering on the commands will show help for each one.  
-* /hd help  
+* /class help
 * holographicdisplays.help  
 ***
