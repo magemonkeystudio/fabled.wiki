@@ -4,8 +4,12 @@
 * [[DefaultConfigs|Default Configs]]
 * [[Database|Database]]
 * [[Installation|Installation]]
-* [[Placeholders|Placeholders]]
 * [[SupportedPlugins|Supported Plugins]]
+
+== Placeholders ==
+* [[DefaultPlaceholders|DefaultPlaceholders]]
+* [[DefaultPlaceholders|DefaultPlaceholders]]
+* [[DefaultPlaceholders|DefaultPlaceholders]]
 
 == Features ==
 * [[Attributes|Attributes]]
