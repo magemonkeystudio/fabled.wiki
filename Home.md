@@ -1,4 +1,4 @@
-== General ==
+# General
 * [[Commands|Commands]]
 * [[Permissions|Permissions]]
 * [[DefaultConfigs|Default Configs]]
@@ -6,12 +6,12 @@
 * [[Installation|Installation]]
 * [[SupportedPlugins|Supported Plugins]]
 
-== Placeholders ==
+# Placeholders
 * [[DefaultPlaceholders|DefaultPlaceholders]]
 * [[DefaultPlaceholders|DefaultPlaceholders]]
 * [[DefaultPlaceholders|DefaultPlaceholders]]
 
-== Features ==
+# Features
 * [[Attributes|Attributes]]
 * [[Classes|Classes]]
 * [[ChatPrefixes|Chat Prefixes]]
