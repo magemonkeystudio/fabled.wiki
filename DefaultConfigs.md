@@ -1,3 +1,4 @@
+== General Configs ==
 * [[config.yml|config.yml]]
 * [[attributes.yml|attributes.yml]]
 * [[commands.yml|commands.yml]]
