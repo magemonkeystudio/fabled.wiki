@@ -6,6 +6,7 @@
 * [[groups.yml|groups.yml]]
 * [[gui.yml|gui.yml]]
 * [[language.yml|language.yml]]
+* [[levels.yml|levels.yml]]
 * [[tool.yml|tool.yml]]
 * [[tool-config.yml|tool-config.yml]]
 * [[worldGuard.yml|worldGuard.yml]]
