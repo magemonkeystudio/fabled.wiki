@@ -7,9 +7,9 @@
 * [[SupportedPlugins|Supported Plugins]]
 
 # Placeholders
-* [[DefaultPlaceholders|DefaultPlaceholders]]
-* [[DefaultPlaceholders|DefaultPlaceholders]]
-* [[DefaultPlaceholders|DefaultPlaceholders]]
+* [[DefaultPlaceholders|Default Placeholders]]
+* [[DefaultPlaceholders|Default Placeholders]]
+* [[DefaultPlaceholders|Default Placeholders]]
 
 # Features
 * [[Attributes|Attributes]]
