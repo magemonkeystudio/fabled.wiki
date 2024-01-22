@@ -10,25 +10,25 @@ You can download the required core plugin [here](https://www.spigotmc.org/resour
 The following plugins are supported by ProSkillAPI
 
 ### ProRPGItems
-Adds an attribute stat for modifying damage and defense with ProSkillAPI's attribute system. You need ProRPGItems for this feature.
+Adds an [attribute](attribute) stat for modifying damage and defense with ProSkillAPI's [attribute](attribute) system. You need ProRPGItems for this feature.
 | stat | description |
 | :---: | :---: |
 | `rpgitems-<damage>` | Replace `<damage>` with the damage from ProRPGItems |
 | `rpgitems-<defense>` | Replace `<defense>` with the defense from ProRPGItems |
 
 ### ProSkillAPI Parties
-ProSkillAPI Parties is an addon plugin for ProSkillAPI. Allow your players to create parties that share experience and loot drops. There are also several [placeholders](placeholders) available.
+ProSkillAPI Parties is an addon plugin for ProSkillAPI. Allow your players to create parties that share [experience](experience) and loot drops. There are also several [placeholders](placeholders) available for ProSkillAPI Parties.
 
 ### Vault
-Skills can set permissions. You'll need [vault]() in order for this to work with your permissions plugin.
+[Skills](skills) can set permissions.
 
 ### Lib's Disguises
-You can create a wolf summon skill that can be disguised using the Libs Disguises plugin.
+You can create a wolf summon [skill](skills) that can be disguised using the Libs Disguises plugin.
 
 ### Mythic Mobs 
-Mythic Mobs is supported with giving experience in Mythic Mob's skills and the ability to cast ProSkillAPI skills with Mythic Mob's skills.
+Mythic Mobs is supported with giving [experience](experience) in Mythic Mob's skills and the ability to cast ProSkillAPI [skills](skills) with Mythic Mob's skills.
 
-The following is an example mythicmob skill that would give 10 class experience when the mob dies.
+The following is an example mythicmob skill that would give the [group](groups) 10 [experience](experience) when the mob dies.
 ```
   Skills:
   - command{c="class exp %player% 10"} @trigger ~onDeath
