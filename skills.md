@@ -1,4 +1,4 @@
-Skills are like spells in other RPG and MMORPG games. There are literally millions of possibilities when creating skills.
+Skills are like spells in other RPG and MMORPG games. There are literally millions of possibilities when creating skills. Components are made up of triggers, targeters, conditions, and mechanics.
 ## Components
 Skills are created using components in the [dynamic editor](https://promcteam.github.io/proskillapi/).
 ### Triggers
