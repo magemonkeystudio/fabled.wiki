@@ -35,12 +35,12 @@ The following is an example mythicmob skill that would give 10 class experience 
 </pre>
 
 The following is an example mythicmob skill that allows mythic mob's to cast ProSkillAPI skills.
-<pre>
+```
   #The only thing you need to do is change "skillname" to the name of your skill.
   #With this skill the mythic mob would cast the skill every 100 ticks.
   Skills:
-  `- command{c="class mobcast <mob.uuid> skillname"} @Target ~onTimer:100`
-</pre>
+  - command{c="class mobcast <mob.uuid> skillname"} @Target ~onTimer:100
+```
 ### Beton Quest
 ### Quests
 ### Citizens
