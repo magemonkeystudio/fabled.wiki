@@ -3,8 +3,8 @@ Skills are like spells in other RPG and MMORPG games. There are literally millio
 Skills are created using components in the [dynamic editor](https://promcteam.github.io/proskillapi/). Components are made up of triggers, targeters, conditions, and mechanics.
 ### Triggers
 Triggers are how skills are activated. Every skill needs a trigger.
-### Targeters
-Targeters tells the skill what it's going to target.
+### Targets
+Targets tells the skill what it's going to target.
 ### Conditions
 Conditions are like requirements before something can happen. If the condition is met, then the children of the condition will execute.
 ### Mechanics
