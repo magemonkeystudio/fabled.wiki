@@ -1,1 +1,0 @@
-The GUI is not a file that you edit directly. It's created when you add skills and groups to the GUI menu using /class customize
