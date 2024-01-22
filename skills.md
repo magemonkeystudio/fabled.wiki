@@ -9,14 +9,14 @@ Conditions are like requirements before something can happen. If the condition i
 ### Mechanics
 Mechanics control what is going to happen in your skill.
 
-
 ## Casting Modes
 The custom mode is set in the config.yml. Only 1 casting mode can be active at a time.
+### Combos
 ### Item
 ### Bars
 ### Combat
 ### Action Bar
-The item swap key (F by default) activates this casting mode. Skills are assigned to the hotbar slots using the command `/class skills`.
+The action bar casting mode allows you to cast skills from the action bar. Before you can start casting skills need to be loaded. You load your skills by typing the command, `/class skills` into the chat.
 ### Title
 ### Subtitle
 ### Chat
