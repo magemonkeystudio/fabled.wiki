@@ -67,3 +67,16 @@ ProSkillAPI adds a module for the Quests plugin that allows quests to require or
 | repair | Opens Repair module GUI.  |
 | sell | Opens Sell module GUI. |
 ## For Developers
+If you wish to use ProSkillAPI as a dependency in your projects, ProSkillAPI is available through Maven Central or snapshots through Sonatype.
+```
+<repository>
+    <id>sonatype</id>
+    <url>https://s01.oss.sonatype.org/content/repositories/snapshots</url>
+</repository>
+...
+<dependency>
+    <groupId>com.promcteam</groupId>
+    <artifactId>proskillapi</artifactId>
+    <version>1.3.0-R0.1-SNAPSHOT</version>
+</dependency>
+```
