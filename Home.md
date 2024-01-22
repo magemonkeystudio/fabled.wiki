@@ -56,5 +56,14 @@ ProSkillAPI adds a module for the Quests plugin that allows quests to require or
 | Class Level Requirement | This provides Quests with a requirement option that requires a player to be a certain class level.   |
 | Class Requirement | This provides Quests with a requirement option that requires a player to be a certain class or a profession of that class. Multiple classes are also supported by separating them with commas (e.g. Warrior,Wizard,Mage) |
 ### Citizens
-
+| Trait | Description |
+| :---: | :---: |
+| essences-merchant | Opens Essences Merchant Socketing GUI. |
+| gems-merchant | Opens Gems Merchant Socketing GUI. |
+| runes-merchant | Opens Runes Merchant Socketing GUI.  |
+| dismantle | Opens Dismantle module GUI.  |
+| extractor | Opens Extractor module GUI. |
+| magicdust | Opens Magic Dust module GUI. |
+| repair | Opens Repair module GUI.  |
+| sell | Opens Sell module GUI. |
 ## For Developers
