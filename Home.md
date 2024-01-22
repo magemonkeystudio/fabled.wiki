@@ -29,8 +29,10 @@ You can create a wolf summon skill that can be disguised using the [Libs Disguis
 Mythic Mobs is supported with giving experience in Mythic Mob's skills and the ability to cast ProSkillAPI skills with Mythic Mob's skills.
 
 The following is an example mythicmob skill that would give 10 class experience when the mob dies.
-`  Skills:
-  - command{c="class exp %player% 10"} @trigger ~onDeath`
+<pre>
+  Skills:
+  - command{c="class exp %player% 10"} @trigger ~onDeath
+</pre>
 
 ### Beton Quest
 ### Quests
