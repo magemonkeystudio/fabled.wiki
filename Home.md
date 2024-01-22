@@ -7,8 +7,8 @@ The following plugins are supported by ProSkillAPI
 Adds an attribute stat for modifying damage and defense with ProSkillAPI's attribute system.
 | stat | description |
 | :---: | :---: |
-| rpgitems-<damage> | Replace <damage> with the damage from ProRPGItems |
-| rpgitems-<defense> | Replace <defense> with the defense from ProRPGItems |
+| `rpgitems-<damage>` | Replace <damage> with the damage from ProRPGItems |
+| `rpgitems-<defense>` | Replace <defense> with the defense from ProRPGItems |
 
 ### ProSkillAPI Parties
 ### Vault
