@@ -39,7 +39,7 @@ The following is an example mythicmob skill that allows mythic mob's to cast Pro
   #The only thing you need to do is change "skillname" to the name of your skill.
   #With this skill the mythic mob would cast the skill every 100 ticks.
   Skills:
-  - command{c="class mobcast <mob.uuid> skillname"} @Target ~onTimer:100
+  `- command{c="class mobcast <mob.uuid> skillname"} @Target ~onTimer:100`
 </pre>
 ### Beton Quest
 ### Quests
