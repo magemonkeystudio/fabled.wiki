@@ -6,6 +6,9 @@ You can visit the ProSkillAPI plugin page [here](https://www.spigotmc.org/resour
 ## Required Dependency
 You can download the required core plugin [here](https://www.spigotmc.org/resources/promccore.93608/).
 
+## Dynamic Editor
+[Groups](groups) and [skills](skills) can be created with the [dynamic editor](https://promcteam.github.io/proskillapi/).
+
 ## Supported Plugins
 The following plugins are supported by ProSkillAPI
 
