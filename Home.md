@@ -17,6 +17,8 @@ Adds an attribute stat for modifying damage and defense with ProSkillAPI's attri
 | `rpgitems-<defense>` | Replace `<defense>` with the defense from ProRPGItems |
 
 ### ProSkillAPI Parties
+ProSkillAPI Parties is an addon plugin for ProSkillAPI. Allow your players to create parties that share experience and loot drops. You can download our ProSkillAPI parties [here](). There are also several [placeholders](placeholders) available.
+
 ### Vault
 ### Lib's Disguises
 ### Mythic Mobs
