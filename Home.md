@@ -59,6 +59,7 @@ ProSkillAPI adds a module for the Quests plugin that allows quests to require or
 | Class Level Requirement | This provides Quests with a requirement option that requires a player to be a certain class level.   |
 | Class Requirement | This provides Quests with a requirement option that requires a player to be a certain class or a profession of that class. Multiple classes are also supported by separating them with commas (e.g. Warrior,Wizard,Mage) |
 ### Citizens
+You can create citizens with the following traits.
 | Trait | Description |
 | :---: | :---: |
 | essences-merchant | Opens Essences Merchant Socketing GUI. |
