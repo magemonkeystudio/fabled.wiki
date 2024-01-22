@@ -51,6 +51,10 @@ ProSkillAPI adds a module for the Quests plugin that allows quests to require or
 | Experience | This provides Quests with a reward option that gives a player class experience for PROSKILLAPI  |
 | Classs | This provides Quests with a reward option that sets the class of a player, allowing for quests that can progress a player through their class progression.  |
 #### Requirements
+| Reward Type | Description |
+| :---: | :---: |
+| Class Level Requirement | This provides Quests with a requirement option that requires a player to be a certain class level.   |
+| Class Requirement | This provides Quests with a requirement option that requires a player to be a certain class or a profession of that class. Multiple classes are also supported by separating them with commas (e.g. Warrior,Wizard,Mage) |
 ### Citizens
 
 ## For Developers
