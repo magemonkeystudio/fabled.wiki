@@ -1,0 +1,1 @@
+Groups are defined in `/plugins/proskillapi/groups.yml`
