@@ -45,12 +45,12 @@ The following is an example mythicmob skill that allows mythic mob's to cast Pro
 Beton Quests provides built-in options for use with PROSKILLAPI.
 ### Quests
 ProSkillAPI adds a module for the Quests plugin that allows quests to require or reward players for participating in quests.
-####Rewards
+#### Rewards
 | Reward Type | Description |
 | :---: | :---: |
 | Experience | This provides Quests with a reward option that gives a player class experience for PROSKILLAPI  |
 | Classs | This provides Quests with a reward option that sets the class of a player, allowing for quests that can progress a player through their class progression.  |
-####Requirements
+#### Requirements
 ### Citizens
 
 ## For Developers
