@@ -2,6 +2,7 @@ Placeholders allow you to display information about our plugin in lore and menus
 ## Default Placeholders
 * These placeholders are for the players current/default group.
 * These placeholders start with `%sapi_default_<variable>%`
+
 | PLACEHOLDER | DESCRIPTION |
 |---|---|
 | %sapi_default_currentlevel% | The players current level. |
@@ -31,6 +32,7 @@ Placeholders allow you to display information about our plugin in lore and menus
 ## Player Placeholders
 * These placeholders only work of the player has data in the chosen group.
 * These placeholders start with `%sapi_player_<groupname>_<variable>%`
+
 | PLACEHOLDER                                         | DESCRIPTION                                                 |
 |-----------------------------------------------------|-------------------------------------------------------------|
 | %sapi_player_<groupname>_attribute:<attributename>% | How many points the player has in that attribute.           |
@@ -53,6 +55,7 @@ Placeholders allow you to display information about our plugin in lore and menus
 ## Group Placeholders
 * These placeholders display information about a group. (the player does not have to be in that group to view)
 * These placeholders start with `%sapi_group_<groupname>_<variable>%`
+
 | PLACEHOLDER                                    | DESCRIPTION                                                               |
 |------------------------------------------------|---------------------------------------------------------------------------|
 | %sapi_group_<groupname>_basehealth%            | The health at level 1 of this group.                                      |
@@ -89,6 +92,7 @@ After mana and health for teammates can be obtained from ProSkillAPI's placehold
 ```
 ### Global Placeholders
 These placeholders display information about a party when using the ProSkillAPIParties plugin.
+
 | PLACEHOLDER                     | DESCRIPTION                                                     |
 |---------------------------------|-----------------------------------------------------------------|
 | %sapiparty_max_size%            | Displays the max party size.                                    |
@@ -99,6 +103,7 @@ These placeholders display information about a party when using the ProSkillAPIP
 | %sapiparty_item_share_radius%   | Displays the share radius for item distribution.                |
 ### Placeholders for players in a party
 These placeholders display information about a party when using the ProSkillAPIParties plugin.
+
 | PLACEHOLDER             | DESCRIPTION                                              |
 |-------------------------|----------------------------------------------------------|
 | %sapiparty_leader_name% | Displays the leader of the party.                        |
@@ -109,6 +114,7 @@ These placeholders display information about a party when using the ProSkillAPIP
 
 ## Editor Placeholders
 These placeholders can be used in the [Dynamic Editor](https://promcteam.github.io/proskillapi/).
+
 | Placeholder     | Description                                                          |
 |-----------------|----------------------------------------------------------------------|
 | {attr:cooldown} | Displays the cooldown for the skill before it can be cast again      |
