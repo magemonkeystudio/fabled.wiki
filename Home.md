@@ -7,16 +7,16 @@ ProSkillAPI is a Minecraft RPG plugin that adds the ability to enhance your serv
 * [MySQL Database](mysql-database)
 
 ## Features
-[Attributes](attributes)
-[Experience](experience)
-[Items](items)
-[Leveling](leveling)
-[Particle Coloring](particle-coloring)
-[Groups](groups) (A class, a race, etc is just a group!)
-[Scoreboard](scoreboard)
-[Skills](skills)
-[Skill Casting](skill-casting)
-[Visual Skill Trees](visual-skill-trees)
+* [Attributes](attributes)
+* [Experience](experience)
+* [Items](items)
+* [Leveling](leveling)
+* [Particle Coloring](particle-coloring)
+* [Groups](groups) (A class, a race, etc is just a group!)
+* [Scoreboard](scoreboard)
+* [Skills](skills)
+* [Skill Casting](skill-casting)
+* [Visual Skill Trees](visual-skill-trees)
 
 ## Plugin Page
 You can visit the ProSkillAPI plugin page [here](https://www.spigotmc.org/resources/prorpgitems-most-powerful-custom-items-generator-gems-repair-drops-sets-and-more.99713/).
