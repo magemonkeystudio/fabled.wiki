@@ -5,7 +5,7 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 | :---: | :---: |
 | Name: | This is the name of the command. All commands start with `/class`, however you can also change `/class` to something else in this file.
 | Description | Short description of the command. This is also shown in `/class help` where applicable. |
-| args | This is a placeholder and can be changed' |
+| args | This is a placeholder and can be changed. |
 | Sender | This determines if a command can be sent by player, player only, anyone or console only' |
 | Enabled | Setting this to false would disable this command. |
 | Cooldown | This would set a cooldown in seconds for this command before it can be used again by the same player. |
