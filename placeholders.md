@@ -2,31 +2,32 @@ Placeholders allow you to display information about our plugin in lore and menus
 ## Default Placeholders
 * These placeholders are for the players current/default group.
 * These placeholders start with `%sapi_default_<variable>%`
-| PLACEHOLDER                                                        | DESCRIPTION                                            |
-|--------------------------------------------------------------------|--------------------------------------------------------|
-| %sapi_default_currentlevel%                                        | The players current level.                             |
-| %sapi_default_maxlevel%                                            | The players max level.                                 |
-| %sapi_default_currentmaxmana%                                      | The players maximum mana.                              |
-| %sapi_default_scurrentmaxmana%                                     | The players maximum mana formatted.                    |
-| %sapi_default_currentmana%                                         | The players available mana.                            |
-| %sapi_default_scurrentmana%                                        | The players available mana formatted.                  |
-| %sapi_default_currentmaxhealth%                                    | The players maximum health.                            |
-| %sapi_default_scurrentmaxhealth%                                   | The players maximum health formatted.                  |
-| %sapi_default_currenthealth%                                       | The players available health.                          |
-| %sapi_default_scurrenthealth%                                      | The players available health formatted.                |
-| %sapi_default_currentmananame%                                     | The players current groups mana name.                  |
-| %sapi_default_scurrentmananame%                                    | The players current groups mana name formatted.        |
-| %sapi_default_currentgroupname%                                    | The players current group name.                        |
+| PLACEHOLDER | DESCRIPTION |
+|---|---|
+| %sapi_default_currentlevel% | The players current level. |
+| %sapi_default_maxlevel% | The players max level. |
+| %sapi_default_currentmaxmana% | The players maximum mana. |
+| %sapi_default_scurrentmaxmana% | The players maximum mana formatted. |
+| %sapi_default_currentmana% | The players available mana. |
+| %sapi_default_scurrentmana% | The players available mana formatted. |
+| %sapi_default_currentmaxhealth% | The players maximum health. |
+| %sapi_default_scurrentmaxhealth% | The players maximum health formatted. |
+| %sapi_default_currenthealth% | The players available health. |
+| %sapi_default_scurrenthealth% | The players available health formatted. |
+| %sapi_default_currentmananame% | The players current groups mana name. |
+| %sapi_default_scurrentmananame% | The players current groups mana name formatted. |
+| %sapi_default_currentgroupname% | The players current group name. |
 | %sapi_default_currentclassname% II The players current class name. |
-| %sapi_default_currentavailableattributepoints%                     | The players available attribute points.                |
-| %sapi_default_currentprefix%                                       | The players current groups prefix.                     |
-| %sapi_default_scurrentprefix%                                      | The players current groups prefix formatted.           |
-| %sapi_default_currentexp%                                          | The players exp.                                       |
-| %sapi_default_scurrentexp%                                         | The players exp formatted.                             |
-| %sapi_default_currentrequiredexp%                                  | The players required exp for the next level.           |
-| %sapi_default_scurrentrequiredexp%                                 | The players required exp for the next level formatted. |
-| %sapi_default_currentavailableskillpoints%                         | The players available skill points.                    |
-| %sapi_default_skillpoints%                                         | The players max available skill points.                |
+| %sapi_default_currentavailableattributepoints% | The players available attribute points. |
+| %sapi_default_currentprefix% | The players current groups prefix. |
+| %sapi_default_scurrentprefix% | The players current groups prefix formatted. |
+| %sapi_default_currentexp% | The players exp. |
+| %sapi_default_scurrentexp% | The players exp formatted. |
+| %sapi_default_currentrequiredexp% | The players required exp for the next level. |
+| %sapi_default_scurrentrequiredexp% | The players required exp for the next level formatted. |
+| %sapi_default_currentavailableskillpoints% | The players available skill points. |
+| %sapi_default_skillpoints% | The players max available skill points. |
+
 ## Player Placeholders
 * These placeholders only work of the player has data in the chosen group.
 * These placeholders start with `%sapi_player_<groupname>_<variable>%`
