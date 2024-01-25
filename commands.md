@@ -18,8 +18,6 @@ Note about `Sender`
 * **CONSOLE_ONLY**: Can only be executed in the console.
 * **ANYONE**: Can be executed by player or console.
 
-## Commands.yml
-
 ## Player Commands
 
 ## Player & Console Commands
