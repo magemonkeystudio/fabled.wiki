@@ -8,6 +8,7 @@ ProSkillAPI is a Minecraft RPG plugin that adds the ability to enhance your serv
 
 ## Features
 * [Attributes](attributes)
+* [Dynamic Editor](dynamic-editor)
 * [Experience](experience)
 * [Items](items)
 * [Leveling](leveling)
@@ -23,9 +24,6 @@ You can visit the ProSkillAPI plugin page [here](https://www.spigotmc.org/resour
 
 ## Required Dependency
 You can download the required core plugin [here](https://www.spigotmc.org/resources/promccore.93608/).
-
-## Dynamic Editor
-[Groups](groups) and [skills](skills) are created with the [dynamic editor](dynamic-editor).
 
 ## Supported Plugins
 The following plugins are supported by ProSkillAPI
