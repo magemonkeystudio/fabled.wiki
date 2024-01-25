@@ -35,7 +35,7 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 | `/class refund` | PLAYER_ONLY | Refunds all spent skill points for the player |
 | `/class reset` | PLAYER_ONLY | Resets the player's active account data, wiping all their professed classes |
 | `/class skill` | PLAYER_ONLY | Opens the skill tree for the player if available |
-| `/class switch` <span style="color:#4f3e11"><class></span> | player | Changes the active account of the player to be the account with the given class |
+| `/class switch <class>` | PLAYER_ONLY | Changes the active account of the player to be the account with the given class |
 | `/class unbind` | PLAYER_ONLY | Removes any binds on the player's held item |
 | `/class world <world>` | PLAYER_ONLY | Teleports the player to the given world |
 
