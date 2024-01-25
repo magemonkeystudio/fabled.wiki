@@ -40,5 +40,15 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 | `/class world <world>` | PLAYER_ONLY | Teleports the player to the given world |
 
 ## Player & Console Commands
+| Commands | Sender | Description |
+|---|---|---|
+| `/class backup` | ANYONE | Saves all data from SQL database to the local files (requires SQL to be enabled, will fail if using invalid credentials) |
+| `/class exp [player] <amount>` | ANYONE | Gives experience to yourself or a specified player |
+| `/class info [player]` | ANYONE | Displays class information about yourself or a specified player |
+| `/class level [player] <amount></span>` | ANYONE | Gives levels to yourself or a specified player |
+| `/class list [player]` | ANYONE | Provides a list of the player's accounts along with what their main class and level is |
+| `/class lore <lore>` | ANYONE | Adds a line of lore to the held item (mostly for testing purposes) |
+| `/class mana [player] <amount>` | ANYONE | Gives yourself or a specified player mana that cannot exceed their max amount |
+| `/class points [player] <amount>` | ANYONE | Gives a player skill points for all classes that accept command points |
 
 ## Console Only Commands
