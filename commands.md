@@ -52,3 +52,12 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 | `/class points [player] <amount>` | ANYONE | Gives a player skill points for all classes that accept command points |
 
 ## Console Only Commands
+| COMMANDS | USER | DESCRIPTION |
+|---|---|---|
+| `/class mobcast <mob.uuid> <skill>` | CONSOLE_ONLY | When using plugins like MythicMobs you can use this command to let the mob cast Proskillapi skills. |
+| `/class forceaccount <player> <accountId>` | CONSOLE_ONLY | Sets the active account for a specified player |
+| `/class forceattr <player> [attr] [amount]` | CONSOLE_ONLY | Resets all attributes for a specified player</br>Resets a specific attribute for a player if an attribute is specified</br>Gives a player attribute points if an attribute and an amount is specified |
+| `/class forcecast <player> <skill> [level]` | CONSOLE_ONLY | Causes a player to cast a skill, ignoring any requirements to do so |
+| `/class forceprofess <player> <class>` | CONSOLE_ONLY | Forces a player to try to profess as the specified class |
+| `/class forcereset <player> [accountId]` | CONSOLE_ONLY | Forces a player to reset all of their progress on their current or specified account |
+| `/class forceskill <player> <up/down/reset> <skill>` | CONSOLE_ONLY | "up" causes the skill to be upgraded</br>"down" causes the skill to be downgraded</br>"reset" causes the skill to be fully refunded |
