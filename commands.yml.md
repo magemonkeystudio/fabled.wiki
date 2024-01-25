@@ -10,3 +10,9 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 | Enabled | Setting this to false would disable this command. |
 | Cooldown | This would set a cooldown in seconds for this command before it can be used again by the same player. |
 | Messages | These are the messages shown in chat. Not all commands have messages, however you can alter the messages that are available. |
+
+Note about `Sender`
+* **PLAYER**
+* **PLAYER_ONLY**: Can only be executed by the player.
+* **CONSOLE_ONLY**: Can only be executed in the console.
+* **ANYONE**
