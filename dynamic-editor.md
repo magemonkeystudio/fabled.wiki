@@ -1,0 +1,1 @@
+Groups and skills are created using the dynamic editor. You can get to the Dynamic Editor by clicking [here](https://promcteam.github.io/proskillapi/).
