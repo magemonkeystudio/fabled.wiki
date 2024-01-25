@@ -18,7 +18,10 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 * **CONSOLE_ONLY**: Can only be executed in the console.
 * **ANYONE**: Can be executed by player or console.
 
-## Player Commands
+## Player Only Commands
+| Commands | Sender | Description
+| :---: | :---: |
+| /class acc <accountId> | PLAYER_ONLY | Changes the current active account for the player  |
 
 ## Player & Console Commands
 
