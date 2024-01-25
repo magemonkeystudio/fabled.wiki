@@ -31,3 +31,15 @@ These are from popular plugins.
 * Maximvdw's ActionBar, Featherboard, etc: `{placeholderapi_sap_default_currentlevel}`
 ## Editor Placeholders
 These placeholders can be used in the [Dynamic Editor](https://promcteam.github.io/proskillapi/).
+| Placeholder     | Description                                                          |
+|-----------------|----------------------------------------------------------------------|
+| {attr:cooldown} | Displays the cooldown for the skill before it can be cast again      |
+| {attr:mana}     | Displays the required amount of mana points needed to cast the skill |
+| {attr:cost}     | Displays the current amount of skill points allocated to the skill   |
+| {req:cost}      | Displays the required skill point cost to level up the skill         |
+| {attr:level}    | Displays the current level of the skill                              |
+| {req:level}     | Displays the required level for the skill                            |
+| {level}/{max}   | Displays the skills level and max level                              |
+| {type}          | Displays the "Type" from the skill details page                      |
+| {name}          | Displays the "Name" from the skill details page                      |
+| {skill_points}  | Displays the players available skill points                          |
