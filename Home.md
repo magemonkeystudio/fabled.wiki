@@ -16,8 +16,8 @@ The following plugins are supported by ProSkillAPI
 Adds an [attribute](attribute) stat for modifying damage and defense with ProSkillAPI's [attribute](attribute) system. You need ProRPGItems for this feature.
 | stat | description |
 | :---: | :---: |
-| `rpgitems-<damage>` | Replace `<damage>` with the damage from ProRPGItems |
-| `rpgitems-<defense>` | Replace `<defense>` with the defense from ProRPGItems |
+| `rpgdamage-amount` | Replace `<damage>` with the damage from ProRPGItems |
+| `rpgdefense-amount` | Replace `<defense>` with the defense from ProRPGItems |
 
 ### ProSkillAPI Parties
 ProSkillAPI Parties is an addon plugin for ProSkillAPI. Allow your players to create parties that share [experience](experience) and loot drops. There are also several [placeholders](placeholders) available for ProSkillAPI Parties.
