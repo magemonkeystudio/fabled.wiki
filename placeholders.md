@@ -75,6 +75,7 @@ Placeholders allow you to display information about our plugin in lore and menus
 | %sapi_group_<groupname>_requiredexpat:<level>% | The required exp you would need at the chosen level.                      |
 | %sapi_group_<groupname>_children%              | Returns the children of this group as a list. [Human, Orc, Troll]         |
 | %sapi_group_<groupname>_schildren%             | Returns the children of this group as formatted a list. Human, Orc, Troll |
+
 ## ProSkillAPIParties placeholders
 * where <pos> is the index of the player in a party, starting at 1.
 * Allow other players in Placeholders
@@ -105,12 +106,7 @@ These placeholders display information about a party when using the ProSkillAPIP
 | %sapiparty_size%        | Displays the party size.                                 |
 | %sapiparty_name_<pos>%  | Displays the position of the player.                     |
 | %sapiparty_uuid_<pos>%  | Displays the position of the player based on their UUID. |
-## Placeholder Examples
-These are from popular plugins. 
-* VentureChat: `{sap_default_currentlevel}`
-* DeluxChat: `%sap_default_currentlevel%`
-* ChatControlPlus: `{sap_group_human_children}`
-* Maximvdw's ActionBar, Featherboard, etc: `{placeholderapi_sap_default_currentlevel}`
+
 ## Editor Placeholders
 These placeholders can be used in the [Dynamic Editor](https://promcteam.github.io/proskillapi/).
 | Placeholder     | Description                                                          |
