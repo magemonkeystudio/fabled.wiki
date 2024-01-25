@@ -2,6 +2,8 @@
 ## Dynamic Editor
 You can get to the Dynamic Editor homepage [here](https://promcteam.github.io/proskillapi/)
 
+## Classes
+## Skills
 ### Triggers
 Triggers are how skills are activated. Every skill needs a trigger.
 ### Targets
