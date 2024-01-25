@@ -19,6 +19,7 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 * **ANYONE**: Can be executed by player or console.
 
 ## Player Only Commands
+These commands can only be sent by the player.
 | Commands | Sender | Description |
 |---|---|---|
 | `/class acc accountId>` | PLAYER_ONLY | Changes the current active account for the player |
@@ -40,6 +41,7 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 | `/class world <world>` | PLAYER_ONLY | Teleports the player to the given world |
 
 ## Player & Console Commands
+These commands can be sent by the player or by the console.
 | Commands | Sender | Description |
 |---|---|---|
 | `/class backup` | ANYONE | Saves all data from SQL database to the local files (requires SQL to be enabled, will fail if using invalid credentials) |
@@ -52,6 +54,7 @@ Within the commands.yml file located in `/plugins/proskillapi/commands.yml` you 
 | `/class points [player] <amount>` | ANYONE | Gives a player skill points for all classes that accept command points |
 
 ## Console Only Commands
+These commands can only be sent by the console.
 | COMMANDS | USER | DESCRIPTION |
 |---|---|---|
 | `/class mobcast <mob.uuid> <skill>` | CONSOLE_ONLY | When using plugins like MythicMobs you can use this command to let the mob cast Proskillapi skills. |
