@@ -6,6 +6,7 @@ You can get to the Dynamic Editor homepage [here](https://promcteam.github.io/pr
 The dynamic editor displays groups as classes, but technically classes are just groups.
 
 ## Skills
+Skills are made of multiple components called triggers, targets, conditions and mechanics.
 ### Triggers
 Triggers are how skills are activated. Every skill needs a trigger.
 ### Targets
