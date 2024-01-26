@@ -20,7 +20,7 @@ ProSkillAPI is a Minecraft RPG plugin that adds the ability to enhance your serv
 * [Visual Skill Trees](visual-skill-trees)
 
 ## Download ProSkillAPI
-You can visit the ProSkillAPI plugin page [here](https://www.spigotmc.org/resources/prorpgitems-most-powerful-custom-items-generator-gems-repair-drops-sets-and-more.99713/).
+You can download the ProSkillAPI plugin [here](https://www.spigotmc.org/resources/prorpgitems-most-powerful-custom-items-generator-gems-repair-drops-sets-and-more.99713/).
 
 ## Required Dependency
 You can download the required core plugin [here](https://www.spigotmc.org/resources/promccore.93608/).
