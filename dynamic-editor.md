@@ -3,7 +3,7 @@
 You can get to the Dynamic Editor homepage [here](https://promcteam.github.io/proskillapi/)
 
 ## Groups
-The dynamic editor displays groups as classes, but technically classes are just groups.
+The dynamic editor displays [groups](groups) as classes, but technically classes are just [groups](groups).
 
 ## Skills
 Skills are made of multiple components called triggers, targets, conditions and mechanics.
