@@ -14,3 +14,4 @@ The following options are available when creating groups in the dynamic editor:
 | Max Level | This is the max level of the group. If this group can profess to another group the player will need to reach the max level set here before they can profess to the new group. |
 | Parent | This would be the group that turns into this group. If Fighter turns into Barbarian, the Barbarian would have it's parent set to Fighter. |
 | Permission | Can be true or false. If set to true, then the player will need the permission `skillapi.class.<class-name>` in order to have access to to this group.|
+| Exp Sources | Experiences sources determines how the class will receive experience. |
