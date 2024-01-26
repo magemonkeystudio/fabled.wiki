@@ -1,1 +1,1 @@
-Groups are defined in `/plugins/proskillapi/groups.yml`
+Groups are defined in `/plugins/proskillapi/groups.yml` and created in the [dynamic editor](dynamic-editor).
