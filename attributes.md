@@ -14,6 +14,12 @@ Attribute points are defined in the `/plugins/proskillapi/attributes.yml` file u
   attribs-per-level: 1.0
 
 ```
+
+### starting-attributes
+The `starting-attributes` setting defines how many attribute points a new player stats with when they join a [group](groups).
+
+### attribs-per-level
+The `attribs-per-level` is how many attribute points you gain as you [level](levels) up.
 ```
   # whether to use custom attribute point distribution.
   # When enabled, attribute points are given based on custom-attribute-points
@@ -30,10 +36,4 @@ Attribute points are defined in the `/plugins/proskillapi/attributes.yml` file u
     15: 1
     20: 1
 ```
-
-### starting-attributes
-The `starting-attributes` setting defines how many attribute points a new player stats with when they join a [group](groups).
-
-### attribs-per-level
-The `attribs-per-level` is how many attribute points you gain as you [level](levels) up.
 
