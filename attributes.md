@@ -37,7 +37,7 @@ The `attribs-per-level` is how many attribute points you gain as you [level](lev
     20: 1
 ```
 ### Use Custom Attribute Points
-The `use-custom-attribute-points` setting enables or disables the use custom attribute settings. If set to true, then the `custom-points` setting will be enabled.
+The `use-custom-attribute-points` setting enables or disables the use of the custom attribute settings. If set to true, then the `custom-points` setting will be enabled.
 
 ### Custom Points
 The `custom-points` setting allows you to define skill points based on the level of the player. Example: If you set `10:3` at level 10 the player will gain 3 attribute points.
