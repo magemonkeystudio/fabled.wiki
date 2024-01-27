@@ -29,7 +29,7 @@ If true there would only be 1 account per class for the player. **Setting this t
 This is the max account for default players without any account permissions.
 
 ### perm-accounts
-These are the permission nodes used to give your permission groups the ability to have multiple accounts. 
+These are the permission nodes used to give your permission groups the ability to have multiple accounts. You can edit the amount of accounts the player is allowed to have by changing the quantity on the end. Example: If you want your permissions group to have 100 accounts you would create a new permission node `skillapi.account.admin.100` and add it to the list above under `perm-accounts:`
 
 ## Commands
 Players need access to the account command. This is controlled with the command `/class acc <accountID` and is used for switching between accounts. When you switch accounts you will need to profess into a class using the command `/class profess`. Players can see a list of all their accounts using the command `/class list`. When you view your accounts list it will give you the account ID in the list. Use that ID with the `/class acc <accountID` command. 
