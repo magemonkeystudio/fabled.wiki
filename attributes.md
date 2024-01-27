@@ -59,7 +59,7 @@ The `attributes-enabled` setting defines if the attributes feature is enabled or
 | `armor-toughness` | 1.9+ Secondary vanilla damage mitigation  |
 | `attack-speed` | 1.9+ Weapon recharge time  |
 | `cooldown` | Modifies skill cooldowns   |
-| `defense-<type>` | Reduces damage taken from various damage sources.</br>See the [Spigot DamageCause docs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) for supported types.</br>Use lower-case versions of it, such as "defense-block_explosion".   |
+| `defense-<type>` | Reduces damage taken from various damage sources. See the [Spigot DamageCause docs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) for supported types. Use lower-case versions of it, such as "defense-block_explosion".   |
 | `exp` | Increases all [groups](groups) [experience](experience) gained  |
 | `health` | The max health of the player   |
 | `hunger` | Increases how long hunger lasts.</br>This attribute is always based off of a base value of 1.</br>A resulting value of 2 would double how long the hunger bar lasts, for example.   |
@@ -72,8 +72,8 @@ The `attributes-enabled` setting defines if the attributes feature is enabled or
 | `physical-damage` | The amount of damage done by physical (basic or projectile) attacks |
 | `physical-defense` | The amount of damage taken by physical (basic or projectile) attacks   |
 | `skill-damage` | The amount of damage done by skills  |
-| `skill-damage-<classification>` | The amount of damage done by skills with the specified classification, use custom elemental types for <classification>  |
+| `skill-damage-<classification>` | The amount of damage done by skills with the specified classification, use custom elemental types for `<classification>`  |
 | `skill-defense` | The amount of damage taken by skills  |
-| `skill-damage-<classification>` | The amount of damage taken by skills with the specified classification, use custom elemental types for <classification>  |
-| `rpgdamage-<classification>` | If using ProRPGItems this will modify the damage defined in `/plugins/prorpgitems/item_stats/damage.yml`.</br>Replace <classification> with the damage type you defined in ProRPGItems |
-| `rpgdefense-<classification>` | If using ProRPGItems this will modify the damage defined in `/plugins/prorpgitems/item_stats/defense.yml`.</br>Replace <classification> with the defense type you defined in ProRPGItems  |
+| `skill-damage-<classification>` | The amount of damage taken by skills with the specified classification, use custom elemental types for `<classification>`  |
+| `rpgdamage-<classification>` | If using ProRPGItems this will modify the damage defined in `/plugins/prorpgitems/item_stats/damage.yml`. Replace `<classification>` with the damage type you defined in ProRPGItems |
+| `rpgdefense-<classification>` | If using ProRPGItems this will modify the damage defined in `/plugins/prorpgitems/item_stats/defense.yml`. Replace `<classification>` with the defense type you defined in ProRPGItems  |
