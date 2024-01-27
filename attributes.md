@@ -82,3 +82,15 @@ The `<stat>` part is the stat to modify, which can be one of these stats:
 | `skill-damage-<classification>` | The amount of damage taken by skills with the specified classification, use custom elemental types for `<classification>`  |
 | `rpgdamage-<classification>` | If using ProRPGItems this will modify the damage defined in `/plugins/prorpgitems/item_stats/damage.yml`. Replace `<classification>` with the damage type you defined in ProRPGItems |
 | `rpgdefense-<classification>` | If using ProRPGItems this will modify the damage defined in `/plugins/prorpgitems/item_stats/defense.yml`. Replace `<classification>` with the defense type you defined in ProRPGItems  |
+
+## Dynamic Settings
+Attributes can modify the settings for dynamic skills. They are organized by their category (Mechanic, Target, or Condition) and have the following format:
+```
+<componentName>-<valueKey>: '<formula>'
+``` 
+An example which raises damage by 2% per attribute point: 
+```
+Damage-value: 'a*0.02+1*v'
+```
+
+
