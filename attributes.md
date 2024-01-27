@@ -53,6 +53,11 @@ Attributes can be enabled or disabled in the `/plugins/proskillapi/config.yml` f
 The `attributes-enabled` setting defines if the attributes feature is enabled or disabled. If set to true, then attributes will be enabled.
 
 ## Attribute Stats
+Attributes can directly modify the stats below. The format for these is the following:
+```
+<stat>: '<formula>'
+```
+The `<stat>` part is the stat to modify, which can be one of these stats: 
 | Stats | Description |
 | :---: | :---: |
 | `armor` | 1.9+ Vanilla damage mitigation  |
