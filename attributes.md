@@ -83,7 +83,7 @@ The `<stat>` part is the stat to modify, which can be one of these stats:
 | `rpgdamage-<classification>` | If using ProRPGItems this will modify the damage defined in `/plugins/prorpgitems/item_stats/damage.yml`. Replace `<classification>` with the damage type you defined in ProRPGItems |
 | `rpgdefense-<classification>` | If using ProRPGItems this will modify the damage defined in `/plugins/prorpgitems/item_stats/defense.yml`. Replace `<classification>` with the defense type you defined in ProRPGItems  |
 
-## Dynamic Settings
+### Dynamic Settings
 Attributes can modify the settings for dynamic skills. They are organized by their category (Mechanic, Target, or Condition) and have the following format:
 ```
 <componentName>-<valueKey>: '<formula>'
@@ -92,5 +92,28 @@ An example which raises damage by 2% per attribute point:
 ```
 Damage-value: 'a*0.02+1*v'
 ```
-
-
+And another which causes more particle projectiles to be fired out: 
+```
+Particle Projectile-amount: 'a*0.5+v'
+```
+You can add conditions to affect certain samples as well. Here's an example that only changes damage when the component has an Icon Key set to "example": 
+```
+Damage-value: 'a*0.05+1*v:icon-key=example'
+```
+You can add multiple statements as well to target different groups. This example increases damage by 5% if the Icon Key is "example", and 2% for all other skills: 
+```
+Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'
+```
+### Formulas
+See [formulas](formulas) for examples.
+### Formula Examples
+#### Flat Change
+where <num>is the amount to change by per attribute point 
+```
+a*<num>+v
+```
+#### Percentage Change
+where `<num>` is the pertentage as a decimal (e.g. 0.01 for 1%) 
+```
+v(a*<num>+1)
+```
