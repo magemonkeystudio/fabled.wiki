@@ -1,0 +1,19 @@
+## Supported Operations
+The available operations are: 
+* Subtraction ( - )
+* Multiplication ( * )
+* Division ( / )
+* Exponent ( ^ )
+* Log ( _ ) - premium only
+### Available Functions
+| Function | Description | abs(-1 * lvl) |
+| :---: | :---: | :---: |
+| abs(x) | Absolute value  | abs(-1 * lvl) |
+| ceil(x) | Rounds up  | ceil(0.25 * lvl) + 4 |
+| cos(x)| Cosine using degrees  | cos(360 / lvl) |
+| floor(x) | Rounds down | floor(lvl * 2.25 ^ 2) |
+| sqrt(x) | Square root  | root(lvl * 0.3 + 2) |
+| sign(x) | 1 if positive, -1 if negative, 0 if 0 | sign(cos(lvl * 20)) |
+| sin(x) | Sine using degrees  | sin(lvl ^ 2) |
+| sq(x) | Square (x * x)  | sq(lvl) * 2 |
+| tan(x) | Tangent using degrees  | tan(lvl ^ 0.1) |
