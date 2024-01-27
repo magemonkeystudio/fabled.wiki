@@ -41,3 +41,13 @@ The `use-custom-attribute-points` setting enables or disables the use of the cus
 
 ### Custom Points
 The `custom-points` setting allows you to define skill points based on the level of the player. Example: If you set `10:3` at level 10 the player will gain 3 attribute points. You can add more levels or change the default levels that are shown by default.
+
+## Disabling Attributes
+Attributes can be enabled or disabled in the `/plugins/proskillapi/config.yml` file.
+
+```
+  # Whether attributes are enabled
+  attributes-enabled: 'true'
+```
+### Attributes Enabled
+The `attributes-enabled` setting defines if the attributes feature is enabled or disabled. If set to true, then attributes will be enabled.
