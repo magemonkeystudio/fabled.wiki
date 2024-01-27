@@ -17,3 +17,12 @@ The available operations are:
 | sin(x) | Sine using degrees  | sin(lvl ^ 2) |
 | sq(x) | Square (x * x)  | sq(lvl) * 2 |
 | tan(x) | Tangent using degrees  | tan(lvl ^ 0.1) |
+
+## Order of Operations
+PEMADS rules do not apply to these formulas. They are read from left to right other than parenthesis. For an example of operator precedence, the following equations are identical and equate to 0: 
+```
+2-5*4+2(5+1)^2
+```
+```
+((2-5)*4+2(5+1))^2
+```
