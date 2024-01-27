@@ -2,7 +2,6 @@ Attributes give modifiers to stats that players can invest points into. Players 
 
 ## Attribute Points
 Attribute points are defined in the `/plugins/proskillapi/attributes.yml` file using the following settings:
-
 ```
   # Number of attribute points players start with
   starting-attribs: 1
@@ -12,9 +11,7 @@ Attribute points are defined in the `/plugins/proskillapi/attributes.yml` file u
   # 0.2, for instance, would give one point every 5 levels.
   # If use-custom-attribute-points is enabled, this is ignored.
   attribs-per-level: 1.0
-
 ```
-
 ### starting-attributes
 The `starting-attributes` setting defines how many attribute points a new player stats with when they join a [group](groups).
 
