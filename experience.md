@@ -4,8 +4,7 @@ Experience is what controls how fast you level up. There are multiple ways to ga
 These sources allow classes to gain experience. You can enable multiple sources for each class.
 | Exp Type | Description |
 | :---:  | :---: |
-| Mob | Gain experience wh
-en killing mobs. Experience gained from mobs and is defined in `/plugins/proskillapi/config.yml` |
+| Mob | Gain experience when killing mobs. Experience gained from mobs and is defined in `/plugins/proskillapi/config.yml` |
 | Block Break | Experience gained from breaking blocks and is defined in `/plugins/proskillapi/exp.yml` |
 | Block Place | Experienced gained from placing blocks and is defined in `/plugins/proskillapi/exp.yml` |
 | Craft | Experience gained from crafting and is defined in `/plugins/proskillapi/exp.yml` |
