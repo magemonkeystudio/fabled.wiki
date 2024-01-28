@@ -29,6 +29,27 @@ This is the default experience formula. You can edit the x, y and z settings to 
 If you would like to use your own custom formula, then you will need to set this to true.
 #### custom-formula
 This is where you set your own custom formula, `use-custom` needs to be set to true for this to work.
+#### Experience Formulas
+**Custom Operations**
+The available options are:
+* Addition ( + )
+* Subtraction ( - )
+* Multiplication ( * )
+* Division ( / )
+* Exponent ( ^ )
+* Log ( _ )
+Formulas can also use functions: 
+| Function | Description| Example |
+| :---:  | :---: | :---: |
+| abs(x)  | Absolute value | abs(-1 * lvl) |
+| ceil(x) | Rounds up | ceil(0.25 * lvl) + 4 |
+| cos(x)  | Cosine using degrees | cos(360 / lvl) |
+| floor(x)| Rounds down | floor(lvl * 2.25 ^ 2) |
+| sqrt(x) | Square root | root(lvl * 0.3 + 2) |
+| sign(x) | 1 if positive, -1 if negative, 0 if 0 | sign(cos(lvl * 20)) |
+| sin(x)  | Sine using degrees | sin(lvl ^ 2) |
+| sq(x)   | Square (x * x) | sq(lvl) * 2 |
+| tan(x) | Tangent using degrees | tan(lvl ^ 0.1) |
 ### Levels
 If you prefer to define the amount of experience manually for each level you can use the levels.yml file located in `/plugins/proskillapi/levels.yml`. You'll need to set this to true to enable this feature.
 ```
