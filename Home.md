@@ -30,9 +30,6 @@ You can download the required core plugin [here](https://www.spigotmc.org/resour
 The following plugins are supported by ProSkillAPI
 
 ### ProRPGItems
-
-***
-
 Adds an [attribute](attribute) stat for modifying damage and defense with ProSkillAPI's [attribute](attribute) system. You need ProRPGItems for this feature.
 | stat | description |
 | :---: | :---: |
