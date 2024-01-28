@@ -60,3 +60,12 @@ Experience sources are set in the dynamic editor within the class settings. Thes
 | Exp Bottle | Gives experience from exp bottles. |
 | Smelt | Gives experience from smelting. |
 | Quest | Gives experience from the Quest plugin |
+
+## Experience File
+In the `/plugins/proskillapi/exp.yml` file you will be able to define how much experience can be gained using multiple sources. Each experience source type can define [group](groups) conditions, so that only certain groups can gain experience for certain actions. The instructions for how to use [group](groups) conditions is explained in the `/plugins/proskillapi/exp.yml` file.
+##break
+This allows gaining experience from breaking blocks/crops.
+##place
+This allows gaining experience from placing blocks/crops.
+##craft
+This allows gaining experience from crafting items.
