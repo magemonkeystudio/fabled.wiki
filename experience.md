@@ -23,11 +23,11 @@ In the `/plugins/proskillapi/config.yml` you will find this section:
   # in the formula instead.
   custom-formula: '25(1.1^(lvl-1))'
 ```
-### formula
+#### formula
 This is the default experience formula. You can edit the x, y and z settings to adjust the rate you gain experience.
 ### use-custom
 If you would like to use your own custom formula, then you will need to set this to true.
-### custom-formula
+#### custom-formula
 This is where you set your own custom formula, `use-custom` needs to be set to true for this to work.
 ## Exp Sources 
 Experience sources are set in the dynamic editor within the class settings. These sources allow classes to gain experience. You can enable multiple sources for each class.
