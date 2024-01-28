@@ -29,7 +29,7 @@ This is the default experience formula. You can edit the x, y and z settings to 
 If you would like to use your own custom formula, then you will need to set this to true.
 #### custom-formula
 This is where you set your own custom formula, `use-custom` needs to be set to true for this to work.
-#### Experience Formulas
+### Experience Formulas
 **Custom Operations**
 The available options are:
 * Addition ( + )
