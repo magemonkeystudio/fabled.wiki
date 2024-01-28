@@ -38,7 +38,9 @@ The available options are:
 * Division ( / )
 * Exponent ( ^ )
 * Log ( _ )
+
 Formulas can also use functions: 
+
 | Function | Description| Example |
 | :---:  | :---: | :---: |
 | abs(x)  | Absolute value | abs(-1 * lvl) |
