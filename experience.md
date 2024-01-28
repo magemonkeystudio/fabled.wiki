@@ -1,7 +1,36 @@
-Experience is what controls how fast you level up. There are multiple ways to gain experience and can be different for each class. In the class settings within the dynamic editor you can assign the various ways a class can gain experience by setting the `Exp Sources`.
+In order for a [group](groups) to level up it needs to gain experience. Experience is defined using multiple sources. Experience can come from killing mobs, crafting, breaking blocks, etc.
 
-## Exp Sources
-These sources allow classes to gain experience. You can enable multiple sources for each class.
+## Levels
+The max level for [groups](groups) is defined in the [dynamic editor](dynamic-editor) within the class settings. In order to level up you need to gain experience. Usually, each time you reach the next level you will need to gain more experience than the previous level to gain another level until you reach the max level.
+
+## Defining Experience Needed
+There are 2 options for deciding how much experience is needed to gain levels.
+### Experience
+In the `/plugins/proskillapi/config.yml` you will find this section:
+```
+  # The formula used for calculating required experience
+  # The formula is: x*lvl*lvl + y*lvl + z
+  formula: 
+    x: '1'
+    y: '8'
+    z: '16'
+
+  # Whether to use a custom equation
+  use-custom: 'false'
+
+  # The custom formula to use with 'lvl' being the current player level
+  # Note: this formula does not use x, y, or z. Use numbers directly
+  # in the formula instead.
+  custom-formula: '25(1.1^(lvl-1))'
+```
+### formula
+This is the default experience formula. You can edit the x, y and z settings to adjust the rate you gain experience.
+### use-custom
+If you would like to use your own custom formula, then you will need to set this to true.
+### custom-formula
+This is where you set your own custom formula, `use-custom` needs to be set to true for this to work.
+## Exp Sources 
+Experience sources are set in the dynamic editor within the class settings. These sources allow classes to gain experience. You can enable multiple sources for each class.
 | Exp Type | Description |
 | :---:  | :---: |
 | Mob | Gain experience when killing mobs. Experience gained from mobs and is defined in `/plugins/proskillapi/config.yml` |
