@@ -36,7 +36,7 @@ This is where you set your own custom formula, `use-custom` needs to be set to t
   use-levels: 'false'
 ```
 #### use-levels
-If you set this to true you define experience needed using the `/plugins/proskillapi/levels.yml` file. Within this file you can set the amount of experience this is needed for each level. Each level needed is a new line in this file. You only need to list the experience needed to level up on each line. It will automatically calculate the max levels based on how many lines you add.
+If you set this to true you define experience needed using the `/plugins/proskillapi/levels.yml` file. Within this file you can set the amount of experience that is needed for each level. Each level needed is a new line in this file. You only need to list the experience needed to level up on each line. It will automatically calculate the max levels based on how many lines you add.
 #### Levels.yml Example
 ```
 level-exp: 
