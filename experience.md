@@ -48,7 +48,7 @@ level-exp:
 - '311'
 ```
 ## Exp Sources 
-Experience sources are set in the dynamic editor within the class settings. These sources allow classes to gain experience. You can enable multiple sources for each class.
+Experience sources are set in the dynamic editor within the class settings. These sources allow [groups][groups] to gain experience. You can enable multiple sources for each [group](groups).
 | Exp Type | Description |
 | :---:  | :---: |
 | Mob | Gain experience when killing mobs. Experience gained from mobs and is defined in `/plugins/proskillapi/config.yml` |
