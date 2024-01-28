@@ -30,6 +30,7 @@ If you would like to use your own custom formula, then you will need to set this
 #### custom-formula
 This is where you set your own custom formula, `use-custom` needs to be set to true for this to work.
 ### Levels
+If you prefer to define the amount of experience manually for each level you can use the levels.yml file located in `/plugins/proskillapi/levels.yml`
 ```
   # If false use formula
   # If true use levels.yml
