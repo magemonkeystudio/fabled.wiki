@@ -36,48 +36,48 @@ Placeholders allow you to display information about our plugin in lore and menus
 | PLACEHOLDER                                         | DESCRIPTION                                                 |
 |-----------------------------------------------------|-------------------------------------------------------------|
 | `%sapi_player_<groupname>_attribute:<attributename>%` | How many points the player has in that attribute.           |
-| %sapi_player_<groupname>_availableattributepoints%  | How many available attribute points the player has.         |
-| %sapi_player_<groupname>_investedattributepoints%   | How many available attribute points the player has.         |
-| %sapi_player_<group>_availableskillpoints%          | How many available skillpoints the player has.              |
-| %sapi_player_<groupname>_mainclass%                 | The name of the group.                                      |
-| %sapi_player_<groupname>_currentexp%                | The current exp of the player in that group.                |
-| %sapi_player_<groupname>_requiredexp%               | The required exp of the player in that group.               |
-| %sapi_player_<groupname>_scurrentexp%               | The current exp of the player in that group formatted       |
-| %sapi_player_<groupname>_srequiredexp%              | The required exp of the player in that group formatted.     |
-| %sapi_player_<groupname>_level%                     | The level of the player in that group.                      |
-| %sapi_player_<groupname>_currentmana%               | The available mana of the player in that group.             |
-| %sapi_player_<groupname>_maxmana%                   | The maximum mana of the player in that group.               |
-| %sapi_player_<groupname>_scurrentmana%              | The available mana of the player in that group formatted.   |
-| %sapi_player_<groupname>_smaxmana%                  | The available mana of the player in that group formatted.   |
-| %sapi_player_<groupname>_scurrenthealth%            | The available health of the player in that group formatted. |
-| %sapi_player_<groupname>_smaxhealth%                | The maximum health of the player in that group formatted.   |
-| %sapi_player_<groupname>_skillevel:<skillname>%     | The players skill level of that skill in that group.        |
+| `%sapi_player_<groupname>_availableattributepoints%`  | How many available attribute points the player has.         |
+| `%sapi_player_<groupname>_investedattributepoints%`   | How many available attribute points the player has.         |
+| `%sapi_player_<group>_availableskillpoints%`          | How many available skillpoints the player has.              |
+| `%sapi_player_<groupname>_mainclass%`                 | The name of the group.                                      |
+| `%sapi_player_<groupname>_currentexp%`                | The current exp of the player in that group.                |
+| `%sapi_player_<groupname>_requiredexp%`               | The required exp of the player in that group.               |
+| `%sapi_player_<groupname>_scurrentexp%`               | The current exp of the player in that group formatted       |
+| `%sapi_player_<groupname>_srequiredexp%`              | The required exp of the player in that group formatted.     |
+| `%sapi_player_<groupname>_level%`                     | The level of the player in that group.                      |
+| `%sapi_player_<groupname>_currentmana%`               | The available mana of the player in that group.             |
+| `%sapi_player_<groupname>_maxmana%`                   | The maximum mana of the player in that group.               |
+| `%sapi_player_<groupname>_scurrentmana%`              | The available mana of the player in that group formatted.   |
+| `%sapi_player_<groupname>_smaxmana%`                  | The available mana of the player in that group formatted.   |
+| `%sapi_player_<groupname>_scurrenthealth%`            | The available health of the player in that group formatted. |
+| `%sapi_player_<groupname>_smaxhealth%`                | The maximum health of the player in that group formatted.   |
+| `%sapi_player_<groupname>_skillevel:<skillname>%`     | The players skill level of that skill in that group.        |
 ## Group Placeholders
 * These placeholders display information about a group. (the player does not have to be in that group to view)
 * These placeholders start with `%sapi_group_<groupname>_<variable>%`
 
 | PLACEHOLDER                                    | DESCRIPTION                                                               |
 |------------------------------------------------|---------------------------------------------------------------------------|
-| %sapi_group_<groupname>_basehealth%            | The health at level 1 of this group.                                      |
-| %sapi_group_<groupname>_sbasehealth%           | The health at level 1 of this group formatted.                            |
-| %sapi_group_<groupname>_basemana%              | The mana at level 1 of this group.                                        |
-| %sapi_group_<groupname>_sbasemana%             | The mana at level 1 of this group formatted.                              |
-| %sapi_group_<groupname>_healthat:<level>%      | The health you would have at chosen level.                                |
-| %sapi_group_<groupname>_shealthat:<level>%     | The health you would have at chosen level formatted.                      |
-| %sapi_group_<groupname>_healthscale%           | How much health scales per level of this group.                           |
-| %sapi_group_<groupname>_manaat:<level>%        | The mana you would have at chosen level.                                  |
-| %sapi_group_<groupname>_smanaat:<level>%       | The mana you would have at chosen level formatted.                        |
-| %sapi_group_<groupname>_mananame%              | The mana name for this group.                                             |
-| %sapi_group_<groupname>_smananame%             | The mana name for this group formatted.                                   |
-| %sapi_group_<groupname>_manaregen%             | The mana regen for this group.                                            |
-| %sapi_group_<groupname>_manascale%             | How much mana scales per level of this group.                             |
-| %sapi_group_<groupname>_maxlevel%              | The max level for this group.                                             |
-| %sapi_group_<groupname>_parent%                | The parent group of this group. (Human > Blacksmith).                     |
-| %sapi_group_<groupname>_prefix%                | The prefix for this group.                                                |
-| %sapi_group_<groupname>_sprefix%               | The prefix for this group formatted.                                      |
-| %sapi_group_<groupname>_requiredexpat:<level>% | The required exp you would need at the chosen level.                      |
-| %sapi_group_<groupname>_children%              | Returns the children of this group as a list. [Human, Orc, Troll]         |
-| %sapi_group_<groupname>_schildren%             | Returns the children of this group as formatted a list. Human, Orc, Troll |
+| `%sapi_group_<groupname>_basehealth%`            | The health at level 1 of this group.                                      |
+| `%sapi_group_<groupname>_sbasehealth%`           | The health at level 1 of this group formatted.                            |
+| `%sapi_group_<groupname>_basemana%`              | The mana at level 1 of this group.                                        |
+| `%sapi_group_<groupname>_sbasemana%             | The mana at level 1 of this group formatted.                              |
+| `%sapi_group_<groupname>_healthat:<level>%`      | The health you would have at chosen level.                                |
+| `%sapi_group_<groupname>_shealthat:<level>%`     | The health you would have at chosen level formatted.                      |
+| `%sapi_group_<groupname>_healthscale%`           | How much health scales per level of this group.                           |
+| `%sapi_group_<groupname>_manaat:<level>%`        | The mana you would have at chosen level.                                  |
+| `%sapi_group_<groupname>_smanaat:<level>%`       | The mana you would have at chosen level formatted.                        |
+| `%sapi_group_<groupname>_mananame%`              | The mana name for this group.                                             |
+| `%sapi_group_<groupname>_smananame%`             | The mana name for this group formatted.                                   |
+| `%sapi_group_<groupname>_manaregen%`             | The mana regen for this group.                                            |
+| `%sapi_group_<groupname>_manascale%`             | How much mana scales per level of this group.                             |
+| `%sapi_group_<groupname>_maxlevel%`              | The max level for this group.                                             |
+| `%sapi_group_<groupname>_parent%`                | The parent group of this group. (Human > Blacksmith).                     |
+| `%sapi_group_<groupname>_prefix%`                | The prefix for this group.                                                |
+| `%sapi_group_<groupname>_sprefix%`               | The prefix for this group formatted.                                      |
+| `%sapi_group_<groupname>_requiredexpat:<level>%` | The required exp you would need at the chosen level.                      |
+| `%sapi_group_<groupname>_children%`              | Returns the children of this group as a list. [Human, Orc, Troll]         |
+| `%sapi_group_<groupname>_schildren%`             | Returns the children of this group as formatted a list. Human, Orc, Troll |
 
 ## ProSkillAPIParties placeholders
 * where <pos> is the index of the player in a party, starting at 1.
