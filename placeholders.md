@@ -35,7 +35,7 @@ Placeholders allow you to display information about our plugin in lore and menus
 
 | PLACEHOLDER                                         | DESCRIPTION                                                 |
 |-----------------------------------------------------|-------------------------------------------------------------|
-| %sapi_player_<groupname>_attribute:<attributename>% | How many points the player has in that attribute.           |
+| `%sapi_player_<groupname>_attribute:<attributename>%` | How many points the player has in that attribute.           |
 | %sapi_player_<groupname>_availableattributepoints%  | How many available attribute points the player has.         |
 | %sapi_player_<groupname>_investedattributepoints%   | How many available attribute points the player has.         |
 | %sapi_player_<group>_availableskillpoints%          | How many available skillpoints the player has.              |
