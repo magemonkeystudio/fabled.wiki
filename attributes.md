@@ -108,7 +108,7 @@ Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'
 See [formulas](formulas) for examples.
 ### Formula Examples
 #### Flat Change
-where <num>is the amount to change by per attribute point 
+where `<num>` is the amount to change by per attribute point 
 ```
 a*<num>+v
 ```
