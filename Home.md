@@ -11,6 +11,7 @@ ProSkillAPI is a Minecraft RPG plugin that adds the ability to enhance your serv
 * [Accounts](accounts)
 * [Attributes](attributes)
 * [Experience](experience)
+* [GUI Menu](gui-menu)
 * [Items](items)
 * [Groups](groups) (A class, a race, etc is just a group!)
 * [Scoreboard](scoreboard)
