@@ -23,3 +23,6 @@ Conditions are like requirements that need to be met in order for the skill to f
 
 ### Mechanics
 Mechanics make up the rest of your skills. Mechanics can be particles, damage, buffs/debuffs and more.
+
+#### Projectile Mechanics
+Projectile Mechanics are listed within the Mechanics section of the [dynamic editor](dynamic-editor). When using projectile mechanics they do not need a target component. They target whatever the projectile hits and will execute any child components that are available on the projectile mechanic.
