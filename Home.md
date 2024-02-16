@@ -89,6 +89,10 @@ You can create citizens with the following traits.
 | magicdust | Opens Magic Dust module GUI. |
 | repair | Opens Repair module GUI.  |
 | sell | Opens Sell module GUI. |
+
+### World Guard
+From within the `/plugins/proskillapi/worldGuard.yml` file you can control what world guard regions can cast skills and determine which world guard regions can gain class experience.
+
 ## For Developers
 If you wish to use ProSkillAPI as a dependency in your projects, ProSkillAPI is available through Maven Central or snapshots through Sonatype. [Java docs](https://promcteam.github.io/proskillapi/javadocs/) are located [here](https://promcteam.github.io/proskillapi/javadocs/).
 ```
