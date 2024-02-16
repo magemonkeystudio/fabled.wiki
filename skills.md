@@ -1,4 +1,4 @@
-Skills are like spells in other RPG and MMORPG games. There are literally millions of possibilities when creating skills. Skills are created using components in the [dynamic editor](dynamic-editor). Components are made up of triggers, targeters, conditions, and mechanics.
+Skills are like spells in other RPG and MMORPG games. There are literally millions of possibilities when creating skills. Skills are created using components in the [dynamic editor](dynamic-editor).
 
 **Steps for getting your skills to your server:**
 1. After creating your skills in the dynamic editor you will need to download them from the editor using the download icons that can be found at the bottom right of the editor.
@@ -9,3 +9,17 @@ Skills are like spells in other RPG and MMORPG games. There are literally millio
 
 After you have your skills ready players can manage their skills with the command `/class skill`
 
+## Components
+Skills are created in the [dynamic editor](dynamic-editor) and are made up of components. Components are divided up into categories called Triggers, Targets, Conditions and Mechanics.
+
+### Triggers
+Every skill needs a trigger. Skills will not work without a trigger.
+
+### Targets
+Targets select what the skill is going to effect.
+
+### Conditions
+Conditions are like requirements that need to be met in order for the skill to function.
+
+### Mechanics
+Mechanics make up the rest of your skills. Mechanics can be particles, damage, buffs/debuffs and more.
