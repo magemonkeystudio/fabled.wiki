@@ -3,6 +3,8 @@ Skill trees determine how skills are shown to players in the `/class skill` menu
 ## Skill Tree Menu
 The player accesses the Skill Tree menu using `/class skill`. From within this menu they are able to add points to their skills and see what each skill represents. Information can be shown to the player within the Skill Tree menu that shows what type of skill it is, the name, description, the mana cost, how strong each stat will be according to the information added to the skill from within the [dynamic-editor](https://promcteam.github.io/proskillapi/) when creating the skill.
 
+Server owners edit the skill tree arrangement from within Minecraft using the `/class customize` command.
+
 ## Arrangements
 The following skill tree types are available:
 
