@@ -1,25 +1,25 @@
 ProSkillAPI is a Minecraft RPG plugin that adds the ability to enhance your server with creating custom [skills](skills) and [groups](groups). [Groups](groups) can be anything like a class, race, profession, etc. You can have unlimited custom [groups](groups). [Groups](groups) can [level](level) up with [experience](experience) and upgrade to another [group](groups) or list of [groups](groups).
 
 ## Quick Links
-* [Dynamic Editor](dynamic-editor)
-* [Commands](commands)
-* [Permissions](permissions)
+* [Dynamic Editor](dynamic-editor) Information about using the Online Editor
+* [Commands](commands) All commands listed
+* [Permissions](permissions) Control features, classes, skills, etc with permissions
 * [Placeholders](placeholders) Supports PlaceholderAPI (PAPI)
 * [Database](database) MySQL and multi-server supported!
 
 ## Features
-* [Accounts](accounts)
-* [Attributes](attributes)
-* [Experience](experience)
-* [Groups](groups) (A class, a race, etc is just a group!)
-* [GUI Menu](gui-menu)
-* [Items](items)
-* [PVP Options](pvp-options)
-* [Scoreboard](scoreboard)
-* [Skills](skills)
-* [Skill Casting](skill-casting)
-* [Visual Skill Trees](visual-skill-trees)
-* [Worlds](worlds)
+* [Accounts](accounts) Let players have multiple accounts for leveling up their groups
+* [Attributes](attributes) Let players level up attributes that effect various stats.
+* [Experience](experience) There are several ways to gain experience for leveling 
+* [Groups](groups) A class, a race, etc is a group
+* [GUI Menu](gui-menu) These menus are accessed by players for managing their groups, skills and attributes
+* [Items](items) items can have restrictions and bonuses
+* [PVP Options](pvp-options) Determine how PVP is handled on your server
+* [Scoreboard](scoreboard) Show stats to the player in real time
+* [Skills](skills) Create and manage skills that players interact with
+* [Skill Casting](skill-casting) There are multiple casting options, find the one that is best suited for your server
+* [Visual Skill Trees](visual-skill-trees) Skill trees determine how skills are displayed and managed on your server
+* [Worlds](worlds) ProSkillAPI can be restricted by worlds
 
 ## Download ProSkillAPI
 You can download the ProSkillAPI plugin [here](https://www.spigotmc.org/resources/prorpgitems-most-powerful-custom-items-generator-gems-repair-drops-sets-and-more.99713/).
