@@ -1,3 +1,5 @@
+See [skill casting](skill-casting) for information about the several casting options.
+
 Skills are like spells in other RPG and MMORPG games. There are literally millions of possibilities when creating skills. Skills are created using components in the [dynamic editor](dynamic-editor).
 
 ## Creating Skills
