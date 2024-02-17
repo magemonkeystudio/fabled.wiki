@@ -9,6 +9,11 @@ Skills are like spells in other RPG and MMORPG games. There are literally millio
 
 After you have your skills ready players can manage their skills with the command `/class skill`
 
+## Skill Points
+Skill points can be given with a command. Skill points can also be given by setting up how many skill points you gain while leveling in the groups.yml file.
+
+Players increase the level of their skills using skill points. The skill points menu is accessed with /class skill. Players can only increase skills that are available to their group if they meet the right conditions setup for the group in the [dynamic editor](dynamic-editor). Remeber, classes are just a group that is defined in the `/plugins/proskillapi/groups.yml` file.
+
 ## Components
 Skills are created in the [dynamic editor](dynamic-editor) and are made up of components. Components are divided up into categories called Triggers, Targets, Conditions and Mechanics.
 
