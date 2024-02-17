@@ -5,7 +5,7 @@ ProSkillAPI is a Minecraft RPG plugin that adds the ability to enhance your serv
 * [Commands](commands)
 * [Permissions](permissions)
 * [Placeholders](placeholders)
-* [MySQL Database](mysql-database)
+* [Database](database) MySQL and multi-server supported!
 
 ## Features
 * [Accounts](accounts)
