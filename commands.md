@@ -59,7 +59,7 @@ These commands can only be sent by the console.
 |---|---|---|
 | `/class mobcast <mob.uuid> <skill>` | CONSOLE_ONLY | When using plugins like MythicMobs you can use this command to let the mob cast Proskillapi skills. |
 | `/class forceaccount <player> <accountId>` | CONSOLE_ONLY | Sets the active account for a specified player |
-| `/class forceattr <player> [attr] [amount]` | CONSOLE_ONLY | Resets all attributes for a specified player</br>Resets a specific attribute for a player if an attribute is specified</br>Gives a player attribute points if an attribute and an amount is specified |
+| `/class forceattr <player> [attr] [amount]` | CONSOLE_ONLY | Resets all attributes for a specified player</br>Resets a specific attribute for a player if an attribute is specified</br>Gives a player attribute points if an attribute and an amount is specified. Supports negative numbers for subtracting attributes. |
 | `/class forcecast <player> <skill> [level]` | CONSOLE_ONLY | Causes a player to cast a skill, ignoring any requirements to do so |
 | `/class forceprofess <player> <class>` | CONSOLE_ONLY | Forces a player to try to profess as the specified class |
 | `/class forcereset <player> [accountId]` | CONSOLE_ONLY | Forces a player to reset all of their progress on their current or specified account |
