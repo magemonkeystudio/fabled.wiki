@@ -13,7 +13,7 @@ The casting slot is set to a casting item and the item can be defined in the `/p
 ### Combat
 The casting slot becomes a toggle item. and the item can be defined in the `/plugins/proskillapi/config.yml` file. 
 ### Action Bar
-The action bar casting mode allows skills to be cast from the action bar. Casting mode is enabled/disabled using the `F` key. Players can change this by modifying the swap key in their client. After entering casting mode click on the number key that corresponds to the skill you want to cast. 
+This mode is enabled by default on fresh installs. The action bar casting mode allows skills to be cast from the action bar. Casting mode is enabled/disabled using the `F` key. Players can change this by modifying the swap key in their client. After entering casting mode click on the number key that corresponds to the skill you want to cast. 
 ### Title
 The title casting mode allows skills to be cast from the title message. Casting mode is enabled/disabled using the `F` key. Players can change this by modifying the swap key in their client. After entering casting mode click on the number key that corresponds to the skill you want to cast.
 ### Subtitle
