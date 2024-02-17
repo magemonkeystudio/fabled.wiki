@@ -1,4 +1,21 @@
 Skill casting allows you to execute your skills. There are several options available for casting your skills by selecting a casting mode in the `/plugins/proskillapi/config.yml`
+
+## Skill Targeting
+When casting skills you will be casting them on other players or mobs. The `Targeting` section in the `/plugins/proskillapi/config.yml` file allows you to control what is targeted by skills.
+
+When creating skills in the dynamic editor there are options to set your skills to target only enemies, passive mobs, etc. The following settings determine how monsters, passive mobs, players etc are affected by the targeting options.
+
+| Target Type | Description |
+| :---: | :---: |
+| monsters-enemy by world | This is a whitelist of worlds where monsters (aggressive mobs) targeting options are defined. If you want to add worlds to this list you will need to uncomment these lines |
+| monsters-enemy | If set to true all monsters would be an enemy of the player. If you have custom passive mobs that the player can attack (passive mobs are mobs that do not normally attack a player) set this to false. |
+| passive-ally by world | This is a whitelist of worlds where passive mobs targeting options are defined. If you want to add worlds to this list you will need to uncomment these lines |
+| passive-ally | If set to true all passive mobs would be an ally of the player. If you have custom passive mobs that the player can attack (passive mobs are mobs that do not normally attack a player) set this to true.  |
+| player-ally by world | This is a whitelist of worlds where player's targeting options are defined. If you want to add worlds to this list you will need to uncomment these lines |
+| player-ally | If set to true all players would be an ally of the player. If you have PVP on your server set this to false. |
+| affect-npcs | If set to true, skills will hurt NPC's. |
+| affect-armor-stands | If set to true, skills will hurt armor stands. |
+
 ## Casting Modes
 Only 1 casting mode should be used at a time.
 ### Combos
