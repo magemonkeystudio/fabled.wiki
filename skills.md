@@ -1,5 +1,37 @@
 Skills are like spells in other RPG and MMORPG games. There are literally millions of possibilities when creating skills. Skills are created using components in the [dynamic editor](dynamic-editor).
 
+## Creating Skills
+### General Info
+| Type | Description |
+| :---: | :---: |
+| Name | The unique name of the skill. Do not use color codes! |
+| Type | This describes the type of skill. Example: AOE, Buff, Debuff, Utility, etc. It can be whatever you want it to be |
+| Max Level | The maximum level the skill can reach |
+| Cost | The amount of skill points needed to unlock and upgrade this skill |
+| Cooldown | The time in seconds before the skill can be cast again. (only works with the cast trigger) |
+| Cooldown Message | Whether to send a message when attempting to run the skill while in cooldown |
+| Mana | The amount of mana it takes to cast the skill (only works with the cast trigger) |
+| Cast Message | The message to display to players around the caster when the skill is cast. The radius of the area to send the message is set in the `/plugins/proskillapi/config.yml` file |
+| Combo | The click combo to assign the skill. (only works if enabled in the `/plugins/proskillapi/config.yml` file) Use L, R, S, LS, RS, P, Q and F for the types of clicks separated by spaces. For example, `L L R R` would work for 4 click combos. |
+| CustomModelData | The CustomModelData of the item that represents the skill in GUI's. CustomModelData is defined in resource packs. If you are not using a resource pack ignore this option |
+| Icon Lore | The description shown for the item in skill trees. Include values of mechanics such as damage dealt using their `Icon Key` values |
+| Incompatible | List of skills that must not be upgraded by the player in order to upgrade this skill |
+
+### Requirements
+| Type | Description |
+| :---: | :---: |
+| Skill Requirement | The skill that needs to be upgraded before this one can be unlocked |
+| Skill Req Level | The level that the required skill needs to reach before this one can be unlocked |
+| Permission | Whether this skill requires a permission to unlock: The permission would be `skillapi.skill.<nameOfSkill>` |
+| Level Req | The class level the player needs to be before unlocking or upgrading this skill |
+| Min Spent | The amount of skill points that need to be spent before upgrading this skill |
+
+### Attribute Requirements
+| Type | Description |
+| :---: | :---: |
+| Attribute Name | The name of the attribute required to unlock the skill. You can require multiple attributes required to unlock this skill by clicking on the `Add Attribute` button below the attribute options |
+| Value | This is the level the attribute needs to reach in order to unlock the skill. |
+
 **Steps for getting your skills to your server:**
 1. After creating your skills in the dynamic editor you will need to download them from the editor using the download icons that can be found at the bottom right of the editor.
 2. If you click on the `Backup all Data` button you will get two files: `classes.yml` and `skills.yml`. You will need to upload these files to your server and place into the `/plugins/proskillapi/dynamic` folder. If you are prompted to overwrite the existing files you can say yes, just make sure you make any backups needed before overwriting your files.
