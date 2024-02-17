@@ -11,7 +11,10 @@ You can bind your skills to items. You do this by holding the item you want to b
 ### Bars
 ### Combat
 ### Action Bar
-The action bar casting mode allows you to cast skills from the action bar. Before you can start casting skills they need to be loaded. You load your skills by typing the command, `/class skills` into the chat.
+The action bar casting mode allows skills to be cast from the action bar. Casting mode is enabled/disabled using the `F` key. Players can change this by modifying the swap key in their client. After entering casting mode click on the number key that corresponds to the skill you want to cast. Before you can start casting skills they need to be loaded. You load your skills by typing the command, `/class skills` into the chat. 
 ### Title
+The title casting mode allows skills to be cast from the title message. Casting mode is enabled/disabled using the `F` key. Players can change this by modifying the swap key in their client. After entering casting mode click on the number key that corresponds to the skill you want to cast. Before you can start casting skills they need to be loaded. You load your skills by typing the command, `/class skills` into the chat.
 ### Subtitle
+The sub title casting mode allows skills to be cast from the sub title message. Casting mode is enabled/disabled using the `F` key. Players can change this by modifying the swap key in their client. After entering casting mode click on the number key that corresponds to the skill you want to cast. Before you can start casting skills they need to be loaded. You load your skills by typing the command, `/class skills` into the chat.
 ### Chat
+The chat casting mode allows skills to be cast from chat messages. Casting mode is enabled/disabled using the `F` key. Players can change this by modifying the swap key in their client. After entering casting mode click on the number key that corresponds to the skill you want to cast. Before you can start casting skills they need to be loaded. You load your skills by typing the command, `/class skills` into the chat.
