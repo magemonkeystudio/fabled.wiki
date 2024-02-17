@@ -1,4 +1,4 @@
-ProSkillAPI is a Minecraft RPG plugin that adds the ability to enhance your server with creating custom [skills](skills) and [groups](groups). [Groups](groups) can be anything like a class, race, profession, etc. You can have unlimited custom [groups](groups). [Groups](groups) can [level](level) up with [experience](experience) and upgrade to another [group](groups) or list of [groups](groups).
+ProSkillAPI is a Minecraft RPG plugin that adds the ability to enhance your server with creating custom [skills](skills) and [groups](groups). [Groups](groups) can be anything like a class, race, profession, etc. You can have unlimited custom [groups](groups). [Groups](groups) can [level](level) up with [experience](experience) and upgrade to another [group](groups) or list of [groups](groups). You can also have unlimited [skills](skills).
 
 ## Quick Links
 * [Dynamic Editor](dynamic-editor) Information about using the Online Editor
