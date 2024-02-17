@@ -92,3 +92,13 @@ This allows gaining experience from breaking blocks/crops.
 This allows gaining experience from placing blocks/crops.
 ## craft
 This allows gaining experience from crafting items.
+
+## Experience Boosters
+Experience boosters gives a bonus to how much experience a player receives to leveling their group. (Remember, a group can be a class, race, etc and is defined in `/plugins/proskillapi/groups.yml`)
+
+Boosters are given using permissions with any permissions plugin. We recommend using the LuckPerms permissions plugin.
+
+### Example Experience Booster Usage
+Experience can be any amount and is defined by `skillapi.exp.booster.<amount>` Where <amount> is the multiplier that modifies the base experience gained.
+* Using the permission `skillapi.exp.booster.150` would give 150% multiplied by experience, which would be the same as `exp * 1.5`, which would result in a bonus to experience gains.
+* Using the permission 'skillapi.exp.booster.50' would give 50% multiplied by experience, which be the same as `exp * 0.5`, which would result in less experience gained.
