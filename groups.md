@@ -24,3 +24,16 @@ The following options are available when creating groups in the dynamic editor:
 5. After you restart or reload the plugin you will need to setup your groups in `/class customize`. This sets up the GUI menu that your players will access for joining groups.
 
 After you have your groups ready players can manage join groups with the command `/class profess`
+
+## Group General Settings
+General settings for groups are in the `/plugins/proskillapi/config.yml` file under the `Classes` section.
+
+| Type | Description |
+| :---: | :---: |
+| modify-health | If set to true this will use ProSkillAPI's health system |
+| classless-hp | This determines how much health a player will have if they have not joined any groups |
+| show-auto-skills | If set to false, skills that cannot be cast and auto level will not be shown the skills menu to players |
+| attributes-enabled | If set to true, attributes are enabled. |
+| attributes-downgrade | If set to false, players will not be able to remove points from their attributes |
+| attributes-downgrade-price | If an amount is set here this is the cost of removing points from the players attributes. If set to 0, this will have no effect. If attributes are not enabled this will have no effect |
+| level-up-skill | This allows you to create a skill that is executed when the player levels up their group |
