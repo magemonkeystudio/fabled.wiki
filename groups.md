@@ -37,3 +37,14 @@ General settings for groups are in the `/plugins/proskillapi/config.yml` file un
 | attributes-downgrade | If set to false, players will not be able to remove points from their attributes |
 | attributes-downgrade-price | If an amount is set here this is the cost of removing points from the players attributes. If set to 0, this will have no effect. If attributes are not enabled this will have no effect |
 | level-up-skill | This allows you to create a skill that is executed when the player levels up their group |
+
+## Mana
+Mana can be defined separately in the dynamic editor for each specific group. Defining mana options in the dynamic editor will override the global mana settings.
+
+The global mana settings are found in the `/plugins/proskillapi/config.yml` file under `Mana`. 
+
+The following options allow you to define the global mana settings:
+| Type | Description |
+| :---: | :---: |
+| enabled | If set to true this will enable the mana system. Mana allows you to set a virtual currency for casting skills. The cost is in mana. |
+| freq | Setting an amount here is how often 1 mana is regenerated per second. This can also be defined for each group specifically in the dynamic editor. |
