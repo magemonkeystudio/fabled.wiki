@@ -1,43 +1,43 @@
-Player Commands
+## Player Commands
 
 These commands are specifically designated for players
 
-/class acc <accountId>:
+`/class acc <accountId>`
 * Switches the player’s active account to the specified account ID.
-/class attr:
+`/class attr`
 * Opens the attribute menu for the player to allocate points and view current attributes.
-    /class bar:
-        Toggles the visibility of the skill bar, if enabled in the configuration.
-    /class bind:
-        Binds the currently held item to the selected skill, enabling its use with that item.
-    /class cast:
-        Initiates the casting process for the selected skill, provided all prerequisites are met.
-    /class changeclass:
-        Changes the player’s class to the specified one within the designated group, maintaining current levels.
-    /class clearbind:
-        Removes all skill bindings from the player’s held items.
-    /class combo:
-        Configures the click combo sequence for the selected skill.
-    /class customize:
-        Opens an in-game editor to customize the plugin’s GUIs, allowing adjustments to layout, icons, and other visual aspects.
-    /class options:
-        Displays the available class options for the player to choose from.
-    /class profess:
-        Attempts to switch the player’s class to the specified one, if currently allowed.
-    /class refund:
-        Refunds all skill points spent by the player, resetting their allocation.
-    /class reset:
-        Resets the player’s active account data, clearing all professed classes.
-    /class skill:
-        Opens the skill tree interface for the player, if available.
-    /class switch:
-        Changes the player’s active account to one associated with the specified class.
-    /class unbind:
-        Removes any skill bindings from the player’s currently held item.
-    /class world:
-        Teleports the player to the designated world location.
+`/class bar`
+* Toggles the visibility of the skill bar, if enabled in the configuration.
+`/class bind`
+* Binds the currently held item to the selected skill, enabling its use with that item.
+`/class cast`
+* Initiates the casting process for the selected skill, provided all prerequisites are met.
+`/class changeclass`
+* Changes the player’s class to the specified one within the designated group, maintaining current levels.
+`/class clearbind`
+* Removes all skill bindings from the player’s held items.
+`/class combo`
+* Configures the click combo sequence for the selected skill.
+`/class customize`
+* Opens an in-game editor to customize the plugin’s GUIs, allowing adjustments to layout, icons, and other visual aspects.
+`/class options`
+* Displays the available class options for the player to choose from.
+`/class profess`
+* Attempts to switch the player’s class to the specified one, if currently allowed.
+`/class refund`
+* Refunds all skill points spent by the player, resetting their allocation.
+`/class reset`
+* Resets the player’s active account data, clearing all professed classes.
+`/class skill`
+* Opens the skill tree interface for the player, if available.
+`/class switch`
+* Changes the player’s active account to one associated with the specified class.
+`/class unbind`
+* Removes any skill bindings from the player’s currently held item.
+`/class world`
+* Teleports the player to the designated world location.
 
-Player & Console Commands
+## Player & Console Commands
 
 These commands can be sent by the player or by the console.
 
