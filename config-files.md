@@ -1,6 +1,6 @@
 ## Data Files
 
-These files are located in the /fabled/data folder. These files are generated when the plugin saves data. This directory is not used when MySQL is enabled.
+These files are located in the `/fabled/data` folder. These files are generated when the plugin saves data. This directory is not used when MySQL is enabled.
 
 ## Dynamic Files
 
