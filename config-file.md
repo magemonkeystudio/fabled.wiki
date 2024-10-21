@@ -78,7 +78,7 @@ The subsequent settings dictate the frequency of player data saving and the opti
 
 <pre>Saving: 
   'auto-save': 'false'
-  minutes: '30'
+   minutes: '30'
   'sql-database': 'false'
   'sql-details': 
     host: 'localhost'
