@@ -77,10 +77,10 @@ Targeting:
 The subsequent settings dictate the frequency of player data saving and the option to utilize a MySQL database for data storage.
 
 <pre>Saving: 
-  'auto-save': 'false'
+   auto-save: 'false'
    minutes: '30'
-  'sql-database': 'false'
-  'sql-details': 
+   sql-database: 'false'
+   sql-details: 
     host: 'localhost'
     port: '54321'
     database: 'plugins'
