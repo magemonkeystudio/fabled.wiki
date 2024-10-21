@@ -6,9 +6,9 @@ These commands are specifically designated for players
   * Switches the player’s active account to the specified account ID.
 * /class attr
   * Opens the attribute menu for the player to allocate points and view current attributes.
- * /class bar
+* /class bar
   * Toggles the visibility of the skill bar, if enabled in the configuration.
-/class bind
+* /class bind
   * Binds the currently held item to the selected skill, enabling its use with that item.
 * /class cast
   * Initiates the casting process for the selected skill, provided all prerequisites are met.
