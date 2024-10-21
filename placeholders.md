@@ -1,4 +1,4 @@
-Overview
+## Overview
 
 Placeholders enable you to showcase details about our plugin within lore and menus. These placeholders seamlessly integrate with PlaceholderAPI.
 Default Placeholders
@@ -29,7 +29,7 @@ These placeholders pertain to the player’s current/default group and can be ac
 * %fabled_default_currentavailableskillpoints% Player’s available skill points
 * %fabled_default_skillpoints% Player’s maximum available skill points
 
-Player Placeholders
+## Player Placeholders
 
 These placeholders exclusively function if the player possesses data within the selected group. They begin with %fabled_player_<groupname>_<variable>%.
 
@@ -51,7 +51,7 @@ These placeholders exclusively function if the player possesses data within the 
 * %fabled_player_<groupname>_smaxhealth% Displays the maximum health of the player within the group in a formatted manner.
 * %fabled_player_<groupname>_skillevel:<skillname>% Indicates the skill level of the player for the specified skill within the group.
 
-Group Placeholders
+## Group Placeholders
 
 These placeholders display information about a group (the player does not have to be in that group to view). They start with %fabled_group_<groupname>_<variable>%.
 
@@ -76,7 +76,7 @@ These placeholders display information about a group (the player does not have t
 * %fabled_group_<groupname>_children% Returns the children of this group as a list. (Example: [Human, Orc, Troll])
 * %fabled_group_<groupname>_schildren% Returns the children of this group as a formatted list. (Example: Human, Orc, Troll)
 
-Dynamic Editor Placeholders
+## Dynamic Editor Placeholders
 
 The following placeholders can only be used in our Dynamic Editor, they cannot be used with PAPI supported plugins.
 
