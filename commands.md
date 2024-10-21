@@ -62,8 +62,9 @@ These commands can be sent by the player or by the console.
 
 These commands are only executable by the console
 
-* /class mobcast <mob.uuid>
+* /class mobcast <mob.uuid> <skillName>
   * When using plugins like MythicMobs, this command allows the specified mob to cast Proskillapi skills.
+  * Leave <mob.uuid> and change <skillName> to the name of the skill to cast.
 * /class forceaccount
   * Sets the active account for a specified player.
 * /class forceattr [attr] [amount]
