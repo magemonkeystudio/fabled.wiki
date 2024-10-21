@@ -1,6 +1,5 @@
 ## Overview
 * [Getting Started](getting-started)
-**
 * [Making Your First Class](first-class)
 * [Making Your First Skill](first-skill)
 
