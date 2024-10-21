@@ -1,17 +1,32 @@
-Permissions control what your players are allowed to do on your server. We recommend using the LuckPerms permissions plugin.
 
-## Permissions
-| PERMISSIONS | DESCRIPTION |
-|---|---|
-| `skillapi.basic` | This is the base permission for any player using the API.</br>This grants access to professing into classes, unlocking skills, and using them.</br>Without this, a player cannot use the features of the API. This is given to everyone by default. |
-| `skillapi.level` | This permission is for the admin level command that gives levels or experience to yourself or another player.</br>This is only given to ops by default. |
-| `skillapi.exp` | This permission is for allowing players to gain experience. This is given to everyone by default. |
-| `skillapi.mana` | This permission allows players to give mana to other players or themselves |
-| `skillapi.force` | This allows players to use the force commands if you set them to be able to be used by players (they are by default console only) |
-| `skillapi.points` | This permission is for the admin points command that gives skill points to yourself or another player.</br>This is only given to ops by default. |
-| `skillapi.reload` | This permission is for reloading the configs for the API for any changes to options, skills, or classes.</br>This is only given to ops by default. |
-| `skillapi.class` | This grants access to all classes that require permissions regardless if the player has the individual permission or not |
-| `skillapi.class.<class-name>` | If a class has the option "needs-permission" set to true, it will require a player to have this permission for it where <class-name> is the class's name as all lowercase and with dashes replacing spaces (e.g. Blood Mage will become blood-mage).</br>If a player doesn't have the permission for it, it won't show up.</br>This can be used for donator or admin classes. |
-| `skillapi.skill.<skill-name>` | If a skill has the option "needs-permission" set to true, it will require a player to have this permission for it where <skill-name> is the skill's name as all lowercase and with dashes replacing spaces (e.g. Fire Arrow will become fire-arrow).</br>If a player doesn't have the permission for it, it won't show up.</br>This can be used for donator or admin classes or ones that are received through events such as quests. |
-
-
+* fabled.basic:
+  * This is the base permission for any player using the fabled.
+        Grants access to features like professing into classes, unlocking skills, and using them.
+        Given to everyone by default.
+    fabled.level:
+        Allows players with operator status (ops) to use admin-level commands for giving levels or experience to themselves or other players.
+    fabled.exp:
+        Allows players to gain experience.
+        Given to everyone by default.
+    fabled.mana:
+        Allows players to give mana to themselves or other players.
+    fabled.force:
+        Allows players to use force commands if they’re set to be available to players.
+        By default, these commands are console-only.
+    fabled.points:
+        Grants access to the admin points command.
+        Allows players with ops to give skill points to themselves or other players.
+    fabled.reload:
+        Allows players to reload the configs for the fabled.
+        Includes options, skills, or classes configurations.
+        Typically restricted to ops.
+    fabled.class:
+        Grants access to all classes that require permissions, regardless of individual permissions for each class.
+    fabled.class.<class-name>:
+        Permission specific to individual classes.
+        Players must have this permission to access a class if “needs-permission” is set to true for that class.
+        Permission name corresponds to the class name in lowercase with spaces replaced by dashes.
+    fabled.skill.<skill-name>:
+        Permission specific to individual skills.
+        Players must have this permission to use a skill if “needs-permission” is set to true for that skill.
+        Permission name corresponds to the skill name in lowercase with spaces replaced by dashes.
