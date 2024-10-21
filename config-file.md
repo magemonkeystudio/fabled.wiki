@@ -33,3 +33,41 @@ one-per-class
     * /class list: View a list of all accounts with their associated IDs.
 
 ## Targeting
+Targeting determines whether or not entities take damage.
+<pre>
+Targeting: 
+  # monsters-enemy:
+  # - world1
+  # - world2
+  'monsters-enemy': 'false'
+  # passive-ally:
+  # - world1
+  # - world2
+  'passive-ally': 'false'
+  # player-ally:
+  # - world1
+  # - world2
+  'player-ally': 'false'
+  'affect-npcs': 'false'
+  'affect-armor-stands': 'false'
+</pre>
+
+* monsters-enemy
+  * If set to true then all mobs are considered enemy and will take damage by skills.
+  * If you are using pet plugins that lets you have hostile mobs as pets you should set this to false.
+  * If you wish to designate certain worlds where all hostile mobs act as enemies, you can remove the comment markers from those lines and specify the particular worlds where hostile mobs are considered adversaries.
+
+* passive-ally
+  * If set to true then all passive mobs are considered allies and will not take damage by skills.
+  * If you have custom passive mobs that should be attacked, then set this to false.
+
+* player-ally
+  * If set to true then all players are considered allies and will not take damage by player’s skills.
+  * If you allow PVP on your server, then you should set this to false.
+
+* affect-npcs
+  * If set to true, then NPC’s will be affected by skills and can take damage.
+  * If you don’t want NPC’s to be damaged on your server, then set this to false.
+
+* affect-armor-stands
+  * If set to true, then skills will effect armor stands.
