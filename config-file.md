@@ -1,86 +1,91 @@
-## Overview
-
-Each section below comprises the settings within the /fabled/config.yml file, governing the majority of the plugin’s configurations.
-Accounts
-
-Players can maintain multiple accounts that progress independently, enabling them to cultivate distinct characters such as a warrior or mage. Each account’s class level, skills, and experience advance autonomously. Switching between accounts is facilitated through controlled permissions.
-
-<pre>Accounts:
-  main-class-group: 'class'
-  one-per-class: 'true'
-  max-accounts: '1'
-  perm-accounts:
-  - 'skillapi.account.admin:5'
-</pre>
-
-* main-class-group
-  * This is the primary group on your server.
-  * Most people use “class,” but it can be customized using any of your groups defined in groups.yml.
-one-per-class
-  * If set to true, players are limited to one account per class.
-  * Setting it to false allows players to level up multiple classes within each account.
-* max-accounts
-  * Specifies the maximum number of accounts for default players.
-  * Every player joining the server will have this number of accounts by default.
-* perm-accounts
-  * Permission nodes to grant multiple accounts to permission groups.
-  * Customize the number of accounts per group by editing the permission node.
-  * Format: skillapi.account.admin.<quantity>.
-* Commands
-  * Players need access to specific commands for managing their accounts:
-    * /class acc <accountID>: Switch between accounts by specifying the account ID.
-    * /class profess: Profess into a class after switching accounts.
-    * /class list: View a list of all accounts with their associated IDs.
-
-## Targeting
-Targeting determines whether or not entities take damage.
+## Accounts
 <pre>
+  # The main class group used for GUI displays
+  'main-class-group': 'class'
+
+  # Allows one "account" per class, providing the "/class switch"
+  # command to change between them. This is an alternative to
+  # using "/class acc <id>" which professes as a class at the same
+  # time and makes it easier to correlate an account to a class.
+  # This will not work well if you have one common class
+  # that turns into the rest.
+  'one-per-class': 'false'
+
+  # The max number of accounts a normal user can use
+  'max-accounts': '3'
+
+  # The max number of accounts users can have with certain permissions
+  # must be in the format '<permission>:<accounts>'
+  # Note that you can use 'fabled.max_accounts.<accounts> instead'
+  'perm-accounts': 
+  - 'fabled.account.admin:10'
+
+  # When enabled, a single skill point pool will be used across all class groups
+  # When disabled, each class group will have its own skill points, used for its corresponding skills
+  # WARNING, if you had this option enabled and then disabled, the separate skill points for each class will be
+  # recalculated like this:
+  # - The starting points of each class will be added
+  # - The leveling-up points of each class will be added
+  # - The points invested in skills of each class will be subtracted from that class. This means that,
+  #   if a class had more invested skill points that it could afford on its own, achieved via skill points gained
+  #   with a different class, they will remain missing from that class, potentially leaving negative points.
+  # - Any points gained/lost via other mediums (i.e. gifted via commands or mechanics from other plugins)
+  #   will be removed/readded respectively, since it is not determined to which class they should go
+  'shared-skill-points': 'false'
+
+# While targeting settings aren't necessary most of the time,
+# they can help make running ally checks much faster if
+# you are able to use them.
 Targeting: 
+
+  # Whether all monsters are enemies.
+  # If you are using pets that include zombies/spiders/etc,
+  # you shouldn't enable this.
+  # If you want to enable it for specific worlds, list out the
+  # worlds it should apply to in a list format such as:
   # monsters-enemy:
   # - world1
   # - world2
   'monsters-enemy': 'false'
+
+  # Whether all passive mobs are allies.
+  # If there are custom passive mobs that you can fight,
+  # you should not enable this.
+  # If you want to enable it for specific worlds, list out the
+  # worlds it should apply to in a list format such as:
   # passive-ally:
   # - world1
   # - world2
   'passive-ally': 'false'
+
+  # Whether all players are allies.
+  # If you have any PvP, this should not be enabled.
+  # If you want to enable it for specific worlds, list out the
+  # worlds it should apply to in a list format such as:
   # player-ally:
   # - world1
   # - world2
   'player-ally': 'false'
+
+  # Whether for skills to affect NPCs
   'affect-npcs': 'false'
+
+  # Whether for skills to affect armor stands
   'affect-armor-stands': 'false'
 </pre>
-
-* monsters-enemy
-  * If set to true then all mobs are considered enemy and will take damage by skills.
-  * If you are using pet plugins that lets you have hostile mobs as pets you should set this to false.
-  * If you wish to designate certain worlds where all hostile mobs act as enemies, you can remove the comment markers from those lines and specify the particular worlds where hostile mobs are considered adversaries.
-
-* passive-ally
-  * If set to true then all passive mobs are considered allies and will not take damage by skills.
-  * If you have custom passive mobs that should be attacked, then set this to false.
-
-* player-ally
-  * If set to true then all players are considered allies and will not take damage by player’s skills.
-  * If you allow PVP on your server, then you should set this to false.
-
-* affect-npcs
-  * If set to true, then NPC’s will be affected by skills and can take damage.
-  * If you don’t want NPC’s to be damaged on your server, then set this to false.
-
-* affect-armor-stands
-  * If set to true, then skills will effect armor stands.
-
 ## Saving
+<pre>
+  # Whether to auto save data periodically
+  'auto-save': 'false'
 
-The subsequent settings dictate the frequency of player data saving and the option to utilize a MySQL database for data storage.
+  # How often to auto-save in minutes
+  minutes: '30'
 
-<pre>Saving: 
-   auto-save: 'false'
-   minutes: '30'
-   sql-database: 'false'
-   sql-details: 
+  # Whether to use an SQL database to save
+  'sql-database': 'false'
+
+  # Details for connecting to the database
+  'sql-details': 
     host: 'localhost'
     port: '54321'
     database: 'plugins'
@@ -90,129 +95,120 @@ The subsequent settings dictate the frequency of player data saving and the opti
     # Can be used to give time for other servers to synchronize data. Note:
     # this does not apply when loading player data on server startup since
     # players wouldn't be coming from another server.
-    delay: '0'</pre>
-
-* auto-save
-  * If set to true data will be saved every X minutes based on the setting below
-  * If set to false data is saved on server shutdown. It’s recommended to enable auto saving.
-* minutes
-  * How often in minutes the auto save will save player data.
-  * If auto save above is set to false, this does not do anything
-* sql-database
-  * If set to true, then saving will be done in your MySQL database instead of on the server
-* sql-details
-  * host
-    * Your database host details, this is usually localhost
-  * port
-    * The port of your host, this is usually 21
-  * database
-    * The name of your MySQL database
-  * username
-    * The username of your MySQL Database
-  * password
-    * The password of your MySQL database
-  * delay
-    * How long to wait on loading data from the MySQL database in ticks.
-    * This is usually used when you have multiple servers connecting in a multi-server setup.
-    * There are 20 ticks in 1 second
-
+    delay: '0'
+</pre>
 ## Classes
 <pre>
-Classes: 
+  # Whether to use Fabled's health system
   'modify-health': 'true'
+
+  # The default health for players without a class
   'classless-hp': '20'
+
+  # Whether non-castable auto-leveled skills are shown
   'show-auto-skills': 'false'
+
+  # Whether attributes are enabled
   'attributes-enabled': 'true'
+
+  # Whether attributes can be refunded
   'attributes-downgrade': 'false'
+
+  # Price player need to pay to downgrade their attributes, set to 0 to disable (need Vault)
   'attributes-downgrade-price': '0'
+
+  # This casts the dynamic skill for the player when they level up,
+  # allowing you to use dynamic mechanics for level up effects. If
+  # there is no existing dynamic skill with the name, no effect
+  # will be played. For level-specific effects, use the level condition.
   'level-up-skill': 'lvlup'
 </pre>
-
-This info controls how class groups are handled on your server.
-
-
-* modify-health
-  * If this is set to true, then Fabled controls the player’s health.
-classless-hp
-  * This determines how much HP players will have if they do not belong to any class groups.
-* show-autoskills
-  * If this is set to false, then skills that cannot be cast (like passives) will not show up in the player’s skill trees.
-* attributes-enabled
-  * If set to false, then attributes will not be enabled.
-* attributes-downgrade
-  * If set to true, then player’s can downgrade their attribute points at any time.
-* attributes-downgrade-price
-  * This sets the price for downgrading attributes.
-  * This only works if you have have the vault plugin installed on your server.
-* level-up-skill
-  * This sets the skill that will be executed when player’s level up.
-
 ## Mana
-
-These settings determine if Mana is enabled on your server. You can rename Mana for class groups individually on the class group details page of the dynamic editor. You can also set the frequency for Mana regen for class groups individually on the class group details page of the dynamic editor. However, this will not work if you have mana disabled.
-
 <pre>
-Mana: 
+  # Whether to use Fabled's mana system
   enabled: 'true'
+
+  # How frequently mana is gained in seconds
   freq: '1'
 </pre>
-
-
-* enabled
-  * If set to true mana will be enabled for all class groups.
-  * If you don’t want some classes to use mana, then set the freq of your class groups in the dynamic editor to 0.
-* freq
-  * This sets the global frequency in seconds for how often mana is regenerated.
-  * If mana is enabled and  you set freq to 0, then mana will not be regenerated but you can still give them options to get mana in other ways.
-  * You can also change the frequency of mana regen for specific class groups in the dynamic editor.
-
 ## Skills
-
-These settings control how skills are handled on your server.
-
 <pre>
-Skills: 
+  # Whether players are allowed to downgrade skills
   'allow-downgrade': 'true'
+
+  # Whether messages should be shown on casting a skill
   'show-messages': 'true'
+
+  # The radius in which to show cast messages to nearby players
   'message-radius': '20'
+
+  # Whether to apply damage knock-back when damage is blocked
+  # by defensive or offensive buffs and de-buffs
   'knockback-no-damage': 'false'
+
+  # If set to true, using /class changeclass will refund skill points back to the
+  # player. If false, no refund will take place.
   'refund-on-change': 'true'
+
+  # Blocks to ignore when using the Block mechanic in dynamic skills
+  # End values in an * to do all materials containing the value
   'block-filter': 
   - 'chest'
+  - 'ender chest'
+  - 'trapped chest'
+  - 'redstone*'
+  - 'oak sign'
+  - 'spruce sign'
+  - 'birch sign'
+  - 'jungle sign'
+  - 'acacia sign'
+  - 'dark oak sign'
+  - 'crimson sign'
+  - 'warped sign'
+  - 'spruce wall sign'
+  - 'birch wall sign'
+  - 'jungle wall sign'
+  - 'acacia wall sign'
+  - 'dark oak wall sign'
+  - 'crimson wall sign'
+  - 'warped wall sign'
 </pre>
-
-* allow-downgrade
-  * If set to true, players will be able to downgrade their skill points for skills at any time.
-* show-messages
-If set to true messages will be shown when casting skills.
-* message-radius
-  * The radius in blocks from where the skill was cast to see the messages.
-  * If set show-messages above is set to false, this does not do anything.
-* knockback-no-damage
-  * If set to true, knockback damage will be blocked by defensive or offensive buffs and de-buffs.
-* refund-on-change
-  * If set to true, using /class changeclass will refund skill points back to the player.
-  * If you want players to freely change classes without resetting their progress set this to true.
-* block-filter
-  * These blocks are ignored when using the block mechanic in your skills
-  * If you add an * to the end of the material like spruce* then all materials starting with spruce will be ignored.
-
 ## Items
-
-These settings control how items are handled on your server.
-
 <pre>
-Items: 
+  # Whether to check for class, level, and attribute
+  # requirements in an item's lore
   'lore-requirements': 'false'
+
+  # Whether to check for skill requirements
+  # in an item's lore
   'skill-requirements': 'false'
+
+  # Whether to check for stat bonuses in an item's lore
   'lore-attributes': 'false'
+
+  # Whether to drop weapons when unable to use them
   'drop-weapon': 'false'
+
+  # The text used for class requirements in the lore
   'lore-class-text': 'Class Req: '
+
+  # The text used for skill requirements in lore
   'lore-skill-text': 'Requires {skill}: '
+
+  # the text used for level requirements in the lore
   'lore-level-text': 'Level Req: '
+
+  # The text used for excluded classes in the lore
   'lore-exclude-text': 'Excluded Class: '
+
+  # The text used for attribute requirements
   'lore-attribute-text': '{attr} Req: '
+
+  # The text used for providing attributes
   'attribute-text': '{attr}: '
+
+  # The slots to check for items in and apply requirements to.
+  # This does not include held item, as that fluctuates and is assumed
   # Slots are based on the following:
   # 0-8 = hot bar
   # 9-35 = main inventory
@@ -228,20 +224,434 @@ Items:
   - '39'
   - '40'
 </pre>
+## GUI
+<pre>
+  # Whether to lock the health bar to 10 hearts
+  # This does not affect total health, only the display
+  'old-health-bar': 'true'
 
-* lore-requirement
-  * If set to true, class, level and attribute requirements are checked in the item’s lore to determine if the player can use the item.
-* skill-requirements
-  * If set to true, skill requirements are checked in the item’s lore to determine if the player can use the item.
-* lore-attributes
-  * If set to true, stat bonuses are check in the item’s lore to determine if any modifications to the skill are required. 
-* drop-weapon
-  * If set to true, when the player tries to hold a weapon they cannot use it will drop to the ground.
-* lore-class-text
-  * This sets the class group that is used to determine the class group required to use the item.
-* lore-exlude-text
-  * This sets the skill that is required .
-* lore-attributes-text
-  * This sets the attribute that is required to use the item.
-* attribute-text
-* slots
+  # Should the health bar be downscaled to real health if the max is under 20?
+  'downscale-under': 'false'
+
+  # Whether to force Fabled to override
+  # health scaling of other plugins
+  'force-scaling': 'false'
+
+  # This is what to display using the level bar, if anything.
+  # Options are: none, mana, level
+  'level-bar': 'level'
+
+  # This is what to display using the food bar, if anything.
+  # Options are: none, mana, exp
+  'food-bar': 'none'
+
+  # Whether using food bar for mana or exp should block saturation healing
+
+  'block-saturation': 'true'
+
+  # Whether to use the action bar
+  'use-action-bar': 'false'
+
+  # The text to display on the action bar.
+  # Available filters:
+  #   {combo}       - the player's current click combo
+  #   {class}       - the player's main class name
+  #   {level}       - the player's main class level
+  #   {exp}         - the player's main class exp
+  #   {expReq}      - the player's main class required experience
+  #   {expLeft}     - the player's main class experience until the next level
+  #   {health}      - the player's current health
+  #   {maxHealth}   - the player's max health
+  #   {mana}        - the player's current mana
+  #   {maxMana}     - the player's max mana
+  #   {name}        - the name of the player
+  #   {attr}        - the player's attribute points
+  #   {sp}          - the player's main class skill points
+  #   {value:<key>} - a skill value
+  'action-bar-text': '{combo}'
+
+  # Whether to use title messages
+  'title-enabled': 'false'
+
+  # Duration for title messages in seconds
+  'title-duration': '3'
+
+  # Fade in time for title messages in seconds
+  'title-fade-in': '0.5'
+
+  # Fade out time for title messages in seconds
+  'title-fade-out': '0.5'
+
+  # Messages to display using the Title bar
+  # Second lines of messages will be displayed in the subtitle
+  # Ones you can use include:
+  #   level_up
+  #   level_down
+  #   exp_gained
+  #   exp_lost
+  #   status
+  #   combo
+  'title-messages': 
+  - 'level_up'
+  - 'exp_lost'
+
+  # Whether to add a prefix to players with their class name
+  'show-class-name': 'true'
+
+  # Whether to display a player's level below their name
+  'show-class-level': 'true'
+
+  # The text to show with the player's level when enabled.
+  # This always appears as {level} {text}
+  'class-level-text': 'Level'
+
+  # Whether to append text to skill icons to show what type of item the skill is bound to
+  'show-binds': 'false'
+
+  # Text to show for bound materials
+  'show-bind-text': 'Bound to {material}'
+</pre>
+## PVP
+<pre>
+  #The minimum level the player must be to be able to PVP with other players. -1 disables this option.
+  'min-level': '-1'
+
+  #The maximum level difference two players must have to be able to PVP. -1 disables this option.
+  'level-range': '-1'
+</pre>
+## Casting
+</pre>
+  # Whether the main casting option is enabled
+  enabled: 'true'
+  # What casting mode to use. Available options are:
+  # ITEM:
+  # - The casting slot is set to a casting item
+  # - Left/Right clicking on item cycles through skills
+  # - Preview skill components while hovering the item
+  # - No limit on skills (though makes cycling hard to find skills)
+  # BARS:
+  # - The casting slot is set to a casting item
+  # - Left clicking on item opens hover bar
+  # - Preview skill components while in hover bar the item
+  # - Dropping skill indicator while in hover bar casts the skill
+  # - Right clicking on item opens instant bar
+  # - Selecting a slot while in instant bar immediately casts the skill
+  # - Skills are assigned through the /class skill menu
+  # - Limited number of skills can be put on skill bars
+  # COMBAT:
+  # - The casting slot becomes a toggle item
+  # - Swaps between combat mode and passive mode
+  # - In combat mode, works like the instant skill bar
+  # - In passive mode, no skills are shown
+  # - Skills are assigned through the /class skill menu
+  # ACTION_BAR:
+  # - Hand swapping (F by default) enters casting mode
+  # - Assigned skills are displayed in the action bar
+  # - Pressing the corresponding number key casts the desired skill
+  # - Skills are assigned through the /class skill menu
+  # TITLE:
+  # - Hand swapping (F by default) enters casting mode
+  # - Assigned skills are displayed as a title
+  # - Pressing the corresponding number key casts the desired skill
+  # - Skills are assigned through the /class skill menu
+  # SUBTITLE:
+  # - Hand swapping (F by default) enters casting mode
+  # - Assigned skills are displayed as a subtitle
+  # - Pressing the corresponding number key casts the desired skill
+  # - Skills are assigned through the /class skill menu
+  # CHAT:
+  # - Hand swapping (F by default) enters casting mode
+  # - Assigned skills are displayed in the chat
+  # - Pressing the corresponding number key casts the desired skill
+  # - Skills are assigned through the /class skill menu
+  mode: 'ACTION_BAR'
+
+  # Global cooldown between skill casts in seconds
+  cooldown: '0'
+
+  # The slot the item is kept in, must be in the range 1-9
+  slot: '9'
+
+  # The item to use in the cast slot.
+  # When not using bars, this only shows up when no skills
+  # are available for use.
+  item: 
+    type: 'BOOK'
+    data: '0'
+    durability: '0'
+    name: '&dSkills'
+    lore: 
+    - ''
+    - '&6Left Click&2 - First skill set'
+    - '&6Right Click&2 - Second skill set'
+    - '&6Q&2 - Organize skills'
+
+  # The item used in the bar GUI to describe the hover bar
+  'hover-item': 
+    type: 'BOOKSHELF'
+    data: '0'
+    durability: '0'
+    name: '&6Hover Bar'
+    lore: 
+    - ''
+    - 'Skills in this row will'
+    - 'be usable via left clicking'
+    - 'the cast item and will let'
+    - 'you see where they will hit'
+    - 'before casting them.'
+
+  # The item used in the bar GUI to describe the instant bar
+  'instant-item': 
+    type: 'BOOKSHELF'
+    data: '0'
+    durability: '0'
+    name: '&6Instant Bar'
+    lore: 
+    - ''
+    - 'Skills in this row will'
+    - 'be usable via right clicking'
+    - 'the cast item and will be'
+    - 'cast immediately when switching'
+    - 'to their slot.'
+
+  # The format for skills displayed while on a text casting mode (action-bar, title, subtitle or chat)
+  'message-mode-format': 
+    skill: '&6[%number%] &a%skill%'
+    separator: '&7 - '
+Interaction: 
+  # Whether right-clicking an entity should be considered a right click
+  # This is useful for skills that require a right click to activate
+  'interact-is-right-click': 'false'
+  # Whether an arm swing should be considered a left click _INSTEAD OF_ the
+  # default click detection. This isn't the recommended setting as it can
+  # cause left clicks to be detected when right clicks were used instead.
+  'animation-is-left-click': 'false'
+</pre>
+### Click Combos
+<pre>
+  # Whether to use click combinations
+  enabled: 'false'
+
+  # Whether players can customize their combos
+  'allow-custom': 'false'
+
+  # Whether to automatically assign combos to skills
+  # without a combo manually defined. When disabled, only skills
+  # configured to have a combo or have had a combo set by
+  # a command will have combos.
+  'auto-assign': 'true'
+
+  # Whether left clicks are allowed at all
+  'use-click-left': 'true'
+
+  # Whether right clicks are allowed at all
+  'use-click-right': 'true'
+
+  # Whether shift clicks are allowed at all
+  'use-click-shift': 'false'
+
+  # Whether right shift clicks are allowed at all
+  # This will disable "use-click-shift" if enabled
+  'use-click-right-shift': 'false'
+
+  # Whether left shift clicks are allowed at all
+  # This will disable "use-click-shift" if enabled
+  'use-click-left-shift': 'false'
+
+  # Whether jump clicks are allowed at all
+  'use-click-space': 'false'
+
+  # Whether Q clicks are allowed at all.
+  # Enabling this disables dropping items via Q outside of menus.
+  'use-click-q': 'false'
+
+  # Whether F clicks are allowed at all.
+  # Enabling this disables swapping items between main and off hand via F.
+  'use-click-f': 'false'
+
+  # How many clicks are needed to perform a combo
+  'combo-size': '4'
+
+  # Inactivity time in seconds before clicks for a combo are reset
+  'click-time': '1.0'
+</pre>
+### Skill Bar
+<pre>
+  # Whether to use skill bars
+  enabled: 'false'
+
+  # Whether to show skill cooldowns in the skill bar
+  'show-cooldown': 'true'
+
+  # The item to use as a placeholder in the skill bar
+  'empty-icon': 
+    material: 'PUMPKIN_SEEDS'
+    durability: '0'
+    data: '0'
+    text: '&7Unassigned'
+
+  # The default layout for skill bars
+  # Players can customize unlocked slots
+  layout: 
+    1: 
+      skill: 'true'
+      locked: 'false'
+    2: 
+      skill: 'true'
+      locked: 'false'
+    3: 
+      skill: 'true'
+      locked: 'false'
+    4: 
+      skill: 'true'
+      locked: 'false'
+    5: 
+      skill: 'true'
+      locked: 'false'
+    6: 
+      skill: 'false'
+      locked: 'false'
+    7: 
+      skill: 'false'
+      locked: 'false'
+    8: 
+      skill: 'false'
+      locked: 'false'
+    9: 
+      skill: 'false'
+      locked: 'false'
+</pre>
+## Experience
+<pre>
+  # Whether to use vanilla exp drops for class exp
+  # Note: any dropped exp will not count towards class exp,
+  # only enabled sources will count. By default, this is only
+  # mob deaths.
+  'use-exp-orbs': 'true'
+
+  # Whether to prevent gaining experience from mobs
+  # spawned via a mob spawner block
+  'block-mob-spawner': 'true'
+
+  # Whether to prevent gaining experience from mobs
+  # spawned via a mob spawn egg
+  'block-mob-egg': 'true'
+
+  # Whether to prevent gaining experience while
+  # in creative mode
+  'block-creative': 'true'
+
+  # Whether to display a message when gaining experience
+  'exp-message-enabled': 'true'
+
+  # Whether to display a message when gaining a level
+  'level-message-enabled': 'true'
+
+  # Whether to show a message when losing exp
+  'lose-exp-message': 'true'
+
+  # Whether to display a message when losing a level
+  'lose-level-message': 'true'
+
+  # Worlds where experience is not lost on death
+  'lose-exp-blacklist': 
+  - 'pvpWorld'
+
+  # If false use formula
+  # If true use levels.yml
+  'use-levels': 'false'
+
+  # The formula used for calculating required experience
+  # The formula is: x*lvl*lvl + y*lvl + z
+  formula: 
+    x: '1'
+    y: '8'
+    z: '16'
+
+  # Whether to use a custom equation
+  'use-custom': 'false'
+
+  # The custom formula to use with 'lvl' being the current player level
+  # Note: this formula does not use x, y, or z. Use numbers directly
+  # in the formula instead.
+  'custom-formula': '25(1.1^(lvl-1))'
+
+  # The experience yields from each mob type
+  # When exp orbs are enabled, these values are ignored
+  yields: 
+    blaze: '10'
+    cavespider: '5'
+    creeper: '3'
+    elderguardian: '10'
+    enderdragon: '400'
+    enderman: '5'
+    endermite: '3'
+    evoker: '10'
+    ghast: '5'
+    giant: '20'
+    guardian: '10'
+    husk: '2'
+    irongolem: '10'
+    magmacube: '1'
+    pigzombie: '5'
+    player: '5'
+    shulker: '5'
+    silverfish: '2'
+    skeleton: '3'
+    slime: '1'
+    spider: '3'
+    stray: '5'
+    vex: '3'
+    vindicator: '5'
+    witch: '3'
+    wither: '500'
+    witherskeleton: '5'
+    zombie: '2'
+
+# How much logging to do when loading Fabled
+# When testing setting up skills/classes, increase this to 1-5
+Logging: 
+
+  # Logs for loading attributes
+  'attribute-load': '0'
+
+  # Logs for attack/defense buffs applying
+  buff: '0'
+
+  # Logs for registration of skills and classes
+  registration: '0'
+
+  # Logs for GUI updates
+  gui: '0'
+
+  # Logs for mana updates
+  mana: '0'
+</pre>
+## Worlds
+<pre>
+  # Whether to enable the world restriction
+  enable: 'false'
+
+  # Whether to use the list as an enabling list
+  # If true, only worlds in the list will let players use Fabled
+  # If false, any world not in the list will let players use Fabled
+  'use-as-enabling': 'true'
+
+  # The worlds to include in the enable/disable list
+  worlds: 
+  - 'world'
+</pre>
+## scoreboard
+<pre>
+# Customize the scoreboard here
+# Supports PAPI placeholders
+  enabled: 'true'
+  title: '&6&l%fabled_default_currentclassname%'
+  format: 
+  - '&2Health &c%fabled_default_scurrenthealth%'
+  - '&2%fabled_default_currentmananame% &b%fabled_default_scurrentmana%'
+  - '&2Level &a%fabled_default_currentlevel%'
+  - '&2Exp &a%fabled_default_scurrentexp%'
+  - '&2AP &a%fabled_default_attributepoints%'
+  - '&2SP &a%fabled_default_skillpoints%'
+</pre>
