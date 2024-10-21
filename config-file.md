@@ -71,3 +71,51 @@ Targeting:
 
 * affect-armor-stands
   * If set to true, then skills will effect armor stands.
+
+## Saving
+
+The subsequent settings dictate the frequency of player data saving and the option to utilize a MySQL database for data storage.
+
+<pre>Saving: 
+  'auto-save': 'false'
+  minutes: '30'
+  'sql-database': 'false'
+  'sql-details': 
+    host: 'localhost'
+    port: '54321'
+    database: 'plugins'
+    username: 'username'
+    password: 'password'
+    # Time to wait on loading data from the SQL database in ticks.
+    # Can be used to give time for other servers to synchronize data. Note:
+    # this does not apply when loading player data on server startup since
+    # players wouldn't be coming from another server.
+    delay: '0'</pre>
+
+* auto-save
+  * If set to true data will be saved every X minutes based on the setting below
+  * If set to false data is saved on server shutdown. It’s recommended to enable auto saving.
+* minutes
+  * How often in minutes the auto save will save player data.
+  * If auto save above is set to false, this does not do anything
+* sql-database
+  * If set to true, then saving will be done in your MySQL database instead of on the server
+* sql-details
+  * host
+    * Your database host details, this is usually localhost
+  * port
+    * The port of your host, this is usually 21
+  * database
+    * The name of your MySQL database
+  * username
+    * The username of your MySQL Database
+  * password
+    * The password of your MySQL database
+  * delay
+    * How long to wait on loading data from the MySQL database in ticks.
+    * This is usually used when you have multiple servers connecting in a multi-server setup.
+    * There are 20 ticks in 1 second
+
+## Classes
+
+This info controls how class groups are handled on your server.
