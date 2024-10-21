@@ -27,6 +27,7 @@ These files are located in the `/fabled/players` folder. These files are generat
 * [effects.yml](effects-file)
 * [exp.yml](experience-file/)
 * [groups.yml](groups-file)
+* [gui.yml](gui-file)
 * [language.yml](language-file)
 * [levels.yml](levels-file)
 * [tool.yml](tool-file)
