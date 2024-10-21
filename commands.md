@@ -4,8 +4,8 @@ These commands are specifically designated for players
 
 * /class acc <accountId>:
 ** Switches the player’s active account to the specified account ID.
-    /class attr:
-        Opens the attribute menu for the player to allocate points and view current attributes.
+* /class attr:
+** Opens the attribute menu for the player to allocate points and view current attributes.
     /class bar:
         Toggles the visibility of the skill bar, if enabled in the configuration.
     /class bind:
