@@ -5,12 +5,13 @@ Accounts
 
 Players can maintain multiple accounts that progress independently, enabling them to cultivate distinct characters such as a warrior or mage. Each account’s class level, skills, and experience advance autonomously. Switching between accounts is facilitated through controlled permissions.
 
-`Accounts:`
-  `main-class-group: 'class'`
-  `one-per-class: 'true'`
-  `max-accounts: '1'`
-  `perm-accounts:`
-  `- 'skillapi.account.admin:5'`
+<pre>Accounts:
+  main-class-group: 'class'
+  one-per-class: 'true'
+  max-accounts: '1'
+  perm-accounts:
+  - 'skillapi.account.admin:5'
+</pre>
 
 * main-class-group
   * This is the primary group on your server.
