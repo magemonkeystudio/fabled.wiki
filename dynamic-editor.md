@@ -17,6 +17,9 @@ Conditions are like requirements before something can happen. If the condition i
 Mechanics control what is going to happen in your skill.
 
 ## Exporting Classes & Skills
-In order to get your classes & skills onto your server you'll need to export them in the [dynamic editor](https://promcteam.github.io/proskillapi/):
+To transfer your classes and skills to your server, you must export them from the Dynamic Editor:
 
-In the bottom right corner of the [dynamic editor](https://promcteam.github.io/proskillapi/) there is a blue icon. Clicking the icon will export a backup of all your skills and [groups](groups). These files need to be uploaded to your dynamic folder on your server in `plugin/proskillapi/dynamic` in order to get your skills onto your server. After you upload them to your server you'll need to restart the server or use the [command](command) `/class reload`.
+1. Locate the blue icon in the bottom right corner of the Dynamic Editor.
+1. Clicking the icon will generate a backup of all your skills and groups.
+1. Upload these files to the dynamic folder on your server, typically located at `plugin/fabled/dynamic`
+1. After uploading, restart your server or use the command `/class reload` to apply the changes.
