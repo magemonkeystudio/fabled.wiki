@@ -42,7 +42,7 @@ These commands are specifically designated for players
 These commands can be sent by the player or by the console.
 
 * /class backup
-Description: Saves all data from SQL database to the local files. Requires SQL to be enabled and will fail if using invalid credentials.
+  * Saves all data from SQL database to the local files. Requires SQL to be enabled and will fail if using invalid credentials.
 * /class exp [player]
   * Gives experience to yourself or a specified player.
 * /class info [player]
