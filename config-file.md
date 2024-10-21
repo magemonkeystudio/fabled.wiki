@@ -320,7 +320,7 @@ Targeting:
   'level-range': '-1'
 </pre>
 ## Casting
-</pre>
+<pre>
   # Whether the main casting option is enabled
   enabled: 'true'
   # What casting mode to use. Available options are:
