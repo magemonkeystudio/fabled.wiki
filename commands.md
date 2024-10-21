@@ -2,8 +2,8 @@ Player Commands
 
 These commands are specifically designated for players
 
-*/class acc <accountId>:
-**Switches the player’s active account to the specified account ID.
+* /class acc <accountId>:
+** Switches the player’s active account to the specified account ID.
     /class attr:
         Opens the attribute menu for the player to allocate points and view current attributes.
     /class bar:
