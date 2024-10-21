@@ -9,7 +9,7 @@ To create groups, follow these steps
 ## Assigning Groups in the Dynamic Editor
 
 Open the dynamic editor [here](https://www.magemonkey.studio/fabled-groups-file).
-    In the left sidebar, select the “classes” tab.
-    Click the “New Class” button.
-    Click on the class you just created
-    Fill in the details on the right.
+1. In the left sidebar, select the `classes` tab.
+1. Click the `New Class` button.
+1. Click on the class you just created
+1. Fill in the details on the right.
