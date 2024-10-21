@@ -1,3 +1,4 @@
+<pre>
 # Define extra items usable in the GUI editor here.
 # NEXT_PAGE nad PREV_PAGE are provided as the items
 # used for pages. Do not remove them.
@@ -16,3 +17,4 @@ PREV_PAGE:
   name: '&6Prev Page'
   lore: 
   - ''
+</pre>
