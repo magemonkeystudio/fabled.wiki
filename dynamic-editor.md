@@ -1,6 +1,5 @@
-[Groups](groups) and [skills](skills) are created using the [dynamic editor](https://promcteam.github.io/proskillapi/).
 ## Dynamic Editor
-You can get to the Dynamic Editor homepage [here](https://promcteam.github.io/proskillapi/)
+You can get to the Dynamic Editor homepage [here](https://fabled.magemonkey.studio)
 
 ## Groups
 The dynamic editor displays [groups](groups) as classes, but technically classes are just [groups](groups).
