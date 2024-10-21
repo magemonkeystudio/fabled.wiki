@@ -117,5 +117,15 @@ The subsequent settings dictate the frequency of player data saving and the opti
     * There are 20 ticks in 1 second
 
 ## Classes
+<pre>
+Classes: 
+  'modify-health': 'true'
+  'classless-hp': '20'
+  'show-auto-skills': 'false'
+  'attributes-enabled': 'true'
+  'attributes-downgrade': 'false'
+  'attributes-downgrade-price': '0'
+  'level-up-skill': 'lvlup'
+</pre>
 
 This info controls how class groups are handled on your server.
