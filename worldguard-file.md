@@ -1,0 +1,12 @@
+* The settings in the worldguard.yml file provides WorldGuard restriction options if you are using the World Guard plugin.
+<pre>
+# WorldGuard region IDs that players cannot cast skills in
+'disable-skills': 
+- 'fakeZoneId1'
+- 'fakeZoneId2'
+
+# WorldGuard region IDs that players cannot earn experience in
+'disable-exp': 
+- 'fakeZoneId1'
+- 'fakeZoneId2'
+</pre>
