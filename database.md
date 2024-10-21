@@ -1,1 +1,1 @@
-See [Config Files](config-files) for more info about database settings.
+See [Config Files](config-file#saving) for more info about database settings.
