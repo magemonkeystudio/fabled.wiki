@@ -3,7 +3,7 @@
 enabled: 'false'
 # Experience yields for anything except combat. Combat experience is either controlled
 # via vanilla experience dropped or the yields defined in config.yml.
-<pre>
+</pre>
 ## break
 <pre>
 # These are experience values provided when a player breaks a block.
