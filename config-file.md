@@ -129,3 +129,119 @@ Classes:
 </pre>
 
 This info controls how class groups are handled on your server.
+
+
+* modify-health
+  * If this is set to true, then Fabled controls the player’s health.
+classless-hp
+  * This determines how much HP players will have if they do not belong to any class groups.
+* show-autoskills
+  * If this is set to false, then skills that cannot be cast (like passives) will not show up in the player’s skill trees.
+* attributes-enabled
+  * If set to false, then attributes will not be enabled.
+* attributes-downgrade
+  * If set to true, then player’s can downgrade their attribute points at any time.
+* attributes-downgrade-price
+  * This sets the price for downgrading attributes.
+  * This only works if you have have the vault plugin installed on your server.
+* level-up-skill
+  * This sets the skill that will be executed when player’s level up.
+
+## Mana
+
+These settings determine if Mana is enabled on your server. You can rename Mana for class groups individually on the class group details page of the dynamic editor. You can also set the frequency for Mana regen for class groups individually on the class group details page of the dynamic editor. However, this will not work if you have mana disabled.
+
+<pre>
+Mana: 
+  enabled: 'true'
+  freq: '1'
+</pre>
+
+
+* enabled
+  * If set to true mana will be enabled for all class groups.
+  * If you don’t want some classes to use mana, then set the freq of your class groups in the dynamic editor to 0.
+* freq
+  * This sets the global frequency in seconds for how often mana is regenerated.
+  * If mana is enabled and  you set freq to 0, then mana will not be regenerated but you can still give them options to get mana in other ways.
+  * You can also change the frequency of mana regen for specific class groups in the dynamic editor.
+
+## Skills
+
+These settings control how skills are handled on your server.
+
+<pre>
+Skills: 
+  'allow-downgrade': 'true'
+  'show-messages': 'true'
+  'message-radius': '20'
+  'knockback-no-damage': 'false'
+  'refund-on-change': 'true'
+  'block-filter': 
+  - 'chest'
+</pre>
+
+* allow-downgrade
+  * If set to true, players will be able to downgrade their skill points for skills at any time.
+* show-messages
+If set to true messages will be shown when casting skills.
+* message-radius
+  * The radius in blocks from where the skill was cast to see the messages.
+  * If set show-messages above is set to false, this does not do anything.
+* knockback-no-damage
+  * If set to true, knockback damage will be blocked by defensive or offensive buffs and de-buffs.
+* refund-on-change
+  * If set to true, using /class changeclass will refund skill points back to the player.
+  * If you want players to freely change classes without resetting their progress set this to true.
+* block-filter
+  * These blocks are ignored when using the block mechanic in your skills
+  * If you add an * to the end of the material like spruce* then all materials starting with spruce will be ignored.
+
+## Items
+
+These settings control how items are handled on your server.
+
+<pre>
+Items: 
+  'lore-requirements': 'false'
+  'skill-requirements': 'false'
+  'lore-attributes': 'false'
+  'drop-weapon': 'false'
+  'lore-class-text': 'Class Req: '
+  'lore-skill-text': 'Requires {skill}: '
+  'lore-level-text': 'Level Req: '
+  'lore-exclude-text': 'Excluded Class: '
+  'lore-attribute-text': '{attr} Req: '
+  'attribute-text': '{attr}: '
+  # Slots are based on the following:
+  # 0-8 = hot bar
+  # 9-35 = main inventory
+  # 36 = boots
+  # 37 = leggings
+  # 38 = chestplate
+  # 39 = helmet
+  # 40 = off hand
+  slots: 
+  - '36'
+  - '37'
+  - '38'
+  - '39'
+  - '40'
+</pre>
+
+* lore-requirement
+  * If set to true, class, level and attribute requirements are checked in the item’s lore to determine if the player can use the item.
+* skill-requirements
+  * If set to true, skill requirements are checked in the item’s lore to determine if the player can use the item.
+* lore-attributes
+  * If set to true, stat bonuses are check in the item’s lore to determine if any modifications to the skill are required. 
+* drop-weapon
+  * If set to true, when the player tries to hold a weapon they cannot use it will drop to the ground.
+* lore-class-text
+  * This sets the class group that is used to determine the class group required to use the item.
+* lore-exlude-text
+  * This sets the skill that is required .
+* lore-attributes-text
+  * This sets the attribute that is required to use the item.
+* attribute-text
+* slots
