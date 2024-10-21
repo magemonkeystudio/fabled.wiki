@@ -32,11 +32,12 @@
   # - Any points gained/lost via other mediums (i.e. gifted via commands or mechanics from other plugins)
   #   will be removed/readded respectively, since it is not determined to which class they should go
   'shared-skill-points': 'false'
-
+</pre>
+## Targeting
+<pre>
 # While targeting settings aren't necessary most of the time,
 # they can help make running ally checks much faster if
 # you are able to use them.
-Targeting: 
 
   # Whether all monsters are enemies.
   # If you are using pets that include zombies/spiders/etc,
