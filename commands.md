@@ -58,7 +58,7 @@ Description: Saves all data from SQL database to the local files. Requires SQL t
 * /class points [player]
   * Gives a player skill points for all classes that accept command points.
 
-Console Only Commands
+## Console Only Commands
 
 These commands are only executable by the console
 
