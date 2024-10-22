@@ -13,5 +13,5 @@
 * [Supported Plugins](supported-plugins)
 
 ## Addons
-* [Fabled Parties](fabled-parties)
-* [Fabled Enchants](fabled-enchants)
+* [Fabled Parties](fabled-parties-home)
+* [Fabled Enchants](fabled-enchants-home)
