@@ -16,5 +16,5 @@ Fabled is a powerful plugin for creating classes and skills as part of an immers
 * [Supported Plugins](supported-plugins)
 
 ## Addons
-* Fabled Parties - [[Wiki]](https://github.com/magemonkeystudio/fabled-parties/wiki)  [[Git]](https://github.com/magemonkeystudio/fabled-parties)
-* Fabled Enchants - Wiki [Git](https://github.com/magemonkeystudio/fabled-enchants)
+* Fabled Parties - [[Spigot]](https://www.spigotmc.org/resources/fabled-addon-fabled-parties-by-magemonkey-studio-formerly-proskillapi-parties.96932/)  [[Wiki]](https://github.com/magemonkeystudio/fabled-parties/wiki)  [[Git]](https://github.com/magemonkeystudio/fabled-parties)
+* Fabled Enchants - [[Spigot]](https://www.spigotmc.org/resources/fabled-addon-fabled-enchants-by-magemonkey-studio-formerly-proenchantmetapi.98425/)  Wiki [[Git]](https://github.com/magemonkeystudio/fabled-enchants)
