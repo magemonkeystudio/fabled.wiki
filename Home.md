@@ -1,4 +1,7 @@
 ## Overview
+Fabled is a powerful plugin for creating classes and skills as part of an immersive RPG experience. The powerful online [Dynamic Editor](https://fabled.magemonkey.studio) allows nearly limitless possibilities for you to create truly unique abilities from a variety of mechanics. Pair this plugin with Fabled Enchants, Fabled Parties, and Divinity to complete your RPG experience!
+
+## Initial Setup
 * [Getting Started](getting-started)
 * [Making Your First Class](first-class)
 * [Making Your First Skill](first-skill)
@@ -13,5 +16,5 @@
 * [Supported Plugins](supported-plugins)
 
 ## Addons
-* [Fabled Parties](fabled-parties-home)
-* [Fabled Enchants](fabled-enchants-home)
+* Fabled Parties - [[Wiki]](https://github.com/magemonkeystudio/fabled-parties/wiki)  [[Git]](https://github.com/magemonkeystudio/fabled-parties)
+* Fabled Enchants - Wiki [Git](https://github.com/magemonkeystudio/fabled-enchants)
