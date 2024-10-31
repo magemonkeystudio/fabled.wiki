@@ -5,6 +5,7 @@ Default Placeholders
 
 These placeholders pertain to the player’s current/default group and can be accessed using the prefix %fabled_default_<variable>%
 
+```yaml
 * %fabled_default_currentlevel% Player’s current level
 * %fabled_default_maxlevel% Player’s maximum level
 * %fabled_default_currentmaxmana% Player’s maximum mana
@@ -28,11 +29,11 @@ These placeholders pertain to the player’s current/default group and can be ac
 * %fabled_default_scurrentrequiredexp% Player’s required experience points for the next level formatted
 * %fabled_default_currentavailableskillpoints% Player’s available skill points
 * %fabled_default_skillpoints% Player’s maximum available skill points
-
+```
 ## Player Placeholders
 
 These placeholders exclusively function if the player possesses data within the selected group. They begin with %fabled_player_<groupname>_<variable>%.
-
+```yaml
 * %fabled_player_<groupname>_attribute:<attributename>% Indicates how many points the player has in the specified attribute within the group.
 * %fabled_player_<groupname>_availableattributepoints% Shows the number of available attribute points the player has within the group.
 * %fabled_player_<groupname>_investedattributepoints% Specifies the number of invested attribute points the player has within the group.
@@ -50,11 +51,11 @@ These placeholders exclusively function if the player possesses data within the 
 * %fabled_player_<groupname>_scurrenthealth% Displays the available health of the player within the group in a formatted manner.
 * %fabled_player_<groupname>_smaxhealth% Displays the maximum health of the player within the group in a formatted manner.
 * %fabled_player_<groupname>_skillevel:<skillname>% Indicates the skill level of the player for the specified skill within the group.
-
+```
 ## Group Placeholders
 
 These placeholders display information about a group (the player does not have to be in that group to view). They start with %fabled_group_<groupname>_<variable>%.
-
+```yaml
 * %fabled_group_<groupname>_basehealth% The health at level 1 of this group.
 * %fabled_group_<groupname>_sbasehealth% The health at level 1 of this group, formatted.
 * %fabled_group_<groupname>_basemana% The mana at level 1 of this group.
@@ -75,11 +76,11 @@ These placeholders display information about a group (the player does not have t
 * %fabled_group_<groupname>_requiredexpat:<level>% The required experience the player would need at the chosen level.
 * %fabled_group_<groupname>_children% Returns the children of this group as a list. (Example: [Human, Orc, Troll])
 * %fabled_group_<groupname>_schildren% Returns the children of this group as a formatted list. (Example: Human, Orc, Troll)
-
+```
 ## Dynamic Editor Placeholders
 
 The following placeholders can only be used in our Dynamic Editor, they cannot be used with PAPI supported plugins.
-
+```yaml
 * {attr:cooldown} Displays the cooldown for the skill before it can be cast again.
 * {attr:mana} Displays the required amount of mana points needed to cast the skill.
 * {attr:cost} Displays the current amount of skill points allocated to the skill.
@@ -90,3 +91,4 @@ The following placeholders can only be used in our Dynamic Editor, they cannot b
 * {type} Displays the “Type” from the skill details page.
 * {name} Displays the “Name” from the skill details page.
 * {skill_points} Displays the player’s available skill points.
+```
