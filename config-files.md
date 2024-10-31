@@ -22,6 +22,7 @@ These files are located in the `/fabled/players` folder. These files are generat
 
 ## General Files
 
+* [Attributes.yml](attributes.yml)
 * [Commands.yml](commands-file)
 * [Config.yml](config-file)
 * [effects.yml](effects-file)
