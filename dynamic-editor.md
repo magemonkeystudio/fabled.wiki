@@ -8,6 +8,7 @@ The dynamic editor displays [groups](groups) as classes, but technically classes
 Skills are made of multiple components called triggers, targets, conditions and mechanics.
 ### Triggers
 Triggers are how skills are activated. Every skill needs a trigger.
+* See list of all triggers [here](triggers).
 ### Targets
 Targets tells the skill what it's going to target.
 ### Conditions
