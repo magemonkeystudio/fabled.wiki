@@ -57,10 +57,10 @@ The following is an example mythicmob skill that allows mythic mob’s to cast s
 * Change skillname to match the name of your skill.
 * Do not replace <mob.uuid> because MythicMobs handles this.
 
-<pre>
+```ymal
 Skills:
 - command{c="class mobcast <mob.uuid> skillname"} @Target ~onTimer:100
-</pre>
+```
 
 ## BetonQuest
 
