@@ -1,3 +1,6 @@
+* Attributes have been moved to the online editor
+* You no longer need to edit attributes.yml manually.
+
 ```yaml
 # Attributes.yml
 
