@@ -1,12 +1,10 @@
+## General
 * Attributes have been moved to the online editor
 * You no longer need to edit attributes.yml manually.
 
+## Stat Modifiers
+* These can also be used in the stat mechanic in the editor.
 ```yaml
-# Attributes.yml
-
-# For full details, visit
-# http://dev.bukkit.org/bukkit-plugins/skillapi/pages/attributes/
-
 # List of available stats to modify:
 #   armor            | Vanilla damage mitigation
 #   armor-toughness  | Secondary vanilla damage mitigation
@@ -42,120 +40,39 @@
 # {cost} - cost in attr points for an upgrade to the next stage.
 # {invested} - total spent attr points for the attr.
 # {ap} - current value of attr points.
-strength: 
-  display: 'Strength'
-  max: '999'
-  cost_base: '1'
-  cost_modifier: '0.0'
-  icon: 'ink sack'
-  'icon-data': '14'
-  'icon-lore': 
-  - '&6Strength &7(&2{amount}&7)'
-  - ''
-  - '&7Grants 2.5% increased'
-  - '&7non-skill damage per'
-  - '&7point invested.'
-  global: 
-    condition: '{ }'
-    mechanic: '{ }'
-    target: '{ }'
-  stats: 
-    'physical-damage': 'a*0.025+1*v'
-constitution: 
-  display: 'Constitution'
-  max: '999'
-  cost_base: '1'
-  cost_modifier: '0.0'
-  icon: 'ink sack'
-  'icon-data': '14'
-  'icon-lore': 
-  - '&6Strength &7(&2{amount}&7)'
-  - ''
-  - '&7Grants 2.5% increased'
-  - '&7non-skill damage per'
-  - '&7point invested.'
-  global: 
-    condition: '{ }'
-    mechanic: '{ }'
-    target: '{ }'
-  stats: 
-    'physical-damage': 'a*0.025+1*v'
-dexterity: 
-  display: 'Dexterity'
-  max: '999'
-  cost_base: '1'
-  cost_modifier: '0.0'
-  icon: 'ink sack'
-  'icon-data': '10'
-  'icon-lore': 
-  - '&6Dexterity &7(&2{amount}&7)'
-  - ''
-  - '&7Grants 2.5% increased'
-  - '&7range per point invested.'
-  global: 
-    condition: '{ }'
-    mechanic: '{ }'
-    target: 
-      'Cone-range': 'a*0.025+1*v'
-      'Linear-range': 'a*0.025+1*v'
-      'Location-range': 'a*0.025+1*v'
-      'Nearest-radius': 'a*0.025+1*v'
-      'Single-range': 'a*0.025+1*v'
-intelligence: 
-  display: 'Intelligence'
-  max: '999'
-  cost_base: '1'
-  cost_modifier: '0.0'
-  icon: 'ink sack'
-  'icon-data': '5'
-  'icon-lore': 
-  - '&6Intelligence &7(&2{amount}&7)'
-  - ''
-  - '&7Grants 2.5% increased'
-  - '&7skill damage per point'
-  - '&7invested.'
-  global: 
-    condition: '{ }'
-    mechanic: 
-      'Damage-value': 'a*0.025+1*v'
-    target: '{ }'
-Wisdom: 
-  display: 'Wisdom'
-  max: '999'
-  cost_base: '1'
-  cost_modifier: '0.0'
-  icon: 'ink sack'
-  'icon-data': '6'
-  'icon-lore': 
-  - '&6Spirit &7(&2{amount}&7)'
-  - ''
-  - '&7Grants 1 mana and 2.5%'
-  - '&7mana regeneration per'
-  - '&7point invested.'
-  global: 
-    condition: '{ }'
-    mechanic: '{ }'
-    target: '{ }'
-  stats: 
-    mana: 'a+v'
-    'mana-regen': 'a*0.025+1*v'
-charisma: 
-  display: 'Charisma'
-  max: '999'
-  cost_base: '1'
-  cost_modifier: '0.0'
-  icon: 'ink sack'
-  'icon-data': '1'
-  'icon-lore': 
-  - '&6Vitality &7(&2{amount}&7)'
-  - ''
-  - '&7Grants 1 health per'
-  - '&7point invested.'
-  global: 
-    condition: '{ }'
-    mechanic: '{ }'
-    target: '{ }'
-  stats: 
-    health: 'a+v'
+```
+## Dynamic Settings
+  
+Attributes can modify the settings for dynamic skills. They are organized by their category (Mechanic, Target, or Condition) and have the following format:
+  
+`<componentName>-<valueKey>: '<formula>'`
 
+An example which raises damage by 2% per attribute point:
+
+`Damage-value: 'a*0.02+1*v'`
+
+And another which causes more particle projectiles to be fired out:
+
+`Particle Projectile-amount: 'a*0.5+v'`
+
+You can add conditions to affect certain samples as well. Here's an example that only changes damage when the component has an Icon Key set to "example":
+
+`Damage-value: 'a*0.05+1*v:icon-key=example'`
+
+You can add multiple statements as well to target different groups. This example increases damage by 5% if the Icon Key is "example", and 2% for all other skills:
+
+`Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'`
+
+## Formulas
+
+### Flat Change
+
+```yaml
+a*<num>+v
+where <num> is the amount to change by per attribute point
+```
+### Percentage Change
+```yaml
+v(a*<num>+1)
+where <num> is the percentage as a decimal (e.g. 0.01 for 1%)
 ```
