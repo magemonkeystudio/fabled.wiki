@@ -1,4 +1,4 @@
-Since ECMA Script can interact with Java code, it is possible to deal damage using Fabled damage classifiers like so:
+## Since ECMA Script can interact with Java code, it is possible to deal damage using Fabled damage classifiers like so:
 
 ```javascript
 var amount = 1;
@@ -91,6 +91,104 @@ function attack(e) {
     } catch (err) {
         print("Unexpected error: " + err.message); // Catch any unexpected error and print the error message
     }
+}
+
+```
+
+
+# you can get a value from an attribute using this:
+
+```js
+function interact(t) {
+    // Import the necessary classes
+    var Bukkit = Java.type("org.bukkit.Bukkit");
+    var Class = Java.type("java.lang.Class");
+
+    var attributeKey = "Vitality";
+
+    // Function to dynamically load a class from the Fabled plugin
+    function loadFabledClass(className) {
+        var plugin = Bukkit.getPluginManager().getPlugin("Fabled");
+        if (!plugin) {
+            t.player.message("Error: Fabled plugin not found or not loaded.");
+            return null;
+        }
+        var classLoader = plugin.getClass().getClassLoader();
+        try {
+            return Class.forName(className, true, classLoader).static;
+        } catch (error) {
+            t.player.message("Error loading class " + className + ": " + error.message);
+            return null;
+        }
+    }
+
+    // Load classes from the Fabled API
+    var Fabled = loadFabledClass("studio.magemonkey.fabled.Fabled");
+    var PlayerAttributeModifier = loadFabledClass("studio.magemonkey.fabled.api.player.PlayerAttributeModifier");
+    var Operation = loadFabledClass("studio.magemonkey.fabled.api.enums.Operation");
+
+    if (!Fabled || !PlayerAttributeModifier || !Operation) {
+        t.player.message("Error: Some Fabled plugin classes could not be loaded.");
+        return;
+    }
+
+    // Get the player who interacted with the NPC
+    var player = Bukkit.getPlayer(t.player.getName());
+    if (!player) {
+        t.player.message("Error: Could not find the player.");
+        return;
+    }
+
+    // Retrieve player data through the Fabled API
+    var data = Fabled.getData(player);
+    if (!data) {
+        t.player.message("Error: Could not access player data.");
+        return;
+    }
+    // Get and display the current attribute value
+    var currentAttributeValue = data.getAttribute(attributeKey);
+    if (currentAttributeValue !== null) {
+        t.player.message("The current value of the attribute " + attributeKey + " is: " + currentAttributeValue);
+    } else {
+        t.player.message("Error: Attribute " + attributeKey + " not found.");
+    }
+}
+```
+
+# and you can use this to increase, decrease or multiply an attribute
+
+```js
+function interact(t) {
+    var Bukkit = Java.type("org.bukkit.Bukkit");
+    var Class = Java.type("java.lang.Class");
+    
+    var attributeKey = "Vitality";
+
+
+    // Function to dynamically load a class from the Fabled plugin
+    function loadFabledClass(className) {
+        var plugin = Bukkit.getPluginManager().getPlugin("Fabled");
+        return plugin ? Class.forName(className, true, plugin.getClass().getClassLoader()).static : null;
+    }
+
+    // Load classes from the Fabled API
+    var Fabled = loadFabledClass("studio.magemonkey.fabled.Fabled");
+    var PlayerAttributeModifier = loadFabledClass("studio.magemonkey.fabled.api.player.PlayerAttributeModifier");
+    var Operation = loadFabledClass("studio.magemonkey.fabled.api.enums.Operation");
+
+    if (!Fabled || !PlayerAttributeModifier || !Operation) return;
+
+    // Get the player who interacted with the NPC
+    var player = Bukkit.getPlayer(t.player.getName());
+    if (!player) return;
+
+    // Retrieve player data through the Fabled API
+    var data = Fabled.getData(player);
+    if (!data) return;
+
+    // Add a modifier to the specified attribute
+    var modifier = new PlayerAttributeModifier(attributeKey, 10, Operation.ADD_NUMBER, false);
+    data.addAttributeModifier(attributeKey, modifier, true);
 }
 
 ```
