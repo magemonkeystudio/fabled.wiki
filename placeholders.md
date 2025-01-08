@@ -1,94 +1,211 @@
-## Overview
+# Overview
 
-Placeholders enable you to showcase details about our plugin within lore and menus. These placeholders seamlessly integrate with PlaceholderAPI.
-Default Placeholders
+Placeholders enable you to showcase details about our plugin within lore, menus and huds. All placeholders, except the dynamic editor ones, will seamlessly integrate with PlaceholderAPI and can be used anywhere in which it is supported.
 
-These placeholders pertain to the player’s current/default group and can be accessed using the prefix %fabled_default_<variable>%
+Some important things to know:
 
+- [_group] is optional and if left out, the Placeholder will default to the main-class-group in config.yml.
+- [_attribute] is optional and if left out, the Placeholder will default to all attributes if applicable.
+- [f] is optional and will change a result to be in a nicer format for GUI displays, etc. For example, including [f] where viable will remove color codes, use an integer, or make a nice list.
+- All other Placeholder fill-ins are mandatory and failure to include them may cause unexpected results.
+
+## Class
+These placeholders contain information related to a player's class and leveling. They can be used to get information regarding specific groups, etc.
 ```yaml
-* %fabled_default_currentlevel% Player’s current level
-* %fabled_default_maxlevel% Player’s maximum level
-* %fabled_default_currentmaxmana% Player’s maximum mana
-* %fabled_default_scurrentmaxmana% Player’s maximum mana formatted
-* %fabled_default_currentmana% Player’s available mana
-* %fabled_default_scurrentmana% Player’s available mana formatted
-* %fabled_default_currentmaxhealth% Player’s maximum health
-* %fabled_default_scurrentmaxhealth% Player’s maximum health formatted
-* %fabled_default_currenthealth% Player’s available health
-* %fabled_default_scurrenthealth% Player’s available health formatted
-* %fabled_default_currentmananame% Player’s current group’s mana name
-* %fabled_default_scurrentmananame% Player’s current group’s mana name formatted
-* %fabled_default_currentgroupname% Player’s current group name
-* %fabled_default_currentclassname% Player’s current class name
-* %fabled_default_currentavailableattributepoints% Player’s available attribute points
-* %fabled_default_currentprefix% Player’s current group’s prefix
-* %fabled_default_scurrentprefix% Player’s current group’s prefix formatted
-* %fabled_default_currentexp% Player’s experience points (exp)
-* %fabled_default_scurrentexp% Player’s experience points (exp) formatted
-* %fabled_default_currentrequiredexp% Player’s required experience points for the next level
-* %fabled_default_scurrentrequiredexp% Player’s required experience points for the next level formatted
-* %fabled_default_currentavailableskillpoints% Player’s available skill points
-* %fabled_default_skillpoints% Player’s maximum available skill points
+* %fabled_level[_group]%
+    - Result: Player's current class level.
+    - Default Value: "0"
+* %fabled_maxlevel[_group]%
+    - Result: Player's current class maximum level.
+    - Default Value: "0"
+* %fabled_totallevel% 
+    - Result: Player's combined level of all groups.
+    - Default Value: "0"
+* %fabled_totalmaxlevel%
+    - Result: Player's maximum combined level of all groups.
+    - Default Value: "0"
+* %fabled_[f]prefix[_group]%
+    - Result: Player's class prefix.
+    - Default Value: ""
+    - Formatted: Removes Color Code
+* %fabled_[f]class[_group]%
+    - Result: Player's current class name.
+    - Default Value: ""
+    - Formatted: Removes Color Code
+* %fabled_parent[_group]%
+    - Result: Player's parent of their class.
+    - Default Value: ""
+* %fabled_[f]children[_group]%
+    - Result: Player's children of their class.
+    - Default Value: "[]"
+    - Formatted: Removes Brackets
 ```
-## Player Placeholders
-
-These placeholders exclusively function if the player possesses data within the selected group. They begin with %fabled_player_<groupname>_<variable>%.
+## Health
+These placeholders contain information related to a player's health. They can be used to get information regarding specific groups, etc.
 ```yaml
-* %fabled_player_<groupname>_attribute:<attributename>% Indicates how many points the player has in the specified attribute within the group.
-* %fabled_player_<groupname>_availableattributepoints% Shows the number of available attribute points the player has within the group.
-* %fabled_player_<groupname>_investedattributepoints% Specifies the number of invested attribute points the player has within the group.
-* %fabled_player_<group>_availableskillpoints% Displays the available skill points the player has within the group.
-* %fabled_player_<groupname>_mainclass% Provides the name of the group for the player.
-* %fabled_player_<groupname>_currentexp% Represents the current experience points of the player within the group.
-* %fabled_player_<groupname>_requiredexp% Represents the required experience points for the player within the group.
-* %fabled_player_<groupname>_scurrentexp% Displays the current experience points of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_srequiredexp% Displays the required experience points of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_level% Indicates the level of the player within the group.
-* %fabled_player_<groupname>_currentmana% Represents the available mana of the player within the group.
-* %fabled_player_<groupname>_maxmana% Represents the maximum mana of the player within the group.
-* %fabled_player_<groupname>_scurrentmana% Displays the available mana of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_smaxmana% Displays the maximum mana of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_scurrenthealth% Displays the available health of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_smaxhealth% Displays the maximum health of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_skillevel:<skillname>% Indicates the skill level of the player for the specified skill within the group.
+* %fabled_[f]health%
+    - Result: Player's current health.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]maxhealth%
+    - Result: Player's current max health.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]basehealth[_group]%
+    - Result: Player's current base health of their class.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]healthat_[level][_group]%
+    - Result: Player's health at the specified level of their class.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_healthscale[_group]%
+    - Result: Player's amount of health that increases per level.
+    - Default Value: "0.0"
 ```
-## Group Placeholders
 
-These placeholders display information about a group (the player does not have to be in that group to view). They start with %fabled_group_<groupname>_<variable>%.
+## Mana
+These placeholders contain information related to a player's mana. They can be used to get information regarding specific groups, etc.
 ```yaml
-* %fabled_group_<groupname>_basehealth% The health at level 1 of this group.
-* %fabled_group_<groupname>_sbasehealth% The health at level 1 of this group, formatted.
-* %fabled_group_<groupname>_basemana% The mana at level 1 of this group.
-* %fabled_group_<groupname>_sbasemana% The mana at level 1 of this group, formatted.
-* %fabled_group_<groupname>_healthat:<level>% The health the player would have at the chosen level.
-* %fabled_group_<groupname>_shealthat:<level>% The health the player would have at the chosen level, formatted.
-* %fabled_group_<groupname>_healthscale% How much health scales per level of this group.
-* %fabled_group_<groupname>_manaat:<level>% The mana the player would have at the chosen level.
-* %fabled_group_<groupname>_smanaat:<level>% The mana the player would have at the chosen level, formatted.
-* %fabled_group_<groupname>_mananame% The mana name for this group.
-* %fabled_group_<groupname>_smananame% The mana name for this group, formatted.
-* %fabled_group_<groupname>_manaregen% The mana regen for this group.
-* %fabled_group_<groupname>_manascale% How much mana scales per level of this group.
-* %fabled_group_<groupname>_maxlevel% The max level for this group.
-* %fabled_group_<groupname>_parent% The parent group of this group. (Example: Human > Blacksmith).
-* %fabled_group_<groupname>_prefix% The prefix for this group.
-* %fabled_group_<groupname>_sprefix% The prefix for this group, formatted.
-* %fabled_group_<groupname>_requiredexpat:<level>% The required experience the player would need at the chosen level.
-* %fabled_group_<groupname>_children% Returns the children of this group as a list. (Example: [Human, Orc, Troll])
-* %fabled_group_<groupname>_schildren% Returns the children of this group as a formatted list. (Example: Human, Orc, Troll)
+* %fabled_[f]mana%
+    - Result: Player's current mana.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]maxmana%
+    - Result: Player's current max mana.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]mananame%
+    - Result: Player's current mana name.
+    - Default Value: ""
+    - Formatted: Removes Color Code
+* %fabled_[f]basemana[_group]%
+    - Result: Player's current base mana of their class.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]manaregen[_group]%
+    - Result: Player's current mana regeneration rate.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]manaat_[level][_group]%
+    - Result: Player's mana at the specified level of their class.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_manascale[_group]%
+    - Result: Player's amount of mana that increases per level.
+    - Default Value: "0.0"
+```
+## Leveling
+These placeholders contain information related to a player's leveling. They can be used to get information regarding specific groups, etc.
+```yaml
+* %fabled_attribute[_attribute]%
+    - Result: Player's points invested in an attribute. If no attribute is specified, all invested points are shown instead.
+    - Default Value: "0"
+* %fabled_attributepoints%
+    - Result: Player's unspent attribute points.
+    - Default Value: "0"
+* %fabled_[f]currentexp[_group]%
+    - Result: Player's current experience points for their class.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]requiredexp[_group]%
+    - Result: Player's required experience points for their next class level.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]requiredexpat_[level][_group]%
+    - Result: Player's required experience points for the specified class level.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_skillpoints[_group]%
+    - Result: Player's skill points.
+    - Default Value: "0"
+```
+## Accounts
+These placeholders contain information related to a player's accounts. They can be used to get information regarding specific groups, etc.
+```yaml
+* %fabled_accounts%
+    - Result: The number of accounts a player currently has.
+* %fabled_accountlimit%
+    - Result: The maximum number of accounts a player can have.
+* %fabled_currentaccount%
+    - Result: The current account the player is using.
+* %fabled_accountinfo_[id]_[Fabled Placeholder]%
+    - Result: Returns the specified Fabled Placeholder for a given account ID.
+    - Example: %fabled_accountinfo_1_class% will return the class name for the account with an ID of 1.
+```
+## Variables
+These placeholders contain information related to Flags and Variables. They can be used to get additional information for Players.
+```yaml
+* %fabled_flag_[flagname]%
+    - Result: Whether the specified flag is set or not.
+    - Default Value: "false"
+* %fabled_flagleft_[flagname]%
+    - Result: Remaining time that the specified flag is set for.
+    - Default Value: "0"
+* %fabled_[f]value_[valuename]%
+    - Result: Value stores for the specified value.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+```
+## Skill
+These placeholders contain information regarding player skills. Specific Placeholders can only be used when using the "ACTION_BAR" mode in config.yml.
+```yaml
+* %fabled_skilllevel_[skillname]%
+    - Result: Current level of the specified skill.
+    - Default Value: "0"
+* %fabled_casting%
+    - Result: Whether the player is currently skill casting or not.
+    - Default Value: "false"
+* %fabled_[f]manacost_[skillname]%
+    - Result: Mana cost of the specified skill.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]cooldown_[skillname]%
+    - Result: Cooldown of the specified skill.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]cooldownleft_[skillname]%
+    - Result: Remaining cooldown of the specified skill.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_actionbar_[slot]%
+    - Result: Name of the skill found in the specified slot (1-8) if the ACTION_BAR is being used.
+    - Default Value: ""
+* %fabled_[f]actionbarmanacost_[slot]%
+    - Result: Mana cost of the skill found in the specified slot (1-8) if the ACTION_BAR is being used.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]actionbarcooldown_[slot]%
+    - Result: Cooldown of the skill found in the specified slot (1-8) if the ACTION_BAR is being used.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]actionbarcooldownleft_[slot]%
+    - Result: Remaining cooldown of the skill found in the specified slot (1-8) if the ACTION_BAR is being used.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
 ```
 ## Dynamic Editor Placeholders
 
 The following placeholders can only be used in our Dynamic Editor, they cannot be used with PAPI supported plugins.
 ```yaml
-* {attr:cooldown} Displays the cooldown for the skill before it can be cast again.
-* {attr:mana} Displays the required amount of mana points needed to cast the skill.
-* {attr:cost} Displays the current amount of skill points allocated to the skill.
-* {req:cost} Displays the required skill point cost to level up the skill.
-* {attr:level} Displays the current level of the skill.
-* {req:level} Displays the required level for the skill.
-* {level}/{max} Displays the skill’s current level and maximum level.
-* {type} Displays the “Type” from the skill details page.
-* {name} Displays the “Name” from the skill details page.
-* {skill_points} Displays the player’s available skill points.
+* {attr:cooldown}
+   - Result: Displays the cooldown for the skill before it can be cast again.
+* {attr:mana} 
+   - Result: Displays the required amount of mana points needed to cast the skill.
+* {attr:cost}
+    Result: Displays the current amount of skill points allocated to the skill.
+* {req:cost}
+    Result: Displays the required skill point cost to level up the skill.
+* {attr:level} 
+    Result: Displays the current level of the skill.
+* {req:level} 
+    Result: Displays the required level for the skill.
+* {level}/{max}
+    Result: Displays the skill’s current level and maximum level.
+* {type} 
+    Result: Displays the “Type” from the skill details page.
+* {name} 
+    Result: Displays the “Name” from the skill details page.
+* {skill_points} 
+    Result: Displays the player’s available skill points.
 ```
