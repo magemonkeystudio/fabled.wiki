@@ -6,7 +6,7 @@ Some important things to know:
 
 - [_group] is optional and if left out, the Placeholder will default to the main-class-group in config.yml.
 - [_attribute] is optional and if left out, the Placeholder will default to all attributes if applicable.
-- [f] is optional and will change a result to be in a nicer format for GUI displays, etc. For example, including [f] where viable will remove color codes, use an integer, or make a nice list.
+- [f] is optional and will change the result to be formatted for GUI displays, etc. For example, including [f] where viable will remove color codes, use an integer, or make a nice list.
 - All other Placeholder fill-ins are mandatory and failure to include them may cause unexpected results.
 
 ## Class
