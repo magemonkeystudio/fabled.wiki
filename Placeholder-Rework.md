@@ -165,25 +165,26 @@ These placeholders contain information regarding player skills. Specific Placeho
 * %fabled_skillcost_[skillname]%
     - Result: Number of skill points needed to upgrade the specified skill.
     - Default Value: "0"
-* %fabled_[f]manacost_[skillname]%
+* %fabled_[f]skillmanacost_[skillname]%
     - Result: Mana cost of the specified skill.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
-* %fabled_[f]cooldown_[skillname]%
+* %fabled_[f]skillcooldown_[skillname]%
     - Result: Cooldown of the specified skill.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
-* %fabled_[f]cooldownleft_[skillname]%
+* %fabled_[f]skillcooldownleft_[skillname]%
     - Result: Remaining cooldown of the specified skill.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
-* %fabled_skillmessage_[skillname]%
+* %fabled_[f]skillmessage_[skillname]%
     - Result: The cast message of the specified skill.
     - Default Value: ""
+    - Formatted: Removes Color Code
 * %fabled_skillmodeldata_[skillname]%
     - Result: The model data of the specified skill.
     - Default Value: "0"
-* %fabled_skilllist%
+* %fabled_[f]skilllist%
     - Result: Returns a list of all the skills the player currently owns.
     - Default Value: "[]"
     - Formatted: Removes Brackets
@@ -192,7 +193,7 @@ These placeholders contain information regarding player skills. Specific Placeho
     - Default Value: ""
 * %fabled_skilllistinfo_[slot]_[Skill Placeholder]%
     - Result: Returns information of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
-    - Usage: %fabled_skillinfo_1_manacost% will return the mana cost for the first skill in the Skill List.
+    - Usage: %fabled_skillinfo_1_skillmanacost% will return the mana cost for the first skill in the Skill List.
 * %fabled_textcasting%
     - Result: Whether the player currently has their skill casting visible or not. Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
     - Default Value: "false"
@@ -201,32 +202,7 @@ These placeholders contain information regarding player skills. Specific Placeho
     - Default Value: ""
 * %fabled_textcastinginfo_[slot]_[Skill Placeholder]%
     - Result: Returns the specified Skill Placeholder for a given slot ID (1-8). Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
-    - Usage: %fabled_castinginfo_1_manacost% will return the mana cost for the skill in slot 1.
-
-## Casting
-These placeholders contain information regarding player skill casting. These specific Placeholders can only be used when using the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
-* %fabled_iscasting%
-    - Result: Whether the player currently has their skill casting visible or not.
-    - Default Value: "false"
-* %fabled_castingname_[slot]%
-    - Result: Name of the skill found in the specified slot.
-    - Default Value: ""
-* %fabled_[f]castinglevel_[slot]%
-    - Result: Level of the skill found in the specified slot.
-    - Default Value: "0.0"
-    - Formatted: Converts to Integer
-* %fabled_[f]castingmana_[slot]%
-    - Result: Mana cost of the skill found in the specified slot.
-    - Default Value: "0.0"
-    - Formatted: Converts to Integer
-* %fabled_[f]castingcooldown_[slot]%
-    - Result: Cooldown of the skill found in the specified slot.
-    - Default Value: "0.0"
-    - Formatted: Converts to Integer
-* %fabled_[f]castingcooldownleft_[slot]%
-    - Result: Remaining cooldown of the skill found in the specified slot.
-    - Default Value: "0.0"
-    - Formatted: Converts to Integer
+    - Usage: %fabled_castinginfo_1_skillmanacost% will return the mana cost for the skill in slot 1.
 ```
 ## Dynamic Editor Placeholders
 
