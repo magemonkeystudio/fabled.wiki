@@ -188,10 +188,10 @@ These placeholders contain information regarding player skills. Specific Placeho
     - Result: Returns a list of all the skills the player currently owns.
     - Default Value: "[]"
     - Formatted: Removes Brackets
-* %fabled_skillname_[slot]%
+* %fabled_skillsname_[slot]%
     - Result: Returns the name of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
     - Default Value: ""
-* %fabled_skillinfo_[slot]_[Skill Placeholder]%
+* %fabled_skillsinfo_[slot]_[Skill Placeholder]%
     - Result: Returns information of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
     - Usage: %fabled_skillinfo_1_skillmanacost% will return the mana cost for the first skill in the Skill List.
 * %fabled_casting%
