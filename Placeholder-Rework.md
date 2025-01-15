@@ -153,9 +153,6 @@ These placeholders contain information regarding player skills. Specific Placeho
 * %fabled_skilllevel_[skillname]%
     - Result: Current level of the specified skill.
     - Default Value: "0"
-* %fabled_casting%
-    - Result: Whether the player is currently skill casting or not.
-    - Default Value: "false"
 * %fabled_[f]manacost_[skillname]%
     - Result: Mana cost of the specified skill.
     - Default Value: "0.0"
@@ -168,19 +165,41 @@ These placeholders contain information regarding player skills. Specific Placeho
     - Result: Remaining cooldown of the specified skill.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
-* %fabled_actionbar_[slot]%
-    - Result: Name of the skill found in the specified slot (1-8) if the ACTION_BAR is being used.
+* %fabled_skilllist%
+    - Result: Returns a list of all the skills the player currently owns.
+    - Default Value: "[]"
+    - Formatted: Removes Brackets
+* %fabled_skilllistinfo_[slot]_[Skill Placeholder]%
+    - Result: Returns information of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
+    - Formatted: Removes Brackets
+* %fabled_iscasting%
+    - Result: Whether the player currently has their skill casting visible or not. Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
+    - Default Value: "false"
+* %fabled_castinginfo_[slot]_[Skill Placeholder]%
+    - Result: Returns the specified Skill Placeholder for a given slot ID (1-8). Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
+
+## Casting
+These placeholders contain information regarding player skill casting. These specific Placeholders can only be used when using the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
+* %fabled_iscasting%
+    - Result: Whether the player currently has their skill casting visible or not.
+    - Default Value: "false"
+* %fabled_castingname_[slot]%
+    - Result: Name of the skill found in the specified slot.
     - Default Value: ""
-* %fabled_[f]actionbarmanacost_[slot]%
-    - Result: Mana cost of the skill found in the specified slot (1-8) if the ACTION_BAR is being used.
+* %fabled_[f]castinglevel_[slot]%
+    - Result: Level of the skill found in the specified slot.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
-* %fabled_[f]actionbarcooldown_[slot]%
-    - Result: Cooldown of the skill found in the specified slot (1-8) if the ACTION_BAR is being used.
+* %fabled_[f]castingmana_[slot]%
+    - Result: Mana cost of the skill found in the specified slot.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
-* %fabled_[f]actionbarcooldownleft_[slot]%
-    - Result: Remaining cooldown of the skill found in the specified slot (1-8) if the ACTION_BAR is being used.
+* %fabled_[f]castingcooldown_[slot]%
+    - Result: Cooldown of the skill found in the specified slot.
+    - Default Value: "0.0"
+    - Formatted: Converts to Integer
+* %fabled_[f]castingcooldownleft_[slot]%
+    - Result: Remaining cooldown of the skill found in the specified slot.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
 ```
