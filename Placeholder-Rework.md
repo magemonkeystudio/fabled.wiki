@@ -131,7 +131,7 @@ These placeholders contain information related to a player's accounts. They can 
     - Result: The current account the player is using.
 * %fabled_accountinfo_[id]_[Fabled Placeholder]%
     - Result: Returns the specified Fabled Placeholder for a given account ID.
-    - Example: %fabled_accountinfo_1_class% will return the class name for the account with an ID of 1.
+    - Usage: %fabled_accountinfo_1_class% will return the class name for the account with an ID of 1.
 ```
 ## Variables
 These placeholders contain information related to Flags and Variables. They can be used to get additional information for Players.
@@ -153,6 +153,18 @@ These placeholders contain information regarding player skills. Specific Placeho
 * %fabled_skilllevel_[skillname]%
     - Result: Current level of the specified skill.
     - Default Value: "0"
+* %fabled_skillmaxlevel_[skillname]%
+    - Result: Maximum level of the specified skill.
+    - Default Value: "0"
+* %fabled_skillrequiredlevel_[skillname]%
+    - Result: The required class level to be able to unlock the specified skill.
+    - Default Value: "0"
+* %fabled_skilltype_[skillname]%
+    - Result: Defined type of the specified skill.
+    - Default Value: ""
+* %fabled_skillcost_[skillname]%
+    - Result: Number of skill points needed to upgrade the specified skill.
+    - Default Value: "0"
 * %fabled_[f]manacost_[skillname]%
     - Result: Mana cost of the specified skill.
     - Default Value: "0.0"
@@ -165,18 +177,31 @@ These placeholders contain information regarding player skills. Specific Placeho
     - Result: Remaining cooldown of the specified skill.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
+* %fabled_skillmessage_[skillname]%
+    - Result: The cast message of the specified skill.
+    - Default Value: ""
+* %fabled_skillmodeldata_[skillname]%
+    - Result: The model data of the specified skill.
+    - Default Value: "0"
 * %fabled_skilllist%
     - Result: Returns a list of all the skills the player currently owns.
     - Default Value: "[]"
     - Formatted: Removes Brackets
+* %fabled_skilllistname_[slot]%
+    - Result: Returns the name of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
+    - Default Value: ""
 * %fabled_skilllistinfo_[slot]_[Skill Placeholder]%
     - Result: Returns information of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
-    - Formatted: Removes Brackets
-* %fabled_iscasting%
+    - Usage: %fabled_skillinfo_1_manacost% will return the mana cost for the first skill in the Skill List.
+* %fabled_textcasting%
     - Result: Whether the player currently has their skill casting visible or not. Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
     - Default Value: "false"
-* %fabled_castinginfo_[slot]_[Skill Placeholder]%
+* %fabled_textcastingname_[slot]%
+    - Result: Returns the name of the skill for a given slot ID (1-8). Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
+    - Default Value: ""
+* %fabled_textcastinginfo_[slot]_[Skill Placeholder]%
     - Result: Returns the specified Skill Placeholder for a given slot ID (1-8). Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
+    - Usage: %fabled_castinginfo_1_manacost% will return the mana cost for the skill in slot 1.
 
 ## Casting
 These placeholders contain information regarding player skill casting. These specific Placeholders can only be used when using the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
