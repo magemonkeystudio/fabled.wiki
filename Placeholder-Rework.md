@@ -189,11 +189,11 @@ These placeholders contain information regarding player skills. Specific Placeho
     - Result: The model data of the specified skill.
     - Default Value: "0"
 * %fabled_[f]skills%
-    - Result: Returns a list of all the skills the player currently owns.
+    - Result: Returns an alphabetized list of all the skills the player can level.
     - Default Value: "[]"
     - Formatted: Removes Brackets
 * %fabled_skillsname_[slot]%
-    - Result: Returns the name of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
+    - Result: Returns the name of the skill at the specified index that the player can level. Starts at 1 and has no upper bound.
     - Default Value: ""
 * %fabled_skillsinfo_[slot]_[Fabled Skill Placeholder]%
     - Result: Returns information of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
