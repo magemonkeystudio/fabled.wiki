@@ -195,7 +195,7 @@ These placeholders contain information regarding player skills. Specific Placeho
 * %fabled_skillsname_[slot]%
     - Result: Returns the name of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
     - Default Value: ""
-* %fabled_skillsinfo_[slot]_[Skill Placeholder]%
+* %fabled_skillsinfo_[slot]_[Fabled Skill Placeholder]%
     - Result: Returns information of the skill at the specified index that the player currently owns. Starts at 1 and has no upper bound.
     - Usage: %fabled_skillinfo_1_skillmanacost% will return the mana cost for the first skill in the Skill List.
 * %fabled_casting%
@@ -204,7 +204,7 @@ These placeholders contain information regarding player skills. Specific Placeho
 * %fabled_castingname_[slot]%
     - Result: Returns the name of the skill for a given slot ID (1-8). Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
     - Default Value: ""
-* %fabled_castinginfo_[slot]_[Skill Placeholder]%
+* %fabled_castinginfo_[slot]_[Fabled Skill Placeholder]%
     - Result: Returns the specified Skill Placeholder for a given slot ID (1-8). Can only be used with the "ACTION_BAR", "TITLE", "SUBTITLE", or "CHAT" casting modes in config.yml.
     - Usage: %fabled_castinginfo_1_skillmanacost% will return the mana cost for the skill in slot 1.
 ```
