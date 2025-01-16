@@ -235,10 +235,10 @@ The following placeholders can only be used in our Dynamic Editor, they cannot b
 ```
 
 ## Legacy Placeholders
-The following placeholders are marked for removal and not recommended for usage. Their old usage as well as new placeholder are listed below.
-```yaml
-#- Default -# 
+The following placeholders are marked for removal and not recommended for usage. Here you will be able to find their old usage as well as the new Placeholder that has replaced them.
 
+### Default
+```yaml
 * %fabled_default_currentlevel% 
    - Result: Player’s current level
    - New Placeholder: %fabled_level%
@@ -305,9 +305,9 @@ The following placeholders are marked for removal and not recommended for usage.
 * %fabled_default_currentavailableskillpoints% 
    - Result: Player’s available skill points
    - New Placeholder: %fabled_skillpoints%
-
-#- Player -#
-
+```
+### Player
+```yaml
 * %fabled_player_[group]_attribute:[attributename]% 
    - Result: Indicates how many points the player has in the specified attribute within the group.
    - New Placeholder: %fabled_attribute[_attribute]%
@@ -365,8 +365,9 @@ The following placeholders are marked for removal and not recommended for usage.
 * %fabled_player_[group]_skillevel:[skillname]% 
    - Result: Indicates the skill level of the player for the specified skill within the group.
    - New Placeholder: %fabled_skilllevel_[skillname]%
-
-#- Group -#
+```
+### Group
+```yaml
 * %fabled_group_[group]_basehealth% 
    - Result: The health at level 1 of this group.
    - New Placeholder: %fabled_basehealth[_group]%
