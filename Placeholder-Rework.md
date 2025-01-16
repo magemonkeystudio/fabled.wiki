@@ -231,119 +231,199 @@ The following placeholders can only be used in our Dynamic Editor, they cannot b
 ```
 
 ## Legacy Placeholders
-The following placeholders are marked for removal and not recommended for usage. Their old usage as well as new counterpart are listed below.
+The following placeholders are marked for removal and not recommended for usage. Their old usage as well as new placeholder are listed below.
 ```yaml
-
 #- Default -# 
 
 * %fabled_default_currentlevel% 
    - Result: Player’s current level
+   - New Placeholder: %fabled_level%
 * %fabled_default_maxlevel% 
    - Result: Player’s maximum level
+   - New Placeholder: %fabled_maxlevel%
 * %fabled_default_currentmaxmana% 
    - Result: Player’s maximum mana
+   - New Placeholder: %fabled_maxmana%
 * %fabled_default_scurrentmaxmana% 
    - Result: Player’s maximum mana formatted
+   - New Placeholder: %fabled_fmaxmana%
 * %fabled_default_currentmana% 
    - Result: Player’s available mana
+   - New Placeholder: %fabled_mana%
 * %fabled_default_scurrentmana% 
    - Result: Player’s available mana formatted
+   - New Placeholder: %fabled_fmana%
 * %fabled_default_currentmaxhealth% 
    - Result: Player’s maximum health
+   - New Placeholder: %fabled_maxhealth%
 * %fabled_default_scurrentmaxhealth% 
    - Result: Player’s maximum health formatted
+   - New Placeholder: %fabled_fmaxhealth%
 * %fabled_default_currenthealth% 
    - Result: Player’s available health
+   - New Placeholder: %fabled_health%
 * %fabled_default_scurrenthealth% 
    - Result: Player’s available health formatted
+   - New Placeholder: %fabled_fhealth%
 * %fabled_default_currentmananame% 
    - Result: Player’s current group’s mana name
+   - New Placeholder: %fabled_mananame%
 * %fabled_default_scurrentmananame% 
    - Result: Player’s current group’s mana name formatted
+   - New Placeholder: %fabled_fmananame%
 * %fabled_default_currentgroupname% 
    - Result: Player’s current group name
+   - New Placeholder: N/A
 * %fabled_default_currentclassname% 
    - Result: Player’s current class name
+   - New Placeholder: %fabled_class%
 * %fabled_default_currentavailableattributepoints% 
    - Result: Player’s available attribute points
+   - New Placeholder: %fabled_attributepoints%
 * %fabled_default_currentprefix% 
    - Result: Player’s current group’s prefix
+   - New Placeholder: %fabled_prefix%
 * %fabled_default_scurrentprefix% 
    - Result: Player’s current group’s prefix formatted
+   - New Placeholder: %fabled_fprefix%
 * %fabled_default_currentexp% 
    - Result: Player’s experience points (exp)
+   - New Placeholder: %fabled_currentexp%
 * %fabled_default_scurrentexp% 
    - Result: Player’s experience points (exp) formatted
+   - New Placeholder: %fabled_fcurrentexp%
 * %fabled_default_currentrequiredexp% 
    - Result: Player’s required experience points for the next level
+   - New Placeholder: %fabled_requiredexp%
 * %fabled_default_scurrentrequiredexp% 
    - Result: Player’s required experience points for the next level formatted
+   - New Placeholder: %fabled_frequiredexp%
 * %fabled_default_currentavailableskillpoints% 
    - Result: Player’s available skill points
+   - New Placeholder: %fabled_skillpoints%
 * %fabled_default_skillpoints% 
    - Result: Player’s maximum available skill points
+   - New Placeholder: N/A
 
 #- Player -#
 
-* %fabled_player_<groupname>_attribute:<attributename>% 
+* %fabled_player_[group]_attribute:[attributename]% 
    - Result: Indicates how many points the player has in the specified attribute within the group.
-* %fabled_player_<groupname>_availableattributepoints% 
+   - New Placeholder: %fabled_attribute[_attribute]%
+* %fabled_player_[group]_availableattributepoints% 
    - Result: Shows the number of available attribute points the player has within the group.
-* %fabled_player_<groupname>_investedattributepoints% 
+   - New Placeholder: %fabled_attributepoints%
+* %fabled_player_[group]_investedattributepoints% 
    - Result: Specifies the number of invested attribute points the player has within the group.
-* %fabled_player_<group>_availableskillpoints% 
+   - New Placeholder: %fabled_attribute%
+* %fabled_player_[group]_availableskillpoints% 
    - Result: Displays the available skill points the player has within the group.
-* %fabled_player_<groupname>_mainclass% 
+   - New Placeholder: %fabled_skillpoints[_group]%
+* %fabled_player_[group]_mainclass% 
    - Result: Provides the name of the group for the player.
-* %fabled_player_<groupname>_currentexp% 
+   - New Placeholder: %fabled_class[_group]%
+* %fabled_player_[group]_currentexp% 
    - Result: Represents the current experience points of the player within the group.
-* %fabled_player_<groupname>_requiredexp% 
-   - Result: Represents the required experience points for the player within the group.
-* %fabled_player_<groupname>_scurrentexp% 
+   - New Placeholder: %fabled_currentexp[_group]%
+* %fabled_player_[group]_scurrentexp% 
    - Result: Displays the current experience points of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_srequiredexp% 
+   - New Placeholder: %fabled_fcurrentexp[_group]%
+* %fabled_player_[group]_requiredexp% 
+   - Result: Represents the required experience points for the player within the group.
+   - New Placeholder: %fabled_requiresexp[_group]%
+* %fabled_player_[group]_srequiredexp% 
    - Result: Displays the required experience points of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_level% 
+   - New Placeholder: %fabled_frequiredexp[_group]%
+* %fabled_player_[group]_level% 
    - Result: Indicates the level of the player within the group.
-* %fabled_player_<groupname>_currentmana% 
-   - Result: Represents the available mana of the player within the group.
-* %fabled_player_<groupname>_maxmana% 
-   - Result: Represents the maximum mana of the player within the group.
-* %fabled_player_<groupname>_scurrentmana% 
-   - Result: Displays the available mana of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_smaxmana% 
-   - Result: Displays the maximum mana of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_scurrenthealth% 
+   - New Placeholder: %fabled_level[_group]%
+* %fabled_player_[group]_currenthealth% 
+   - Result: Displays the available health of the player within the group.
+   - New Placeholder: %fabled_health%
+* %fabled_player_[group]_scurrenthealth% 
    - Result: Displays the available health of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_smaxhealth% 
+   - New Placeholder: %fabled_fhealth%
+* %fabled_player_[group]_maxhealth% 
+   - Result: Displays the maximum health of the player within the group.
+   - New Placeholder: %fabled_maxhealth%
+* %fabled_player_[group]_smaxhealth% 
    - Result: Displays the maximum health of the player within the group in a formatted manner.
-* %fabled_player_<groupname>_skillevel:<skillname>% 
+   - New Placeholder: %fabled_fmaxhealth%
+* %fabled_player_[group]_currentmana% 
+   - Result: Represents the available mana of the player within the group.
+   - New Placeholder: %fabled_mana%
+* %fabled_player_[group]_scurrentmana% 
+   - Result: Displays the available mana of the player within the group in a formatted manner.
+   - New Placeholder: %fabled_fmana%
+* %fabled_player_[group]_maxmana% 
+   - Result: Represents the maximum mana of the player within the group.
+   - New Placeholder: %fabled_maxmana%
+* %fabled_player_[group]_smaxmana% 
+   - Result: Displays the maximum mana of the player within the group in a formatted manner.
+   - New Placeholder: %fabled_fmaxmana%
+* %fabled_player_[group]_skillevel:[skillname]% 
    - Result: Indicates the skill level of the player for the specified skill within the group.
+   - New Placeholder: %fabled_skilllevel_[skillname]%
 
 #- Group -#
-* %fabled_group_<groupname>_basehealth% 
+* %fabled_group_[group]_basehealth% 
    - Result: The health at level 1 of this group.
-* %fabled_group_<groupname>_sbasehealth% 
+   - New Placeholder: %fabled_basehealth[_group]%
+* %fabled_group_[group]_sbasehealth% 
    - Result: The health at level 1 of this group, formatted.
-* %fabled_group_<groupname>_basemana% 
+   - New Placeholder: %fabled_fbasehealth[_group]
+* %fabled_group_[group]_basemana% 
    - Result: The mana at level 1 of this group.
-* %fabled_group_<groupname>_sbasemana% 
+   - New Placeholder: %fabled_basemana[_group]%
+* %fabled_group_[group]_sbasemana% 
    - Result: The mana at level 1 of this group, formatted.
-* %fabled_group_<groupname>_healthat:<level>% 
+   - New Placeholder: %fabled_sbasemana[_group]%
+* %fabled_group_[group]_healthat:[level]% 
    - Result: The health the player would have at the chosen level.
-* %fabled_group_<groupname>_shealthat:<level>% The health the player would have at the chosen level, formatted.
-* %fabled_group_<groupname>_healthscale% How much health scales per level of this group.
-* %fabled_group_<groupname>_manaat:<level>% The mana the player would have at the chosen level.
-* %fabled_group_<groupname>_smanaat:<level>% The mana the player would have at the chosen level, formatted.
-* %fabled_group_<groupname>_mananame% The mana name for this group.
-* %fabled_group_<groupname>_smananame% The mana name for this group, formatted.
-* %fabled_group_<groupname>_manaregen% The mana regen for this group.
-* %fabled_group_<groupname>_manascale% How much mana scales per level of this group.
-* %fabled_group_<groupname>_maxlevel% The max level for this group.
-* %fabled_group_<groupname>_parent% The parent group of this group. (Example: Human > Blacksmith).
-* %fabled_group_<groupname>_prefix% The prefix for this group.
-* %fabled_group_<groupname>_sprefix% The prefix for this group, formatted.
-* %fabled_group_<groupname>_requiredexpat:<level>% The required experience the player would need at the chosen level.
-* %fabled_group_<groupname>_children% Returns the children of this group as a list. (Example: [Human, Orc, Troll])
-* %fabled_group_<groupname>_schildren% Returns the children of this group as a formatted list. (Example: Human, Orc, Troll)
+   - New Placeholder: %fabled_healthat_[level][_group]
+* %fabled_group_[group]_shealthat:[level]% 
+   - Result: The health the player would have at the chosen level, formatted.
+   - New Placeholder: %fabled_fhealthat_[level][_group]
+* %fabled_group_[group]_healthscale% 
+   - Result: How much health scales per level of this group.
+   - New Placeholder: %fabled_healthscale[_group]
+* %fabled_group_[group]_manaat:[level]% 
+   - Result: The mana the player would have at the chosen level.
+   - New Placeholder: %fabled_manaat_[level][_group]
+* %fabled_group_[group]_smanaat:[level]% 
+   - Result: The mana the player would have at the chosen level, formatted.
+   - New Placeholder: %fabled_fmanaat_[level][_group]
+* %fabled_group_[groupname]_mananame% 
+   - Result: The mana name for this group.
+   - New Placeholder: %fabled_mananame[_group]
+* %fabled_group_[group]_smananame% 
+   - Result: The mana name for this group, formatted.
+   - New Placeholder: %fabled_fmananame[_group]%
+* %fabled_group_[group]_manaregen% 
+   - Result: The mana regen for this group.
+   - New Placeholder: %fabled_manaregen[_group]%
+* %fabled_group_[group]_manascale% 
+   - Result: How much mana scales per level of this group.
+   - New Placeholder: %fabled_manascale[_group]%
+* %fabled_group_[group]_maxlevel% 
+   - Result: The max level for this group.
+   - New Placeholder: %fabled_maxlevel[_group]%
+* %fabled_group_[group]_parent% 
+   - Result: The parent group of this group. (Example: Human ] Blacksmith).
+   - New Placeholder: %fabled_parent[_group]%
+* %fabled_group_[group]_prefix% 
+   - Result: The prefix for this group.
+   - New Placeholder: %fabled_prefix[_group]%
+* %fabled_group_[group]_sprefix% 
+   - Result: The prefix for this group, formatted.
+   - New Placeholder: %fabled_fprefix[_group]%
+* %fabled_group_[group]_requiredexpat:[level]% 
+   - Result: The required experience the player would need at the chosen level.
+   - New Placeholder: %fabled_requiredexpat_[level][_group]%
+* %fabled_group_[group]_children% 
+   - Result: Returns the children of this group as a list. (Example: [Human, Orc, Troll])
+   - New Placeholder: %fabled_children[_group]%
+* %fabled_group_[group]_schildren% 
+   - Result: Returns the children of this group as a formatted list. (Example: Human, Orc, Troll)
+   - New Placeholder: %fabled_fchildren[_group]%
 ```
