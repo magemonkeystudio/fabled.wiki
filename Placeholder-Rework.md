@@ -213,19 +213,123 @@ The following placeholders can only be used in our Dynamic Editor, they cannot b
 * {attr:mana} 
    - Result: Displays the required amount of mana points needed to cast the skill.
 * {attr:cost}
-    Result: Displays the current amount of skill points allocated to the skill.
+   - Result: Displays the current amount of skill points allocated to the skill.
 * {req:cost}
-    Result: Displays the required skill point cost to level up the skill.
+   - Result: Displays the required skill point cost to level up the skill.
 * {attr:level} 
-    Result: Displays the current level of the skill.
+   - Result: Displays the current level of the skill.
 * {req:level} 
-    Result: Displays the required level for the skill.
+   - Result: Displays the required level for the skill.
 * {level}/{max}
-    Result: Displays the skill’s current level and maximum level.
+   - Result: Displays the skill’s current level and maximum level.
 * {type} 
-    Result: Displays the “Type” from the skill details page.
+   - Result: Displays the “Type” from the skill details page.
 * {name} 
-    Result: Displays the “Name” from the skill details page.
+   - Result: Displays the “Name” from the skill details page.
 * {skill_points} 
-    Result: Displays the player’s available skill points.
+   - Result: Displays the player’s available skill points.
+```
+
+## Legacy Placeholders
+The following placeholders are marked for removal and not recommended for usage. Their old usage as well as new counterpart are listed below.
+```yaml
+
+#- Default -# 
+
+* %fabled_default_currentlevel% 
+   - Result: Player’s current level
+* %fabled_default_maxlevel% 
+   - Result: Player’s maximum level
+* %fabled_default_currentmaxmana% 
+   - Result: Player’s maximum mana
+* %fabled_default_scurrentmaxmana% 
+   - Result: Player’s maximum mana formatted
+* %fabled_default_currentmana% 
+   - Result: Player’s available mana
+* %fabled_default_scurrentmana% 
+   - Result: Player’s available mana formatted
+* %fabled_default_currentmaxhealth% 
+   - Result: Player’s maximum health
+* %fabled_default_scurrentmaxhealth% 
+   - Result: Player’s maximum health formatted
+* %fabled_default_currenthealth% 
+   - Result: Player’s available health
+* %fabled_default_scurrenthealth% 
+   - Result: Player’s available health formatted
+* %fabled_default_currentmananame% 
+   - Result: Player’s current group’s mana name
+* %fabled_default_scurrentmananame% 
+   - Result: Player’s current group’s mana name formatted
+* %fabled_default_currentgroupname% 
+   - Result: Player’s current group name
+* %fabled_default_currentclassname% 
+   - Result: Player’s current class name
+* %fabled_default_currentavailableattributepoints% 
+   - Result: Player’s available attribute points
+* %fabled_default_currentprefix% 
+   - Result: Player’s current group’s prefix
+* %fabled_default_scurrentprefix% 
+   - Result: Player’s current group’s prefix formatted
+* %fabled_default_currentexp% 
+   - Result: Player’s experience points (exp)
+* %fabled_default_scurrentexp% 
+   - Result: Player’s experience points (exp) formatted
+* %fabled_default_currentrequiredexp% 
+   - Result: Player’s required experience points for the next level
+* %fabled_default_scurrentrequiredexp% 
+   - Result: Player’s required experience points for the next level formatted
+* %fabled_default_currentavailableskillpoints% 
+   - Result: Player’s available skill points
+* %fabled_default_skillpoints% 
+   - Result: Player’s maximum available skill points
+
+#- Player -#
+
+* %fabled_player_<groupname>_attribute:<attributename>% 
+   - Result: Indicates how many points the player has in the specified attribute within the group.
+* %fabled_player_<groupname>_availableattributepoints% 
+   - Result: Shows the number of available attribute points the player has within the group.
+* %fabled_player_<groupname>_investedattributepoints% 
+   - Result: Specifies the number of invested attribute points the player has within the group.
+* %fabled_player_<group>_availableskillpoints% 
+   - Result: Displays the available skill points the player has within the group.
+* %fabled_player_<groupname>_mainclass% 
+   - Result: Provides the name of the group for the player.
+* %fabled_player_<groupname>_currentexp% 
+   - Result: Represents the current experience points of the player within the group.
+* %fabled_player_<groupname>_requiredexp% 
+   - Result: Represents the required experience points for the player within the group.
+* %fabled_player_<groupname>_scurrentexp% 
+   - Result: Displays the current experience points of the player within the group in a formatted manner.
+* %fabled_player_<groupname>_srequiredexp% Displays the required experience points of the player within the group in a formatted manner.
+* %fabled_player_<groupname>_level% Indicates the level of the player within the group.
+* %fabled_player_<groupname>_currentmana% Represents the available mana of the player within the group.
+* %fabled_player_<groupname>_maxmana% Represents the maximum mana of the player within the group.
+* %fabled_player_<groupname>_scurrentmana% Displays the available mana of the player within the group in a formatted manner.
+* %fabled_player_<groupname>_smaxmana% Displays the maximum mana of the player within the group in a formatted manner.
+* %fabled_player_<groupname>_scurrenthealth% Displays the available health of the player within the group in a formatted manner.
+* %fabled_player_<groupname>_smaxhealth% Displays the maximum health of the player within the group in a formatted manner.
+* %fabled_player_<groupname>_skillevel:<skillname>% Indicates the skill level of the player for the specified skill within the group.
+
+#- Group -#
+* %fabled_group_<groupname>_basehealth% The health at level 1 of this group.
+* %fabled_group_<groupname>_sbasehealth% The health at level 1 of this group, formatted.
+* %fabled_group_<groupname>_basemana% The mana at level 1 of this group.
+* %fabled_group_<groupname>_sbasemana% The mana at level 1 of this group, formatted.
+* %fabled_group_<groupname>_healthat:<level>% The health the player would have at the chosen level.
+* %fabled_group_<groupname>_shealthat:<level>% The health the player would have at the chosen level, formatted.
+* %fabled_group_<groupname>_healthscale% How much health scales per level of this group.
+* %fabled_group_<groupname>_manaat:<level>% The mana the player would have at the chosen level.
+* %fabled_group_<groupname>_smanaat:<level>% The mana the player would have at the chosen level, formatted.
+* %fabled_group_<groupname>_mananame% The mana name for this group.
+* %fabled_group_<groupname>_smananame% The mana name for this group, formatted.
+* %fabled_group_<groupname>_manaregen% The mana regen for this group.
+* %fabled_group_<groupname>_manascale% How much mana scales per level of this group.
+* %fabled_group_<groupname>_maxlevel% The max level for this group.
+* %fabled_group_<groupname>_parent% The parent group of this group. (Example: Human > Blacksmith).
+* %fabled_group_<groupname>_prefix% The prefix for this group.
+* %fabled_group_<groupname>_sprefix% The prefix for this group, formatted.
+* %fabled_group_<groupname>_requiredexpat:<level>% The required experience the player would need at the chosen level.
+* %fabled_group_<groupname>_children% Returns the children of this group as a list. (Example: [Human, Orc, Troll])
+* %fabled_group_<groupname>_schildren% Returns the children of this group as a formatted list. (Example: Human, Orc, Troll)
 ```
