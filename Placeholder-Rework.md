@@ -32,6 +32,9 @@ These placeholders contain information related to a player's class and leveling.
     - Result: Player's current class name.
     - Default Value: ""
     - Formatted: Removes Color Code
+* %fabled_group%
+    - Result: Player's group of their main class.
+    - Default Value: ""
 * %fabled_parent[_group]%
     - Result: Player's parent of their class.
     - Default Value: ""
@@ -119,6 +122,7 @@ These placeholders contain information related to a player's leveling. They can 
 * %fabled_skillpoints[_group]%
     - Result: Player's skill points.
     - Default Value: "0"
+* %fabled_maxskillpoints%
 ```
 ## Accounts
 These placeholders contain information related to a player's accounts. They can be used to get information regarding specific groups, etc.
@@ -273,7 +277,7 @@ The following placeholders are marked for removal and not recommended for usage.
    - New Placeholder: %fabled_fmananame%
 * %fabled_default_currentgroupname% 
    - Result: Player’s current group name
-   - New Placeholder: N/A
+   - New Placeholder: %fabled_group%
 * %fabled_default_currentclassname% 
    - Result: Player’s current class name
    - New Placeholder: %fabled_class%
@@ -301,9 +305,6 @@ The following placeholders are marked for removal and not recommended for usage.
 * %fabled_default_currentavailableskillpoints% 
    - Result: Player’s available skill points
    - New Placeholder: %fabled_skillpoints%
-* %fabled_default_skillpoints% 
-   - Result: Player’s maximum available skill points
-   - New Placeholder: N/A
 
 #- Player -#
 
