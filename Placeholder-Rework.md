@@ -111,14 +111,12 @@ These placeholders contain information related to a player's leveling. They can 
     - Result: Player's current experience points for their class.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
-* %fabled_[f]requiredexp[_group]%
+* %fabled_requiredexp[_group]%
     - Result: Player's required experience points for their next class level.
-    - Default Value: "0.0"
-    - Formatted: Converts to Integer
-* %fabled_[f]requiredexpat_[level][_group]%
+    - Default Value: "0"
+* %fabled_requiredexpat_[level][_group]%
     - Result: Player's required experience points for the specified class level.
-    - Default Value: "0.0"
-    - Formatted: Converts to Integer
+    - Default Value: "0"
 * %fabled_skillpoints[_group]%
     - Result: Player's skill points.
     - Default Value: "0"
@@ -177,10 +175,9 @@ These placeholders contain information regarding player skills. Specific Placeho
     - Result: Cooldown of the specified skill.
     - Default Value: "0.0"
     - Formatted: Converts to Integer
-* %fabled_[f]skillcooldownleft_[skillname]%
+* %fabled_skillcooldownleft_[skillname]%
     - Result: Remaining cooldown of the specified skill.
-    - Default Value: "0.0"
-    - Formatted: Converts to Integer
+    - Default Value: "0"
 * %fabled_[f]skillmessage_[skillname]%
     - Result: The cast message of the specified skill.
     - Default Value: ""
@@ -301,7 +298,7 @@ The following placeholders are marked for removal and not recommended for usage.
    - New Placeholder: %fabled_requiredexp%
 * %fabled_default_scurrentrequiredexp% 
    - Result: Player’s required experience points for the next level formatted
-   - New Placeholder: %fabled_frequiredexp%
+   - New Placeholder: %fabled_requiredexp%
 * %fabled_default_currentavailableskillpoints% 
    - Result: Player’s available skill points
    - New Placeholder: %fabled_skillpoints%
@@ -334,7 +331,7 @@ The following placeholders are marked for removal and not recommended for usage.
    - New Placeholder: %fabled_requiresexp[_group]%
 * %fabled_player_[group]_srequiredexp% 
    - Result: Displays the required experience points of the player within the group in a formatted manner.
-   - New Placeholder: %fabled_frequiredexp[_group]%
+   - New Placeholder: %fabled_requiredexp[_group]%
 * %fabled_player_[group]_level% 
    - Result: Indicates the level of the player within the group.
    - New Placeholder: %fabled_level[_group]%
