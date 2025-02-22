@@ -11,7 +11,7 @@ Fabled is a powerful plugin for creating classes and skills as part of an immers
 * [Commands](commands)
 * [Permissions](permissions)
 * [Placeholders](placeholders)
-* [Placeholders Rework](https://github.com/magemonkeystudio/fabled/wiki/placeholder-rework) (Coming Soon!)
+* [Placeholders Rework](https://github.com/magemonkeystudio/fabled/wiki/placeholder-rework)
 * [Database](database)
 * [Config Files](config-files)
 * [Supported Plugins](supported-plugins)
