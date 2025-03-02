@@ -1,3 +1,6 @@
+> [!NOTE]
+> For a direct list of legacy placeholders and their new counterparts, see [Legacy Placeholders](https://github.com/magemonkeystudio/fabled/wiki/Placeholder-Rework#legacy-placeholders)
+
 # Overview
 
 Placeholders enable you to showcase details about our plugin within lore, menus and huds. All placeholders, except the dynamic editor ones, will seamlessly integrate with PlaceholderAPI and can be used anywhere in which it is supported.
