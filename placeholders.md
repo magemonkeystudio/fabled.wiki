@@ -1,3 +1,5 @@
+> These placeholders are old and deprecated. See [Placeholders Rework](https://github.com/magemonkeystudio/fabled/wiki/Placeholder-Rework) for updated placeholders.
+
 ## Overview
 
 Placeholders enable you to showcase details about our plugin within lore and menus. These placeholders seamlessly integrate with PlaceholderAPI. Default Placeholders
