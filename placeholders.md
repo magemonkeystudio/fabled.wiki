@@ -1,3 +1,4 @@
+> [!WARNING]
 > These placeholders are old and deprecated. See [Placeholders Rework](https://github.com/magemonkeystudio/fabled/wiki/Placeholder-Rework) for updated placeholders.
 
 ## Overview
