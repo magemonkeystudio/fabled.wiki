@@ -50,6 +50,7 @@ When used within the Value Math Mechanic (or potentially other mechanics with su
 The example I'm using would give the strength ability score modifier from DnD core mechanics.
 
 It would look like this:
+![](https://i.imgur.com/a8Lw9V1.png)
 <pre>
 -Trigger (cast)
 --Value Attribute Key: strAttribute Value, Attribute: Strength
