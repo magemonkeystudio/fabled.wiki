@@ -45,3 +45,14 @@
 *Note that there is no `square` or `sq` function here. To do squares (or cubes), use the exponent operator `^`.
 
 When used within the Value Math Mechanic (or potentially other mechanics with support this format), you can add in any number of other values by using the `{key}` format. For instance, I could set my formula to `(max({someValue}, {someOtherValue}) + {baseValue}) / 2` to perform mathematical operations on the values.
+
+# Example Formulas
+The example I'm using would give the strength ability score modifier from DnD core mechanics.
+
+It would look like this:
+<pre>
+-Trigger (cast)
+--Value Attribute Key: strAttribute Value, Attribute: Strength
+--Value Math: Key: strAttribute, Amount: floor(({strAttribute} - 10) * .5), Save True
+--Message: Message: StrModifier: {strAttribute}
+</pre>
