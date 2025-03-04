@@ -54,7 +54,7 @@ The example I'm using would give the strength ability score modifier from DnD co
 It would look like this:  
 <pre>
 -Trigger (cast)
---Value Attribute Key: strAttribute Value, Attribute: Strength
---Value Math: Key: strAttribute, Amount: floor(({strAttribute} - 10) * .5), Save True
---Message: Message: StrModifier: {strAttribute}
+--Value Attribute "Key: strAttribute" "Attribute: Strength"
+--Value Math: "Key: strAttribute" "Amount: floor(({strAttribute} - 10) * .5)" "Save: True"
+--Message: "Message: StrModifier: {strAttribute}"
 </pre>
