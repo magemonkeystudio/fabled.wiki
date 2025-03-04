@@ -51,6 +51,7 @@ The example I'm using would give the strength ability score modifier from DnD co
 
 It would look like this:
 ![](https://i.imgur.com/a8Lw9V1.png)
+  
 <pre>
 -Trigger (cast)
 --Value Attribute Key: strAttribute Value, Attribute: Strength
