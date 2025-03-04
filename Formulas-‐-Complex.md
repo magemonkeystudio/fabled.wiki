@@ -49,9 +49,9 @@ When used within the Value Math Mechanic (or potentially other mechanics with su
 # Example Formulas
 The example I'm using would give the strength ability score modifier from DnD core mechanics.
 
-It would look like this:
-![](https://i.imgur.com/a8Lw9V1.png)
+![](https://i.imgur.com/a8Lw9V1.png)  
   
+It would look like this:  
 <pre>
 -Trigger (cast)
 --Value Attribute Key: strAttribute Value, Attribute: Strength
