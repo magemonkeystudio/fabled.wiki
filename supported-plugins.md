@@ -59,7 +59,7 @@ The following is an example mythicmob skill that allows mythic mob’s to cast s
 
 ```ymal
 Skills:
-- command{c="class mobcast <mob.uuid> skillname"} @Target ~onTimer:100
+- command{c="class mobcast <mob.uuid> skillname [level]"} @Target ~onTimer:100
 ```
 
 ## BetonQuest
