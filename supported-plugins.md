@@ -45,19 +45,19 @@ Utilize the Lib’s Disguises plugin to create wolf summon skills that can be se
 ## Mythic Mobs
 
 Mythic Mobs offers support for experience allocation within its skills, as well as the capability to cast ProSkillAPI skills in conjunction with its own.
-
-### Example MythicMob Skills
+### Experience
 Recommended:
 ```
 Drops:
   - skillapi-exp 3-5 1
 ```
-
 Option 2:
 Here’s an example of a Mythic Mob skill that awards the group with 10 experience points upon the mob’s demise.
-
-`Skills: - command{c="class exp %player% 10"} @trigger ~onDeath`
-
+```
+Skills:
+  - command{c="class exp <target.name> 2";asOP=true} @target ~onDeath
+```
+### Example MythicMob Skills
 The following is an example mythicmob skill that allows mythic mob’s to cast skills from Fabled.
 
 * Change skillname to match the name of your skill.
