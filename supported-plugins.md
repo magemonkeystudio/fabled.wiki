@@ -52,7 +52,7 @@ Drops:
   - skillapi-exp 3-5 1
 ```
 Option 2:
-Here’s an example of a Mythic Mob skill that awards the group with 10 experience points upon the mob’s demise.
+Here’s an example of a Mythic Mob skill that rewards Fabled XP on Death to the Player that killed the mob
 ```
 Skills:
   - command{c="class exp <target.name> 2";asOP=true} @target ~onDeath
