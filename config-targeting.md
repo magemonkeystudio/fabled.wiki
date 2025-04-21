@@ -1,40 +1,66 @@
 # 🎯 Config: Targeting
 
-The `Targeting` section in `config.yml` determines which entity types can be affected by skills.
+The `Targeting` section of `config.yml` controls how mobs, players, NPCs, and armor stands are treated for skill targeting purposes.
 
 File location:
-
-    /plugins/Fabled/config.yml
+```
+/plugins/Fabled/config.yml
+```
 
 ---
 
-## ⚙️ Targeting Options
+## ⚙️ Targeting Rules
 
-### `include-npcs: true|false`
+### `'monsters-enemy': 'true|false'`
+If `true`, all hostile mobs (e.g., zombies, skeletons) are considered enemies.
 
-- Allow skills to target NPCs (e.g., Citizens).
+- Only use if you're **not** using friendly/custom mobs that inherit hostile types.
+- To restrict to specific worlds:
+  ```yaml
+  monsters-enemy:
+    - world1
+    - world2
+  ```
 
-### `include-mobs: true|false`
+---
 
-- Allow skills to target passive and hostile mobs.
+### `'passive-ally': 'true|false'`
+If `true`, all passive mobs (e.g., cows, pigs) are considered allies.
 
-### `include-players: true|false`
+- Disable if you have passive mobs as combat targets.
+- To restrict to specific worlds:
+  ```yaml
+  passive-ally:
+    - world1
+    - world2
+  ```
 
-- Allow skills to target other players.
+---
 
-### `excluded-entities:`
+### `'player-ally': 'true|false'`
+If `true`, all players are considered allies.
 
-```yaml
-excluded-entities:
-  - "armor_stand"
-  - "item_frame"
-```
+- Should be `false` on PvP-enabled servers.
+- To restrict to specific worlds:
+  ```yaml
+  player-ally:
+    - world1
+    - world2
+  ```
 
-- Entity types that should never be targeted by skills (use Bukkit entity names).
+---
+
+### `'affect-npcs': 'true|false'`
+Whether skills can target NPCs (e.g., Citizens NPCs). Set to `true` only if needed.
+
+---
+
+### `'affect-armor-stands': 'true|false'`
+Whether skills can target armor stands. Useful for aesthetic displays or interactive skill effects.
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Creating Skills|creating-skills]]
-- [[Config: PvP Rules|config-pvp]]
+- [[skill-targeting]]
+- [[conditions-and-mechanics]]
