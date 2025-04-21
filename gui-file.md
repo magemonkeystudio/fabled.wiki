@@ -1,1 +1,0 @@
-Do not edit the gui.yml. This file is controlled when setting up your class, skills and attribute menus from within game using `/class customize`.
