@@ -1,6 +1,6 @@
-# ✨ Config: Casting Modes
+# 🪄 Config: Casting Modes
 
-The `casting` section of `config.yml` defines how players **activate skills** in-game. This allows you to choose between action bar, item-based casting, or GUI menus.
+The `Casting` section of `config.yml` defines how players interact with their skills in-game, including which interface they use, how they trigger abilities, and the visual format of skill casting.
 
 File location:
 ```
@@ -9,75 +9,94 @@ File location:
 
 ---
 
-## 🎮 Casting Mode Types
-
-Set under:
-```yaml
-casting:
-  mode: <type>
-```
-
-### `ACTION_BAR` (default)
-- Press **F** to enter casting mode
-- Use hotbar number keys to cast skills
-- Skills appear in the action bar
-
----
-
-### `ITEM`
-- Cast skills using a designated item (e.g., a book)
-- Left/right click cycles skill sets
-- Drop (Q) to reorganize
-
----
-
-### `BARS`
-- Uses two hotbars: hover (left-click) and instant (right-click)
-- Drop key opens GUI for skill binding
-
----
-
-### `COMBAT`
-- Two modes: Passive and Combat
-- Skills only show while in Combat mode
-- Passive mode hides UI for immersion
-
----
-
-### `TITLE`, `SUBTITLE`, `CHAT`
-- Skills display in the selected UI location
-- Press **F** to enter casting mode
-- Use number keys to cast
-
----
-
-## 🔧 Other Casting Options
+## 🎮 Casting Settings
 
 ### `enabled: true|false`
-- Enables or disables the casting system entirely
+Enables or disables the casting system entirely.
+
+---
+
+### `mode: '<type>'`
+Sets the casting interface mode. Options include:
+
+- **`ITEM`** – Use an item to cycle skills and preview effects
+- **`BARS`** – Use hover and instant skill bars via click interactions
+- **`COMBAT`** – Toggles between passive and combat skill bar modes
+- **`ACTION_BAR`** – Uses action bar with number key inputs
+- **`TITLE`** – Displays skills as a title
+- **`SUBTITLE`** – Displays skills as a subtitle
+- **`CHAT`** – Lists skills in the chat
+
+---
 
 ### `cooldown: <seconds>`
-- Global cooldown between any skill cast (unless overridden per skill)
+Global cooldown between skill casts.
+
+---
 
 ### `slot: <1-9>`
-- Determines which hotbar slot the casting item occupies (for ITEM mode)
+Slot used for the casting item (usually `9` for last hotbar slot).
 
-### `item:`  
-Custom casting item definition:
+---
+
+### `item`
+Settings for the default casting item:
 ```yaml
 item:
-  type: BOOK
-  name: "&dSkills"
+  type: 'BOOK'
+  data: '0'
+  durability: '0'
+  name: '&dSkills'
   lore:
-    - "&6Left Click - First skill set"
-    - "&6Right Click - Second skill set"
-    - "&6Q - Organize skills"
+    - ''
+    - '&6Left Click&2 - First skill set'
+    - '&6Right Click&2 - Second skill set'
+    - '&6Q&2 - Organize skills'
+```
+
+---
+
+### `hover-item` and `instant-item`
+Item tooltips shown in GUI when using bar modes:
+```yaml
+hover-item:
+  type: 'BOOKSHELF'
+  name: '&6Hover Bar'
+  lore:
+    - ''
+    - 'Skills in this row will'
+    - 'be usable via left clicking'
+    - 'the cast item and will let'
+    - 'you see where they will hit'
+    - 'before casting them.'
+
+instant-item:
+  type: 'BOOKSHELF'
+  name: '&6Instant Bar'
+  lore:
+    - ''
+    - 'Skills in this row will'
+    - 'be usable via right clicking'
+    - 'the cast item and will be'
+    - 'cast immediately when switching'
+    - 'to their slot.'
+```
+
+---
+
+### `message-mode-format`
+Used in text-based casting modes (`ACTION_BAR`, `TITLE`, etc.):
+```yaml
+message-mode-format:
+  skill: '&6[%number%] &a%skill%'
+  separator: '&7 - '
 ```
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Creating Skills|creating-skills]]
-- [[Config: Items|config-items]]
-- [[Web Editor Overview|web-editor-overview]]
+- [[config-gui]]
+- [[class-customize]]
+- [[creating-skills]]
+- [[config-skills]]
