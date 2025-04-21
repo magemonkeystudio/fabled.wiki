@@ -1,1 +1,0 @@
-See [Config Files](config-file#saving) for more info about database settings.
