@@ -1,6 +1,6 @@
-# ✨ Config: Skills
+# 🛠️ Config: Skills
 
-The `skills` section of `config.yml` defines how players unlock and manage skills.
+The `Skills` section of `config.yml` controls how skills behave in terms of downgrading, messages, refunds, and certain block-related mechanics.
 
 File location:
 ```
@@ -9,36 +9,66 @@ File location:
 
 ---
 
-## ⚙️ Skill Options
+## ⚙️ Skill Behavior
 
-### `auto-assign-points: true|false`
-
-- If `true`, players automatically spend skill points when they level up.
-- If `false`, they must assign skill points manually.
+### `'allow-downgrade': true|false`
+Allows players to downgrade previously upgraded skills to reallocate points.
 
 ---
 
-### `require-skill-gui: true|false`
-
-- If `true`, players can only unlock skills through the **skill GUI**.
-- If `false`, skills can be unlocked with commands or other menus.
+### `'show-messages': true|false`
+Displays a message when a player casts a skill.
 
 ---
 
-### `refund-cost: <number>`
-
-- Sets the **currency cost** (usually levels or economy) for refunding a skill.
+### `'message-radius': <blocks>`
+Sets how far from the player a skill's cast message is shown to others.
 
 ---
 
-### `require-profession: true|false`
+### `'knockback-no-damage': true|false`
+Applies knockback even when skill-based damage is blocked.
 
-- If `true`, players must be **proficient** in the class to unlock its skills.
+---
+
+### `'refund-on-change': true|false`
+Refunds skill points to the player when using `/class changeclass`.
+
+---
+
+## ⛏️ Block Mechanic Filter
+
+### `'block-filter':`
+A list of block names to ignore when using the **Block** mechanic in dynamic skills.  
+Wildcards (`*`) can be used to match groups of materials.
+
+```yaml
+block-filter:
+  - 'chest'
+  - 'ender chest'
+  - 'trapped chest'
+  - 'redstone*'
+  - 'oak sign'
+  - 'spruce sign'
+  - 'birch sign'
+  - 'jungle sign'
+  - 'acacia sign'
+  - 'dark oak sign'
+  - 'crimson sign'
+  - 'warped sign'
+  - 'spruce wall sign'
+  - 'birch wall sign'
+  - 'jungle wall sign'
+  - 'acacia wall sign'
+  - 'dark oak wall sign'
+  - 'crimson wall sign'
+  - 'warped wall sign'
+```
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Creating Skills|creating-skills]]
-- [[Creating Classes|creating-classes]]
-- [[Skill Tree Layouts|skill-tree-layouts]]
+- [[creating-skills]]
+- [[formulas-and-scaling]]
+- [[conditions-and-mechanics]]
