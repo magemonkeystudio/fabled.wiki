@@ -1,45 +1,59 @@
-# ⚙️ Config: General Settings
+# 🧾 Config: Accounts
 
-The `general` section of `config.yml` controls global behavior for Fabled across skills, classes, attributes, and commands.
+The `Accounts` section of `config.yml` manages how class accounts are handled, including shared skill points, account limits, and switching behavior.
 
 File location:
-
-    /plugins/Fabled/config.yml
+```
+/plugins/Fabled/config.yml
+```
 
 ---
 
-## ⚙️ General Options
+## ⚙️ Settings
 
-### `debug: true|false`
+### `'main-class-group': 'class'`
+Defines which group is considered the "main" class group for GUI displays.
 
-- Enables detailed console output for skill casting, class switching, and YAML loading.
-- `true` = logs more internal operations (useful for development).
+---
 
-### `max-level: <number>`
+### `'shared-skill-points': 'true|false'`
+Controls whether skill points are shared across all class groups or tracked separately.
 
-- Sets the global default max level for all classes (unless overridden per class).
-- Affects leveling, placeholders, and unlock conditions.
+- `true` → One shared pool of skill points across all groups.
+- `false` → Each group has its own skill point pool.
 
-### `mana-name: "<name>"`
+⚠️ **Warning:** If this is changed from `true` to `false`, points are recalculated:
+- Starting + level-up points are added for each group.
+- Points invested in that group's skills are subtracted.
+- Unassigned or command-gifted points may be lost or reassigned incorrectly.
 
-- Default display name for mana used in messages and GUIs.
+---
 
-### `prefix: "<text>"`
+### `'one-per-class': 'true|false'`
+When enabled, each class can have its own account, allowing use of `/class switch` to swap between them.
 
-- Text prefix shown in plugin messages (e.g., `&7[&bFabled&7]`).
+- Provides an alternative to `/class acc <id>`
+- Not recommended if using a common starter class that branches into subclasses.
 
-### `use-parent-color: true|false`
+---
 
-- If `true`, child classes inherit the color of their parent class.
+### `'max-accounts': <number>`
+Sets the default number of class accounts each player can have.
 
-### `use-parent-prefix: true|false`
+---
 
-- If `true`, child classes inherit the message prefix of their parent class.
+### `'perm-accounts':`
+Allows certain permission nodes to increase the number of accounts for specific users.
+
+Example:
+```yaml
+perm-accounts:
+  - 'fabled.account.admin:10'
+```
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Config: Accounts|config-accounts]]
-- [[Config: Classes|config-classes]]
 - [[Creating Classes|creating-classes]]
+- [[commands.yml|commands-yml]]
