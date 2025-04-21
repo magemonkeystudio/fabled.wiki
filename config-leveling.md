@@ -23,5 +23,5 @@ File location:
 
 ## 🔗 Related Pages
 
-- [[leveling.yml|leveling-yml]]
+- [[levels.yml|levels-yml]]
 - [[config-experience|config-experience]]
