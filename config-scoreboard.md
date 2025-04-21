@@ -1,6 +1,6 @@
-# 🧮 Config: Scoreboard
+# 📊 Config: Scoreboard
 
-The `Scoreboard` section in `config.yml` controls what appears in the sidebar or player display related to Fabled stats.
+The `scoreboard` section of `config.yml` lets you customize an optional sidebar scoreboard that displays player stats like health, mana, level, and more.
 
 File location:
 ```
@@ -9,36 +9,38 @@ File location:
 
 ---
 
-## ⚙️ Scoreboard Settings
-
-### `enabled: true|false`
-
-- Enables the scoreboard
-
----
-
-### `format:`
-
-Defines the display format of scoreboard lines.
+## ⚙️ Settings
 
 ```yaml
-format:
-  - "&aClass: &f{class}"
-  - "&bLevel: &f{level}"
-  - "&9Mana: &f{mana}/{maxmana}"
+scoreboard: 
+  enabled: 'true'
+  title: '&6&l%fabled_default_currentclassname%'
+  format: 
+  - '&2Health &c%fabled_default_scurrenthealth%'
+  - '&2%fabled_default_currentmananame% &b%fabled_default_scurrentmana%'
+  - '&2Level &a%fabled_default_currentlevel%'
+  - '&2Exp &a%fabled_default_scurrentexp%'
+  - '&2AP &a%fabled_default_attributepoints%'
+  - '&2SP &a%fabled_default_skillpoints%'
 ```
 
-- Supports PAPI and internal placeholders
-
 ---
 
-### `update-interval: <ticks>`
+## 🧩 Using Placeholders
 
-- How often the scoreboard updates (20 ticks = 1 second)
+The `title` and `format` sections support **PlaceholderAPI** as well as Fabled’s built-in placeholders.
 
----
+Common examples include:
 
-## 🔗 Related Pages
+- `%fabled_default_currentclassname%` – Current class name
+- `%fabled_default_scurrenthealth%` – Current health
+- `%fabled_default_scurrentmana%` – Current mana
+- `%fabled_default_currentlevel%` – Player level
+- `%fabled_default_skillpoints%` – Skill points (SP)
+- `%fabled_default_attributepoints%` – Attribute points (AP)
 
-- [[PlaceholderAPI Placeholders|placeholderapi]]
-- [[Creating Classes|creating-classes]]
+You can also use placeholders from other plugins if PlaceholderAPI is installed.
+
+For a complete list of placeholders and usage examples, see:
+
+👉 [[placeholderapi]]
