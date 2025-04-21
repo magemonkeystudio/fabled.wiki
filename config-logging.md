@@ -1,43 +1,48 @@
-# 🧾 Config: Logging
+# 📜 Config: Logging
 
-The `Logging` section in `config.yml` controls debug output for specific systems during plugin runtime and startup.
+The `Logging` section of `config.yml` allows you to control the level of debug output Fabled generates. This is useful during development or when troubleshooting problems with skills, classes, or other plugin features.
 
-File location:
-
-    /plugins/Fabled/config.yml
+**File location:**
+```
+/plugins/Fabled/config.yml
+```
 
 ---
 
-## ⚙️ Logging Levels
+## 🛠️ Logging Options
 
-Each field accepts a **numeric level from 0 to 5**.
-
-- `0` = No logging
-- `1`–`5` = Increasing levels of verbosity (for testing or debugging)
+All values represent logging levels:
+- `0` = Disabled
+- `1-5` = Increasing verbosity
 
 ```yaml
 Logging:
-  'attribute-load': '2'
-  buff: '1'
-  registration: '3'
-  gui: '1'
-  mana: '2'
+  'attribute-load': '0'
+  buff: '0'
+  registration: '0'
+  gui: '0'
+  mana: '0'
 ```
 
-| Key              | Description                                                   |
-|------------------|---------------------------------------------------------------|
-| `attribute-load` | Logs when attributes are loaded or applied                    |
-| `buff`           | Logs when attack/defense buffs or debuffs apply               |
-| `registration`   | Logs the loading/registration of classes, skills, and config  |
-| `gui`            | Logs GUI-related events (menus, buttons, updates)             |
-| `mana`           | Logs mana regen, usage, and changes                           |
+| Setting           | Description                                                       |
+|------------------|-------------------------------------------------------------------|
+| `attribute-load` | Logs attribute file loading and parsing                           |
+| `buff`           | Logs when buffs or debuffs are applied from skills or mechanics   |
+| `registration`   | Logs skill and class registration during plugin startup           |
+| `gui`            | Logs GUI updates, such as menu changes or icon placement          |
+| `mana`           | Logs mana changes and regeneration events                         |
 
-> 📌 These logs appear in the server console. Use higher levels during development, then reduce for production.
+---
+
+## ✅ Recommended Usage
+
+- Use `1-3` while debugging skills or class setup.
+- Set all to `0` in production to reduce console spam.
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Testing & Debugging|testing-and-debugging]]
-- [[Common Errors|common-errors]]
-- [[Creating Skills|creating-skills]]
+- [[creating-attributes]]
+- [[creating-skills]]
+- [[config-gui]]
