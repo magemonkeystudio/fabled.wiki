@@ -1,6 +1,6 @@
-# 🔮 Config: Mana
+# 💧 Config: Mana
 
-The `mana` section in `config.yml` controls global mana regeneration and behavior.
+The `Mana` section of `config.yml` controls whether the Fabled mana system is enabled and how quickly players regenerate mana over time.
 
 File location:
 ```
@@ -9,31 +9,21 @@ File location:
 
 ---
 
-## ⚙️ Mana Options
+## 🔌 Mana System
 
-### `regen-interval: <ticks>`
-
-- How often (in ticks) players regenerate mana.
-- Example:  
-  `regen-interval: 40` → regenerates every 2 seconds (20 ticks = 1 second)
+### `enabled: 'true|false'`
+Enable or disable Fabled's mana system entirely.  
+Set to `false` if you do not want to use mana for skills.
 
 ---
 
-### `regen-in-combat: true|false`
-
-- If `true`, players will regenerate mana while in combat.
-- If `false`, regeneration pauses during combat.
-
----
-
-### `regen-out-of-combat: true|false`
-
-- If `true`, players regenerate mana when not in combat.
+### `freq: '<seconds>'`
+How frequently (in seconds) players regenerate mana.  
+Example: `1` means players regenerate mana once per second.
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Creating Classes|creating-classes]]
-- [[Creating Attributes|creating-attributes]]
-- [[Creating Skills|creating-skills]]
+- [[config-skills]]
+- [[creating-skills]]
