@@ -1,6 +1,6 @@
-# 🌍 Config: Worlds
+# 🌍 config.yml – Worlds
 
-The `Worlds` section in `config.yml` defines world-specific behavior and restrictions for Fabled classes and skills.
+This section controls which worlds Fabled is active in by using **WorldGuard regions** as the restriction mechanism. If this section is disabled, all worlds are supported.
 
 File location:
 ```
@@ -9,34 +9,43 @@ File location:
 
 ---
 
-## ⚙️ Worlds Options
+## 🛡️ WorldGuard Dependency
 
-### `blocked-worlds:`
-
-```yaml
-blocked-worlds:
-  - "minigames"
-```
-
-- Players cannot use Fabled features in these worlds
+World restrictions use **WorldGuard** to determine region access. Ensure you have the WorldGuard plugin installed for this feature to work correctly.
 
 ---
 
-### `disabled-features:` *(Optional)*
+## 🔧 Configuration Options
 
 ```yaml
-disabled-features:
-  - "skills"
-  - "exp"
+Worlds:
+
+  # Whether to enable world-based restrictions
+  enable: 'false'
+
+  # Whether the list should act as an allowlist or blocklist
+  # true = only listed worlds will allow Fabled features
+  # false = all worlds EXCEPT the listed ones will allow Fabled
+  use-as-enabling: 'true'
+
+  # List of world names
+  worlds:
+    - 'world'
 ```
 
-- Used per world if advanced per-world config is supported
+---
 
-> Not all builds of Fabled may support feature toggling by world — check plugin version.
+## 💡 Example Behavior
+
+| Setting                  | Behavior                                                                 |
+|--------------------------|--------------------------------------------------------------------------|
+| `enable: false`          | World filtering is ignored; Fabled works in all worlds                  |
+| `enable: true`<br>`use-as-enabling: true` | Only listed worlds can use Fabled |
+| `enable: true`<br>`use-as-enabling: false` | All worlds can use Fabled except the ones listed |
 
 ---
 
 ## 🔗 Related Pages
 
-- [[WorldGuard|config-worldguard]]
-- [[Creating Classes|creating-classes]]
+- [[config.yml Overview|config-yml]]
+- [[Installation Guide|getting-started]]
