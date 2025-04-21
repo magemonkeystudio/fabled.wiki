@@ -1,6 +1,6 @@
-# 🧱 Config: Items
+# 🧾 Config: Items
 
-The `items` section of `config.yml` configures how skill and casting items behave when used by players.
+The `Items` section of `config.yml` defines how item requirements and bonuses are handled using item lore. This includes class/skill restrictions, attribute bonuses, and slot checking.
 
 File location:
 ```
@@ -9,46 +9,69 @@ File location:
 
 ---
 
-## 🧰 Item Settings
+## 📜 Lore-Based Requirements
 
-### `skill-use-delay: <seconds>`
-
-- Delay between each use of a **skill item** to prevent spam.
-- Example:  
-  `skill-use-delay: 0.25`
+### `'lore-requirements': true|false`
+Enable to check for **class**, **level**, and **attribute** requirements in item lore.
 
 ---
 
-### `cast-item-name: "<name>"`
-
-- Name of the custom casting item (shown in tooltips).
-- Example:  
-  `cast-item-name: "&dSkills"`
+### `'skill-requirements': true|false`
+Enable to check for **skill requirements** in item lore.
 
 ---
 
-### `cast-item-lore:`
+### `'lore-attributes': true|false`
+Enable to detect **stat bonuses** from item lore.
 
-- Lore displayed when hovering over the casting item.
+---
+
+### `'drop-weapon': true|false`
+If enabled, players will drop weapons they don’t meet requirements for.
+
+---
+
+## 🏷️ Lore Text Formats
+
+These settings define the text used in item lore for different types of requirements:
+
 ```yaml
-cast-item-lore:
-  - "&6Left Click - First skill set"
-  - "&6Right Click - Second skill set"
-  - "&6Q - Organize skills"
+lore-class-text: "Class Req: "
+lore-skill-text: "Requires {skill}: "
+lore-level-text: "Level Req: "
+lore-exclude-text: "Excluded Class: "
+lore-attribute-text: "{attr} Req: "
+attribute-text: "{attr}: "
 ```
 
 ---
 
-### `cast-item-slot: <1-9>`
+## 🎒 Inventory Slot Checks
 
-- Determines which hotbar slot the cast item is placed in by default.
+Defines which equipment or inventory slots will have requirements enforced.
 
-> Make sure this slot is not occupied by another essential item.
+```yaml
+slots:
+  - '36'  # boots
+  - '37'  # leggings
+  - '38'  # chestplate
+  - '39'  # helmet
+  - '40'  # offhand
+```
+
+> Slot Reference:
+> - `0–8` = hotbar
+> - `9–35` = main inventory
+> - `36` = boots
+> - `37` = leggings
+> - `38` = chestplate
+> - `39` = helmet
+> - `40` = offhand
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Casting Modes|casting-modes]]
-- [[Creating Skills|creating-skills]]
-- [[Web Editor Overview|web-editor-overview]]
+- [[creating-classes]]
+- [[attributes-guide]]
+- [[placeholderapi]]
