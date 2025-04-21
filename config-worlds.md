@@ -47,5 +47,4 @@ Worlds:
 
 ## 🔗 Related Pages
 
-- [[config.yml Overview|config-yml]]
 - [[Installation Guide|getting-started]]
