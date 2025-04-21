@@ -1,6 +1,6 @@
-# 🧙 Config: Classes
+# 🏹 Config: Classes
 
-The `classes` section of `config.yml` affects how players interact with the class system.
+The `Classes` section of `config.yml` controls how class mechanics behave, including player health, attributes, and level-up behavior.
 
 File location:
 ```
@@ -9,55 +9,43 @@ File location:
 
 ---
 
-## ⚙️ Class Options
+## ❤️ Health Management
 
-### `reprofess-level: <number>`
+### `'modify-health': 'true|false'`
+Enable Fabled's class-based health system. If `false`, Minecraft’s default health is used.
 
-- The minimum level required to **reclass** into a new class.
-- Example:  
-  `reprofess-level: 5`
-
-Players below this level cannot switch unless the class has no parent.
-
----
-
-### `reset-on-reclass: true|false`
-
-- If `true`, players will lose current XP, attribute points, and skill points when they reclass.
+### `'classless-hp': <number>`
+Default max health for players without an assigned class.  
+Example: `20` for 10 hearts.
 
 ---
 
-### `keep-attribs-on-reclass: true|false`
+## 📈 Auto Skills & Attributes
 
-- If `true`, attribute points carry over when switching classes.
+### `'show-auto-skills': 'true|false'`
+Whether auto-leveled skills that are not castable should be shown in the skill GUI.
 
----
+### `'attributes-enabled': 'true|false'`
+Toggle the use of the attribute system.
 
-### `keep-skills-on-reclass: true|false`
+### `'attributes-downgrade': 'true|false'`
+Allow players to refund attributes they have invested.
 
-- If `true`, learned skills carry over when reclassing.
-
----
-
-### `reset-on-profess: true|false`
-
-- If `true`, XP and points reset when switching **within a class group**.
+### `'attributes-downgrade-price': <number>`
+Cost (in Vault currency) to downgrade attributes. Set to `0` to make refunds free.
 
 ---
 
-### `keep-same-group: true|false`
+## ✨ Level Up Effects
 
-- Restricts players from switching outside of their current class group.
-
----
-
-### `required-level-to-profess: true|false`
-
-- If `true`, players must be the max level of their current class to profess into another.
+### `'level-up-skill': '<skill-id>'`
+Cast a dynamic skill automatically when a player levels up.  
+Use this to show particles, sounds, or messages. The skill must exist in your skill list.
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Creating Classes|creating-classes]]
-- [[Config: Accounts|config-accounts]]
+- [[creating-classes]]
+- [[attributes-yml]]
+- [[levels-yml]]
