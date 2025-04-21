@@ -1,71 +1,60 @@
 # 📈 Config: Experience
 
-The `Experience` section of `config.yml` controls how players gain class experience, whether XP orbs are used, and how experience values are calculated or displayed.
+The `Experience` section of `config.yml` controls how players earn class XP, which sources are valid, and how level progression is calculated.
 
-File location:
+**File location:**
 ```
 /plugins/Fabled/config.yml
 ```
 
 ---
 
-## ⚙️ Experience Settings
+## ⚙️ XP Gain Settings
 
-### `'use-exp-orbs': true|false`
+```yaml
+'use-exp-orbs': 'true'
+```
+- If `true`, vanilla XP orbs will contribute to class experience.
+- If `false`, XP must come from defined mob yields below.
 
-- Enables vanilla XP orb collection for class experience
-- If `false`, uses defined mob yields only
-
----
-
-### `'block-mob-spawner': true|false`
-
-- Prevents XP gain from mobs spawned via spawners
-
----
-
-### `'block-mob-egg': true|false`
-
-- Prevents XP gain from mobs spawned by spawn eggs
+```yaml
+'block-mob-spawner': 'true'
+'block-mob-egg': 'true'
+'block-creative': 'true'
+```
+- Prevents players from earning XP when killing mobs spawned from spawners, eggs, or while in Creative Mode.
 
 ---
 
-### `'block-creative': true|false`
+## 💬 XP & Level Messages
 
-- Prevents players in Creative Mode from earning XP
-
----
-
-## 💬 Messaging
-
-| Setting | Description |
-|--------|-------------|
-| `'exp-message-enabled'` | Show message when XP is gained |
-| `'level-message-enabled'` | Show message when leveling up |
-| `'lose-exp-message'` | Show message when XP is lost |
-| `'lose-level-message'` | Show message when level is lost |
+```yaml
+'exp-message-enabled': 'true'
+'level-message-enabled': 'true'
+'lose-exp-message': 'true'
+'lose-level-message': 'true'
+```
+- Toggles display messages for gaining or losing XP and levels.
 
 ---
 
-## 🌍 Blacklist: No XP Loss
+## 🌍 Death XP Loss Blacklist
 
 ```yaml
 'lose-exp-blacklist':
   - 'pvpWorld'
 ```
-
-- Players in these worlds will not lose XP on death
+- Players will not lose XP on death in these worlds.
 
 ---
 
-## 📊 Leveling Curve
+## 📊 Leveling Formula
 
-### `'use-levels': true|false`
-
-- `true` = Uses external `leveling.yml`
-- `false` = Uses formula below
-
-### `'formula':`
+```yaml
+'use-levels': 'false'
+```
+- If `true`, uses values from `levels.yml`.
+- If `false`, uses the formulas below.
 
 ```yaml
 formula:
@@ -73,42 +62,59 @@ formula:
   y: '8'
   z: '16'
 ```
-
-Used if `use-levels` is `false`. Formula:  
+- Experience required to level up is calculated as:
 ```
-x * lvl * lvl + y * lvl + z
+x * lvl^2 + y * lvl + z
 ```
-
----
-
-### `'use-custom': true|false`
-
-- If `true`, the custom formula is used instead of x/y/z
-
-### `'custom-formula':`
 
 ```yaml
+'use-custom': 'false'
 'custom-formula': '25(1.1^(lvl-1))'
 ```
-
-Use `lvl` as the player's current level
+- If `use-custom` is `true`, overrides the `x/y/z` formula.
 
 ---
 
-## 🧟 Mob XP Yields (if `use-exp-orbs: false`)
+## 🧟 Mob XP Yields
+
+These values only apply if `use-exp-orbs` is `false`.
 
 ```yaml
 yields:
-  zombie: '2'
   blaze: '10'
-  wither: '500'
+  cavespider: '5'
+  creeper: '3'
+  elderguardian: '10'
+  enderdragon: '400'
+  enderman: '5'
+  endermite: '3'
+  evoker: '10'
+  ghast: '5'
+  giant: '20'
+  guardian: '10'
+  husk: '2'
+  irongolem: '10'
+  magmacube: '1'
+  pigzombie: '5'
   player: '5'
+  shulker: '5'
+  silverfish: '2'
+  skeleton: '3'
+  slime: '1'
+  spider: '3'
+  stray: '5'
+  vex: '3'
+  vindicator: '5'
+  witch: '3'
+  wither: '500'
+  witherskeleton: '5'
+  zombie: '2'
 ```
 
 ---
 
 ## 🔗 Related Pages
 
-- [[exp.yml|exp-yml]]
-- [[levels.yml|levels-yml]]
-- [[Creating Classes|creating-classes]]
+- [[config-leveling]]
+- [[levels-yml]]
+- [[creating-classes]]
