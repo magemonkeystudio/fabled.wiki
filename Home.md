@@ -31,11 +31,10 @@
 
 ## ⚙️ Plugin Configuration
 
-Each section corresponds to part of `config.yml` or other YAML files in the Fabled plugin directory.
+Each section below corresponds to part of `config.yml` or other YAML files in the Fabled plugin directory.
 
-### 🔧 `config.yml` Sections
+### 🔧 config.yml Sections
 
-- [[General Settings|config-general]]
 - [[Accounts|config-accounts]]
 - [[Targeting|config-targeting]]
 - [[Saving|config-saving]]
@@ -43,15 +42,16 @@ Each section corresponds to part of `config.yml` or other YAML files in the Fabl
 - [[Mana|config-mana]]
 - [[Skills|config-skills]]
 - [[Items|config-items]]
-- [[GUI Settings|config-gui]]
-- [[PvP Rules|config-pvp]]
-- [[Casting Modes|casting-modes]]
+- [[GUI|config-gui]]
+- [[PVP|config-pvp]]
+- [[Casting|casting-modes]]
+- [[Interaction|config-interaction]]
+- [[Click Combos|config-click-combos]]
+- [[Skill Bar|config-skill-bar]]
 - [[Experience|config-experience]]
-- [[Leveling|config-leveling]]
 - [[Logging|config-logging]]
 - [[Scoreboard|config-scoreboard]]
 - [[Worlds|config-worlds]]
-- [[WorldGuard|config-worldguard]]
 
 ### 📁 Other Config Files
 
