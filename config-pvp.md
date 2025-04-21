@@ -1,6 +1,6 @@
 # ⚔️ Config: PvP Rules
 
-The `pvp` section of `config.yml` defines whether players can damage each other using skills and how targeting is handled in PvP scenarios.
+The `PVP` section of `config.yml` controls player-versus-player restrictions based on level requirements.
 
 File location:
 ```
@@ -9,31 +9,25 @@ File location:
 
 ---
 
-## ⚔️ PvP Settings
+## 🔒 PvP Restrictions
 
-### `allow-pvp-skills: true|false`
+### `'min-level': -1 | <level>`
+Sets the **minimum level** a player must reach before being allowed to engage in PvP.
 
-- If `true`, players can damage each other using **skills**.
-- If `false`, all skill damage targeting players is blocked.
-
----
-
-### `require-player-consent: true|false`
-
-- If `true`, both players must have PvP enabled (via region or toggle) to allow skill-based damage.
-
-> Works well when paired with WorldGuard or PvP toggle systems.
+- `-1` disables this rule entirely.
 
 ---
 
-### `friendly-fire: true|false`
+### `'level-range': -1 | <range>`
+Specifies the **maximum level difference** allowed between two players when fighting each other.
 
-- If `false`, players in the same party or team cannot damage each other with skills.
+- `-1` disables level range restrictions.
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Config: Targeting|config-targeting]]
-- [[Creating Skills|creating-skills]]
-- [[WorldGuard Support|worldguard-yml]]
+- [[config-classes]]
+- [[config-skills]]
+- [[config-targeting]]
+- [[permissions]]
