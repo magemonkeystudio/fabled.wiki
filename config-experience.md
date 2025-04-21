@@ -110,5 +110,5 @@ yields:
 ## 🔗 Related Pages
 
 - [[exp.yml|exp-yml]]
-- [[leveling.yml|leveling-yml]]
+- [[levels.yml|levels-yml]]
 - [[Creating Classes|creating-classes]]
