@@ -1,58 +1,37 @@
-# 🏰 worldGuard.yml
+# 🛡️ worldguard.yml
 
-The `worldGuard.yml` file controls which WorldGuard regions restrict skill usage, XP gain, or class switching.
+The `worldguard.yml` file lets you define WorldGuard regions where casting skills or gaining experience is restricted.
 
 File location:
 ```
-/plugins/Fabled/worldGuard.yml
+/plugins/Fabled/worldguard.yml
 ```
 
 ---
 
-## 🔒 Region Restrictions
-
-### `blocked-skill-regions:`
+## 🚫 Blocked Skill Regions
 
 ```yaml
-blocked-skill-regions:
-  - "safezone"
+# WorldGuard region IDs that players cannot cast skills in
+'disable-skills': 
+- 'fakeZoneId1'
+- 'fakeZoneId2'
 ```
-
-- Players cannot use **skills** in these regions
 
 ---
 
-### `blocked-class-regions:`
+## 🚫 Blocked Experience Regions
 
 ```yaml
-blocked-class-regions:
-  - "spawn"
+# WorldGuard region IDs that players cannot earn experience in
+'disable-exp': 
+- 'fakeZoneId1'
+- 'fakeZoneId2'
 ```
-
-- Players cannot **switch or profess** classes in these regions
-
----
-
-### `blocked-exp-regions:`
-
-```yaml
-blocked-exp-regions:
-  - "noexp"
-```
-
-- Players cannot **gain class experience** in these regions
-
----
-
-## 🧠 Tips
-
-- Region names must match WorldGuard-defined region IDs
-- You can combine these restrictions for full control over PvE/PvP zones
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Config: Experience|config-experience]]
-- [[Config: Classes|config-classes]]
-- [[Supported Plugins|supported-plugins]]
+- [[config-worlds]]
+- [[placeholderapi]]
