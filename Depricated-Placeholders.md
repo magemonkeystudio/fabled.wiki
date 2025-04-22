@@ -2,6 +2,7 @@
 
 The following placeholders are deprecated and no longer recommended for use. Use the new placeholders listed in the table below.
 
+For updated and supported placeholders, see: [[PlaceholderAPI Placeholders|placeholderapi]]
 ---
 
 ## 🧾 Default Placeholders
