@@ -1,4 +1,4 @@
-# 🔣 PlaceholderAPI Placeholders
+# 🔣 Depricated Placeholders
 
 Fabled supports PlaceholderAPI (PAPI), allowing you to display RPG information in external plugins like TAB, DeluxeMenus, scoreboards, holograms, and more.
 
