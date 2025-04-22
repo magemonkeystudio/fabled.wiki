@@ -2,101 +2,101 @@
 
 Fabled supports PlaceholderAPI (PAPI), allowing you to display RPG information in external plugins like TAB, DeluxeMenus, scoreboards, holograms, and more.
 
-This page lists older `%fabled_default_...%` and `%fabled_player_...%` style placeholders that have been deprecated in favor of newer `%fabled_...%` equivalents.
+This page lists older `%fabled_default_...%`, `%fabled_player_...%`, and `%fabled_group_...%` style placeholders that have been deprecated in favor of a cleaner, unified `%fabled_...%` system.
 
-> ⚠️ These are no longer recommended. Use the updated versions listed on [[placeholderapi]] instead.
+> ⚠️ These placeholders are no longer recommended. Use the updated versions listed on [[placeholderapi]] instead.
 
 ---
 
-## 🧍 Default Player Placeholders (depricated)
+## 🧍 Default Player Placeholders (deprecated)
 
 These refer to the player’s current (default) group/class:
 
-| Placeholder | Description |
-|------------|-------------|
-| `%fabled_default_currentlevel%` | Player’s current level |
-| `%fabled_default_maxlevel%` | Player’s maximum level |
-| `%fabled_default_currentmana%` | Player’s current mana |
-| `%fabled_default_scurrentmana%` | Player’s current mana (formatted) |
-| `%fabled_default_currentmaxmana%` | Player’s maximum mana |
-| `%fabled_default_scurrentmaxmana%` | Player’s maximum mana (formatted) |
-| `%fabled_default_currenthealth%` | Player’s current health |
-| `%fabled_default_scurrenthealth%` | Player’s current health (formatted) |
-| `%fabled_default_currentmaxhealth%` | Player’s maximum health |
-| `%fabled_default_scurrentmaxhealth%` | Player’s maximum health (formatted) |
-| `%fabled_default_currentexp%` | Player’s experience points |
-| `%fabled_default_scurrentexp%` | Player’s experience points (formatted) |
-| `%fabled_default_currentrequiredexp%` | Exp required for next level |
-| `%fabled_default_scurrentrequiredexp%` | Exp required for next level (formatted) |
-| `%fabled_default_currentgroupname%` | Player’s current group name |
-| `%fabled_default_currentclassname%` | Player’s current class name |
-| `%fabled_default_currentprefix%` | Player’s group/class prefix |
-| `%fabled_default_scurrentprefix%` | Formatted group/class prefix |
-| `%fabled_default_currentmananame%` | Name of the current mana type |
-| `%fabled_default_scurrentmananame%` | Formatted mana name |
-| `%fabled_default_currentavailableskillpoints%` | Available skill points |
-| `%fabled_default_currentavailableattributepoints%` | Available attribute points |
-| `%fabled_default_skillpoints%` | Max skill points |
+```yaml
+%fabled_default_currentlevel%
+%fabled_default_maxlevel%
+%fabled_default_currentmana%
+%fabled_default_scurrentmana%
+%fabled_default_currentmaxmana%
+%fabled_default_scurrentmaxmana%
+%fabled_default_currenthealth%
+%fabled_default_scurrenthealth%
+%fabled_default_currentmaxhealth%
+%fabled_default_scurrentmaxhealth%
+%fabled_default_currentexp%
+%fabled_default_scurrentexp%
+%fabled_default_currentrequiredexp%
+%fabled_default_scurrentrequiredexp%
+%fabled_default_currentgroupname%
+%fabled_default_currentclassname%
+%fabled_default_currentprefix%
+%fabled_default_scurrentprefix%
+%fabled_default_currentmananame%
+%fabled_default_scurrentmananame%
+%fabled_default_currentavailableskillpoints%
+%fabled_default_currentavailableattributepoints%
+%fabled_default_skillpoints%
+```
 
 ---
 
-## 👤 Player Group Placeholders (depricated)
+## 👤 Player Group Placeholders (deprecated)
 
 These apply to specific groups the player is in:
 
-| Placeholder | Description |
-|------------|-------------|
-| `%fabled_player_<group>_attribute:<attribute>%` | Number of points the player has in a specific attribute |
-| `%fabled_player_<group>_availableattributepoints%` | Unused attribute points |
-| `%fabled_player_<group>_investedattributepoints%` | Total points spent on attributes |
-| `%fabled_player_<group>_availableskillpoints%` | Unused skill points |
-| `%fabled_player_<group>_skillevel:<skill>%` | Level of a specific skill |
-| `%fabled_player_<group>_mainclass%` | Name of the class |
-| `%fabled_player_<group>_level%` | Player’s level |
-| `%fabled_player_<group>_currentexp%` | Current exp |
-| `%fabled_player_<group>_requiredexp%` | Exp required for next level |
-| `%fabled_player_<group>_scurrentexp%` | Current exp (formatted) |
-| `%fabled_player_<group>_srequiredexp%` | Required exp (formatted) |
-| `%fabled_player_<group>_currentmana%` | Current mana |
-| `%fabled_player_<group>_maxmana%` | Max mana |
-| `%fabled_player_<group>_scurrentmana%` | Current mana (formatted) |
-| `%fabled_player_<group>_smaxmana%` | Max mana (formatted) |
-| `%fabled_player_<group>_scurrenthealth%` | Current health (formatted) |
-| `%fabled_player_<group>_smaxhealth%` | Max health (formatted) |
+```yaml
+%fabled_player_<group>_attribute:<attribute>%
+%fabled_player_<group>_availableattributepoints%
+%fabled_player_<group>_investedattributepoints%
+%fabled_player_<group>_availableskillpoints%
+%fabled_player_<group>_skillevel:<skill>%
+%fabled_player_<group>_mainclass%
+%fabled_player_<group>_level%
+%fabled_player_<group>_currentexp%
+%fabled_player_<group>_requiredexp%
+%fabled_player_<group>_scurrentexp%
+%fabled_player_<group>_srequiredexp%
+%fabled_player_<group>_currentmana%
+%fabled_player_<group>_maxmana%
+%fabled_player_<group>_scurrentmana%
+%fabled_player_<group>_smaxmana%
+%fabled_player_<group>_scurrenthealth%
+%fabled_player_<group>_smaxhealth%
+```
 
 ---
 
-## 🏷️ Group Placeholders (depricated)
+## 🏷️ Group Placeholders (deprecated)
 
 These display info about a class/group regardless of player status:
 
-| Placeholder | Description |
-|------------|-------------|
-| `%fabled_group_<group>_basehealth%` | Base health at level 1 |
-| `%fabled_group_<group>_sbasehealth%` | Base health formatted |
-| `%fabled_group_<group>_basemana%` | Base mana at level 1 |
-| `%fabled_group_<group>_sbasemana%` | Base mana formatted |
-| `%fabled_group_<group>_healthat:<level>%` | Health at a given level |
-| `%fabled_group_<group>_shealthat:<level>%` | Health at level (formatted) |
-| `%fabled_group_<group>_manaat:<level>%` | Mana at a given level |
-| `%fabled_group_<group>_smanaat:<level>%` | Mana at level (formatted) |
-| `%fabled_group_<group>_healthscale%` | Health scaling per level |
-| `%fabled_group_<group>_manascale%` | Mana scaling per level |
-| `%fabled_group_<group>_manaregen%` | Mana regeneration rate |
-| `%fabled_group_<group>_mananame%` | Name of mana type |
-| `%fabled_group_<group>_smananame%` | Formatted mana name |
-| `%fabled_group_<group>_maxlevel%` | Max level |
-| `%fabled_group_<group>_requiredexpat:<level>%` | Required exp at a given level |
-| `%fabled_group_<group>_parent%` | Parent group name |
-| `%fabled_group_<group>_children%` | Children groups (raw list) |
-| `%fabled_group_<group>_schildren%` | Children groups (formatted) |
-| `%fabled_group_<group>_prefix%` | Group prefix |
-| `%fabled_group_<group>_sprefix%` | Formatted group prefix |
+```yaml
+%fabled_group_<group>_basehealth%
+%fabled_group_<group>_sbasehealth%
+%fabled_group_<group>_basemana%
+%fabled_group_<group>_sbasemana%
+%fabled_group_<group>_healthat:<level>%
+%fabled_group_<group>_shealthat:<level>%
+%fabled_group_<group>_manaat:<level>%
+%fabled_group_<group>_smanaat:<level>%
+%fabled_group_<group>_healthscale%
+%fabled_group_<group>_manascale%
+%fabled_group_<group>_manaregen%
+%fabled_group_<group>_mananame%
+%fabled_group_<group>_smananame%
+%fabled_group_<group>_maxlevel%
+%fabled_group_<group>_requiredexpat:<level>%
+%fabled_group_<group>_parent%
+%fabled_group_<group>_children%
+%fabled_group_<group>_schildren%
+%fabled_group_<group>_prefix%
+%fabled_group_<group>_sprefix%
+```
 
 ---
 
 ## 🔗 Related Pages
 
-- [[Creating Attributes|creating-attributes]]
+- [[placeholderapi]] – Full list of supported and current placeholders
 - [[Formulas & Scaling|formulas-and-scaling]]
 - [[Testing & Debugging|testing-and-debugging]]
