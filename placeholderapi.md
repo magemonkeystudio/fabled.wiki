@@ -17,160 +17,80 @@ Some important notes:
 
 ---
 
-## 🧙‍♂️ Class Placeholders
-
 ```yaml
-%fabled_level[_group]%
-%fabled_maxlevel[_group]%
-%fabled_totallevel%
-%fabled_totalmaxlevel%
-%fabled_[f]prefix[_group]%
-%fabled_[f]class[_group]%
-%fabled_group%
-%fabled_parent[_group]%
-%fabled_[f]children[_group]%
-```
+# 🧙‍♂️ Class Placeholders
+%fabled_level[_group]% - Player's current class level.
+%fabled_maxlevel[_group]% - Player's current class maximum level.
+%fabled_totallevel% - Player's combined level of all groups.
+%fabled_totalmaxlevel% - Player's maximum combined level of all groups.
+%fabled_[f]prefix[_group]% - Player's class prefix. [f] removes color codes.
+%fabled_[f]class[_group]% - Player's current class name. [f] removes color codes.
+%fabled_group% - Player's group of their main class.
+%fabled_parent[_group]% - Player's parent of their class.
+%fabled_[f]children[_group]% - Player's children of their class. [f] removes brackets.
 
----
+--- # ❤️ Health Placeholders
+%fabled_[f]health% - Player's current health. [f] formats as integer.
+%fabled_[f]maxhealth% - Player's max health. [f] formats as integer.
+%fabled_[f]basehealth[_group]% - Player's base health in this group. [f] formats as integer.
+%fabled_[f]healthat_[level][_group]% - Health at specific level. [f] formats as integer.
+%fabled_healthscale[_group]% - Health gained per level in this group.
 
-## ❤️ Health Placeholders
+--- # 🔵 Mana Placeholders
+%fabled_[f]mana% - Player's current mana. [f] formats as integer.
+%fabled_[f]maxmana% - Player's max mana. [f] formats as integer.
+%fabled_[f]mananame% - Player's mana name. [f] removes color codes.
+%fabled_[f]basemana[_group]% - Base mana in this group. [f] formats as integer.
+%fabled_[f]manaregen[_group]% - Mana regen rate in this group. [f] formats as integer.
+%fabled_[f]manaat_[level][_group]% - Mana at specified level. [f] formats as integer.
+%fabled_manascale[_group]% - Mana gained per level in this group.
 
-```yaml
-%fabled_[f]health%
-%fabled_[f]maxhealth%
-%fabled_[f]basehealth[_group]%
-%fabled_[f]healthat_[level][_group]%
-%fabled_healthscale[_group]%
-```
+--- # 📈 Leveling Placeholders
+%fabled_attribute[_attribute]% - Points invested in attribute, or all.
+%fabled_attributepoints% - Unspent attribute points.
+%fabled_[f]currentexp[_group]% - Current XP in group. [f] formats as integer.
+%fabled_[f]requiredexp[_group]% - XP needed for next level. [f] formats as integer.
+%fabled_[f]requiredexpat_[level][_group]% - XP required for specific level. [f] formats as integer.
+%fabled_skillpoints[_group]% - Skill points in group.
+%fabled_maxskillpoints% - Max skill points allowed.
 
----
+--- # 👤 Account Placeholders
+%fabled_accounts% - Number of accounts player has.
+%fabled_accountlimit% - Max accounts allowed.
+%fabled_currentaccount% - Current account ID.
+%fabled_accountinfo_[id]_[Fabled Placeholder]% - Placeholder result for specific account.
 
-## 🔵 Mana Placeholders
+--- # 📋 Variables and Flags
+%fabled_flag_[flagname]% - Whether the flag is active.
+%fabled_flagleft_[flagname]% - Time left on the flag.
+%fabled_[f]value_[valuename]% - Value assigned to name. [f] formats as integer.
 
-```yaml
-%fabled_[f]mana%
-%fabled_[f]maxmana%
-%fabled_[f]mananame%
-%fabled_[f]basemana[_group]%
-%fabled_[f]manaregen[_group]%
-%fabled_[f]manaat_[level][_group]%
-%fabled_manascale[_group]%
-```
+--- # ⚔️ Skill Placeholders
+%fabled_skilllevel_[skillname]% - Level of a skill.
+%fabled_skillmaxlevel_[skillname]% - Max level of a skill.
+%fabled_skillrequiredlevel_[skillname]% - Required class level to unlock the skill.
+%fabled_skilltype_[skillname]% - Skill's defined type.
+%fabled_skillcost_[skillname]% - Points needed to upgrade skill.
+%fabled_[f]skillmanacost_[skillname]% - Mana cost of skill. [f] formats as integer.
+%fabled_[f]skillcooldown_[skillname]% - Skill cooldown. [f] formats as integer.
+%fabled_[f]skillcooldownleft_[skillname]% - Time left on skill cooldown. [f] formats as integer.
+%fabled_[f]skillmessage_[skillname]% - Cast message. [f] removes color codes.
+%fabled_skillmodeldata_[skillname]% - Model data ID of the skill.
+%fabled_[f]skills% - List of skills that can be leveled. [f] removes brackets.
+%fabled_skillsname_[slot]% - Name of skill in specific slot.
+%fabled_skillsinfo_[slot]_[Fabled Skill Placeholder]% - Info about skill in slot. Ex: %fabled_skillsinfo_1_skillmanacost%
+%fabled_casting% - Whether a cast is active (used with ACTION_BAR, TITLE, etc).
+%fabled_castingname_[slot]% - Name of skill currently being cast in slot.
+%fabled_castinginfo_[slot]_[Fabled Skill Placeholder]% - Placeholder result for casting skill in slot.
 
----
-
-## 📈 Leveling Placeholders
-
-```yaml
-%fabled_attribute[_attribute]%
-%fabled_attributepoints%
-%fabled_[f]currentexp[_group]%
-%fabled_[f]requiredexp[_group]%
-%fabled_[f]requiredexpat_[level][_group]%
-%fabled_skillpoints[_group]%
-%fabled_maxskillpoints%
-```
-
----
-
-## 👤 Account Placeholders
-
-```yaml
-%fabled_accounts%
-%fabled_accountlimit%
-%fabled_currentaccount%
-%fabled_accountinfo_[id]_[Fabled Placeholder]%
-```
-
----
-
-## 📋 Variables and Flags
-
-```yaml
-%fabled_flag_[flagname]%
-%fabled_flagleft_[flagname]%
-%fabled_[f]value_[valuename]%
-```
-
----
-
-## ⚔️ Skill Placeholders
-
-```yaml
-%fabled_skilllevel_[skillname]%
-%fabled_skillmaxlevel_[skillname]%
-%fabled_skillrequiredlevel_[skillname]%
-%fabled_skilltype_[skillname]%
-%fabled_skillcost_[skillname]%
-%fabled_[f]skillmanacost_[skillname]%
-%fabled_[f]skillcooldown_[skillname]%
-%fabled_[f]skillcooldownleft_[skillname]%
-%fabled_[f]skillmessage_[skillname]%
-%fabled_skillmodeldata_[skillname]%
-%fabled_[f]skills%
-%fabled_skillsname_[slot]%
-%fabled_skillsinfo_[slot]_[Fabled Skill Placeholder]%
-%fabled_casting%
-%fabled_castingname_[slot]%
-%fabled_castinginfo_[slot]_[Fabled Skill Placeholder]%
-```
-
-> 📢 Some casting placeholders (`%fabled_casting%`, etc.) only work when using `ACTION_BAR`, `TITLE`, `SUBTITLE`, or `CHAT` casting modes in your config.yml.
-
----
-
-## ⚙️ Dynamic Editor Placeholders
-
-These are **only usable inside the Dynamic Editor** (not in PlaceholderAPI-supported plugins).
-
-```yaml
-{attr:cooldown}
-{attr:mana}
-{attr:cost}
-{req:cost}
-{attr:level}
-{req:level}
-{level}/{max}
-{type}
-{name}
-{skill_points}
-```
-
----
-
-## 🔥 Deprecated Placeholders
-
-These placeholders have been replaced and are not recommended for new setups:
-
-```yaml
-%fabled_default_currentlevel%
-%fabled_default_maxlevel%
-%fabled_default_currentmaxmana%
-%fabled_default_scurrentmaxmana%
-%fabled_default_currentmana%
-%fabled_default_scurrentmana%
-%fabled_default_currentmaxhealth%
-%fabled_default_scurrentmaxhealth%
-%fabled_default_currenthealth%
-%fabled_default_scurrenthealth%
-%fabled_default_currentmananame%
-%fabled_default_scurrentmananame%
-%fabled_default_currentgroupname%
-%fabled_default_currentclassname%
-%fabled_default_currentavailableattributepoints%
-%fabled_default_currentprefix%
-%fabled_default_scurrentprefix%
-%fabled_default_currentexp%
-%fabled_default_scurrentexp%
-%fabled_default_currentrequiredexp%
-%fabled_default_scurrentrequiredexp%
-%fabled_default_currentavailableskillpoints%
-```
-
----
-
-## 🔗 Related Pages
-
-- [[PlaceholderAPI Placeholders|placeholderapi]]
-- [[Creating Skills|creating-skills]]
-- [[Config: GUI|config-gui]]
+--- # ⚙️ Dynamic Editor Only
+{attr:cooldown} - Skill cooldown time.
+{attr:mana} - Mana required to cast skill.
+{attr:cost} - Skill points invested in skill.
+{req:cost} - Skill points needed to upgrade.
+{attr:level} - Current skill level.
+{req:level} - Required skill level.
+{level}/{max} - Current/max level display.
+{type} - Skill's type label.
+{name} - Skill's name.
+{skill_points} - Player's available skill points.
