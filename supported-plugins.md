@@ -41,6 +41,23 @@ This makes it easy to create safe zones, PvP-free regions, or training areas.
 
 > Some server owners use Fabled skills to simulate mob abilities or scaling.
 
+**Fabled Skill Example:**
+```
+Dummy:
+  Type: ZOMBIE
+  Display: 'Dummy'
+  Health: 400000000
+  Damage: 5
+  Equipment:
+    - leather_chestplate{color=BROWN} CHEST (Where to add Divinity Equipment)
+  Disguise: armorstand
+  Skills:
+  - skill{s=BasicMeleeAttack} @Target ~onAttack 0.5
+BasicMeleeAttack:
+  Skills:
+  - cancelevent
+  - command{c="class mobcast <mob.uuid> basis_melee_attack"} @Target
+```
 ---
 
 ## 👤 Citizens
