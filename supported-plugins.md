@@ -46,11 +46,6 @@ This makes it easy to create safe zones, PvP-free regions, or training areas.
 Dummy:
   Type: ZOMBIE
   Display: 'Dummy'
-  Health: 400000000
-  Damage: 5
-  Equipment:
-    - leather_chestplate{color=BROWN} CHEST (Where to add Divinity Equipment)
-  Disguise: armorstand
   Skills:
   - skill{s=BasicMeleeAttack} @Target ~onAttack 0.5
 ```
