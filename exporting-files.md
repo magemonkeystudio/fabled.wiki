@@ -16,7 +16,7 @@ Each skill or class can be saved separately:
 ### 📁 Where to Place Them:
 
 - **Skills** →  
-  `.../plugins/Fabled/dynamic/skills/`
+  `.../plugins/Fabled/dynamic/skill/`
 
 - **Classes** →  
   `.../plugins/Fabled/dynamic/class/`
