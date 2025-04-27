@@ -34,15 +34,38 @@ You must select one or more **Stat Modifiers** in the editor to apply attribute 
 
 ### Available Stat Modifiers:
 
-- `health`, `mana`, `mana-regen`
-- `move-speed`, `attack-speed`, `cooldown`, `exp`, `luck`
-- `hunger`, `hunger-heal`, `knockback-resist`
+- `health`, `mana`, `mana-regen`, `cooldown`, `exp`
+- `move-speed`, `attack-speed`
 - `armor`, `armor-toughness`
+- `melee-damage`, `melee-defense`
 - `physical-damage`, `physical-defense`
+- `projectile-damage`, `projectile-defense`
 - `skill-damage`, `skill-defense`
 - `skill-damage-<type>`, `skill-defense-<type>`
 - `defense-<damagecause>` (e.g., `defense-block_explosion`)
 - `rpgdamage-<type>` and `rpgdefense-<type>` (Divinity integration)
+- `hunger`, `hunger-heal`, `knockback-resist`, `luck`
+
+#### 1.21+ Attributes
+
+- `attack-damage`, `attack-knockback`
+- `absorption`
+- `scale`
+- `step-height`
+- `jump-strength`
+- `gravity`
+- `safe-fall-distance`, `fall-damage-multiplier`
+- `burning-time`
+- `explosion-knockback-resistance`, `water-movement-efficiency`
+- `movement-efficiency`
+- `oxygen-bonus`
+
+#### Player Only (1.21+)
+
+- `block-interaction-range`, `entity-interaction-range`
+- `block-break-speed`, `mining-efficiency`, `submerged-mining-speed`
+- `sneaking-speed`
+- `sweeping-damage-ratio`
 
 Each stat is scaled using a formula you define per attribute.
 
