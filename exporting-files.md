@@ -37,14 +37,11 @@ The **Backup All** button downloads a full bundle of your editor content:
 
 ### 📁 Where to Place Them:
 
-- `skills.yml` →  
-  `.../plugins/Fabled/dynamic`
+- `skills.yml`     → `.../plugins/Fabled/dynamic`
 
-- `classes.yml` →  
-  `.../plugins/Fabled/dynamic`
+- `classes.yml`    → `.../plugins/Fabled/dynamic`
 
-- `attributes.yml` →  
-  `.../plugins/Fabled`
+- `attributes.yml` → `.../plugins/Fabled`
 
 > ⚠️ These files are not uploaded automatically. You must transfer them to your server manually.
 
