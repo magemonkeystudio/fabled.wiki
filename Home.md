@@ -90,7 +90,7 @@ Each section below corresponds to part of `config.yml` or other YAML files in th
 - [[Commands|commands]] – List of all commands, arguments, and permissions.
 - [[Permissions|permissions]] – Permission nodes for each feature and command.
 - [[PlaceholderAPI Placeholders|placeholderapi]] – All usable placeholders for scoreboards and GUIs.
-  - [[Depricated Placeholders]]
+  - [[Deprecated Placeholders]]
 
 ---
 
