@@ -15,11 +15,9 @@ Each skill or class can be saved separately:
 
 ### 📁 Where to Place Them:
 
-- **Skills** →  
-  `.../plugins/Fabled/dynamic/skill/`
+- **Skills** → `.../plugins/Fabled/dynamic/skill/`
 
-- **Classes** →  
-  `.../plugins/Fabled/dynamic/class/`
+- **Classes** → `.../plugins/Fabled/dynamic/class/`
 
 > Files must retain their `.yml` extension and valid YAML formatting.
 
@@ -51,10 +49,7 @@ The **Backup All** button downloads a full bundle of your editor content:
 
 After placing your files:
 
-1. Restart the server **or** run:
-   ```
-   /fabled reload
-   ```
+1. Restart the server **or** run `/fabled reload`
 
 2. Your skills, classes, and attributes should now be active in-game.
 
