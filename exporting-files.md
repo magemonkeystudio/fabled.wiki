@@ -60,7 +60,7 @@ After placing your files:
 - Backup your old files before overwriting
 - Use **folders** in the editor to keep large projects organized
 - Make sure your files are saved with UTF-8 encoding and proper indentation
-- Use `/fabled debug` to verify that skills and attributes loaded correctly
+- Watch the startup log to verify that skills and attributes loaded correctly
 
 ---
 
