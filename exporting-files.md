@@ -16,10 +16,10 @@ Each skill or class can be saved separately:
 ### 📁 Where to Place Them:
 
 - **Skills** →  
-  `/plugins/Fabled/dynamic/skills/`
+  `.../plugins/Fabled/dynamic/skills/`
 
 - **Classes** →  
-  `/plugins/Fabled/dynamic/class/`
+  `.../plugins/Fabled/dynamic/class/`
 
 > Files must retain their `.yml` extension and valid YAML formatting.
 
@@ -38,13 +38,13 @@ The **Backup All** button downloads a full bundle of your editor content:
 ### 📁 Where to Place Them:
 
 - `skills.yml` →  
-  `/home/darkrise/servers/darkrise/plugins/Fabled/dynamic`
+  `.../plugins/Fabled/dynamic`
 
 - `classes.yml` →  
-  `/home/darkrise/servers/darkrise/plugins/Fabled/dynamic`
+  `.../plugins/Fabled/dynamic`
 
 - `attributes.yml` →  
-  `/home/darkrise/servers/darkrise/plugins/Fabled`
+  `.../plugins/Fabled`
 
 > ⚠️ These files are not uploaded automatically. You must transfer them to your server manually.
 
