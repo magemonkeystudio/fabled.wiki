@@ -74,7 +74,7 @@ Everything is done visually — no YAML or coding required.
 2. Place them in `/plugins/Fabled/` on your server.
 3. Run:
    ```
-   /fabled reload
+   /class reload
    ```
 
 Your content is now live.
