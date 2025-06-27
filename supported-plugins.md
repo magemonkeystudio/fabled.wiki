@@ -59,7 +59,7 @@ These plugins are not required for Fabled to run, but they unlock additional fea
 
 ### WorldGuard
 * **Description**: Allows you to protect regions on your server. Fabled uses this to restrict or allow skill usage and experience gain in specific zones, making it easy to create safe zones, PvP-free regions, or training areas.
-* **Wiki Page**: See the [[worldguard.yml]] page for configuration details.
+* **Wiki Page**: See the [[worldguard-yml]] page for configuration details.
 
 ### LibsDisguises
 * **Description**: Allows entities to be disguised as other entities. Fabled can integrate with this for transformation skills.
