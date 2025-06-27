@@ -21,7 +21,7 @@ These plugins are not required for Fabled to run, but they unlock additional fea
     ```yml
     placeholder-api: true
     ```
-* **Wiki Page**: For a full list of available placeholders, see the [[PlaceholderAPI Placeholders]] page.
+* **Wiki Page**: For a full list of available placeholders, see the [[placeholderapi]] page.
 
 ### Vault
 * **Description**: A requirement for many economy and permission plugins. Fabled uses it to hook into your server's economy for features like skill costs or attribute refunds.
