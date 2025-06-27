@@ -74,6 +74,7 @@ Each section below corresponds to part of `config.yml` or other YAML files in th
 
 - [[Targeting Types|skill-targeting]] – Describes all target types and logic.
 - [[Conditions & Mechanics|conditions-and-mechanics]] – Full list of mechanics, triggers, and conditions.
+- [[Status Effects|status-effects]] – Explains core statuses like stun, root, silence, and absorb.
 - [[Formulas & Scaling|formulas-and-scaling]] – Math expressions used in dynamic skill scaling.
 ---
 
