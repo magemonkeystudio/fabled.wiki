@@ -2,6 +2,8 @@
 
 Status Effects are temporary states that can be applied to players or mobs, altering their abilities and actions. These effects are managed by Fabled's internal flag system and can be applied through skills and mechanics.
 
+This page also covers the **Purge** and **Cleanse** mechanics, which are used to remove these effects.
+
 ---
 
 ## Positive Statuses
@@ -64,3 +66,19 @@ These statuses have unique mechanics related to skill casting.
     * Prevents launching projectiles.
     * This status is removed if the entity is stunned or silenced.
 * **Flag Keys**: `channel`, `channeling`
+
+---
+
+## Removing Status Effects
+
+Fabled provides two primary mechanics for removing status and potion effects from a target: **Cleanse** and **Purge**.
+
+### **Cleanse**
+The `cleanse` mechanic is used to remove **negative** effects from a target. [cite: 1]
+* **Removable Statuses**: By default, it can remove all negative `StatusFlag` effects, which include **Stun**, **Root**, **Disarm**, and **Silence**. [cite: 1] You can also configure it to remove only specific statuses. [cite: 1]
+* **Removable Potions**: It can remove a wide variety of negative potion effects, such as **Blindness**, **Confusion (Nausea)**, **Poison**, **Slowness**, **Weakness**, and **Wither**. [cite: 1] You can configure it to remove all default negative potions or only specific ones. [cite: 1]
+
+### **Purge**
+The `purge` mechanic is used to remove **positive** effects from a target.
+* **Removable Statuses**: By default, it can remove all positive `StatusFlag` effects, which include **Invincible** and **Absorb**. You can also configure it to remove only specific statuses.
+* **Removable Potions**: It can remove a wide variety of positive potion effects, including **Absorption**, **Resistance**, **Haste**, **Fire Resistance**, **Regeneration**, **Speed**, and **Strength**. You can configure it to remove all default positive potions or only specific ones.
