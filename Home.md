@@ -83,8 +83,8 @@ Each section below corresponds to part of `config.yml` or other YAML files in th
 - [[Commands|commands]] – List of all commands, arguments, and permissions.
 - [[Permissions|permissions]] – Permission nodes for each feature and command.
 - [[PlaceholderAPI Placeholders|placeholderapi]] – All usable placeholders for scoreboards and GUIs.
-- [[Supported Plugins|supported-plugins]] - Other plugins that can be used with Fabled, like Divinity and Mythicmobs.
-- [[Deprecated Placeholders]] - These placeholders are no longer supported and need to updated ASAP with [[PlaceholderAPI Placeholders|placeholderapi]]
+- [[Supported Plugins|supported-plugins]]
+- [[Deprecated Placeholders]]
 
 ---
 
@@ -103,3 +103,4 @@ Each section below corresponds to part of `config.yml` or other YAML files in th
 ## 🌟 Extras
 
 - [[Example Classes & Skills|example-classes]] – Sample content to inspire your design.
+- [[Wiki Roadmap|wiki-roadmap]] – Our guide to enhancing the wiki in the future.
