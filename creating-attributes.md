@@ -107,23 +107,47 @@ Attributes can scale parts of a skill by modifying specific **Mechanic**, **Targ
 <Component>-<Key>: 'formula'
 ```
 
-#### Examples:
+### Formula Examples & Techniques
 
-- `Damage-value: 'a * 0.02 + 1 * v'`  
-  → Damage increases 2% per attribute point.
+This section shows various ways to scale skill component values. In these formulas, `v` is the component's base value from the skill's level, and `a` is the attribute value.
 
-- `Particle Projectile-amount: 'a * 0.5 + v'`  
-  → Fires more particles based on attribute.
+---
 
-#### Conditional Targeting:
-Apply formulas only when certain metadata is present:
+#### Basic Scaling Examples
 
-```
-Damage-value: 'a*0.05+1*v:icon-key=fireball|a*0.02+1*v'
-```
+**Adding a Flat Bonus to a Base Value**
+This is the most common way to scale a value. It takes the skill's base value (`v`) and adds a flat bonus calculated from your attribute points.
 
-- 5% increase for `icon-key=fireball`
-- 2% increase for all other cases
+    Damage-value: 'a*0.02+1*v'
+
+**Scaling a Value from Zero**
+If a component has no base value (e.g., `value: 0`), you can scale it purely off an attribute. This example fires more projectiles based on the attribute level.
+
+    Particle Projectile-amount: 'a*0.5+v'
+
+**True Percentage Scaling (Recommended)**
+When you want a true percentage-based increase, this is the correct format. The following increases the base value `v` by 2.5% per attribute point.
+
+    Damage-value: 'v*(1+a*0.025)'
+
+---
+
+#### Conditional Scaling Examples
+
+You can apply different formulas based on a component's metadata (like its `icon-key`). This allows a single attribute to affect different skills in different ways.
+
+**Single Condition (If... Then)**
+This formula applies a flat bonus *only if* the skill component has the `icon-key` of `example`. Other skills are unaffected by the attribute.
+
+    Damage-value: 'a*0.05+1*v:icon-key=example'
+
+**Multiple Conditions (If... Else)**
+This applies one bonus if the condition is met, and a different, default bonus otherwise. The format is `'<formula_1>:<condition_1>|<default_formula>'`.
+
+    Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'
+
+-   **If `icon-key` is `example`**: The formula `a*0.05+1*v` is used.
+-   **Otherwise**: The default formula `a*0.02+1*v` is used.
 
 ---
 
