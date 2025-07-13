@@ -107,43 +107,45 @@ Attributes can scale parts of a skill by modifying specific **Mechanic**, **Targ
 <Component>-<Key>: 'formula'
 ```
 
-### Formula Examples & Techniques
+### Basic Formula Examples
 
-This section shows various ways to scale skill component values. In these formulas, `v` is the component's value from the skill's current level, and `a` is the attribute value.
+This section shows common ways to scale skill component values. In these formulas, `v` is the component's value from the skill's current level, and `a` is the attribute value.
 
 ---
 
-#### Basic Scaling Examples
+#### Increase by Flat Damage
 
-**Adding a Flat Bonus**
-This is the most common scaling method. It takes the skill's current value (`v`) and adds a flat bonus calculated from your attribute points (`a`). This can apply to any component, such as damage, projectiles, or duration.
+This method takes the skill's current value (`v`) and adds a flat bonus calculated from your attribute points (`a`).
 
-* *Example 1: Increasing Damage*
-    
-        Damage-value: 'a*0.02+1*v'
-    
-* *Example 2: Increasing Projectile Count*
-    
-        Particle Projectile-amount: 'a*0.5+v'
+    Damage-value: 'a*0.02+1*v'
 
-**True Percentage Scaling (Recommended)**
-When you want a true percentage-based increase relative to the skill's value, this is the correct format. The following formula increases the base value `v` by 2.5% per attribute point.
+#### Increase by a Percentage
+
+To apply a true percentage-based increase relative to the skill's value, this is the recommended format. This example increases the base value `v` by 2.5% per attribute point.
 
     Damage-value: 'v*(1+a*0.025)'
 
+#### Increase Projectile Count
+
+This applies the same flat bonus logic to a different component. It's useful for things like projectile counts, duration, or range.
+
+    Particle Projectile-amount: 'a*0.5+v'
+
 ---
 
-#### Conditional Scaling Examples
+### Conditional Scaling
 
-You can apply different formulas based on a component's metadata (like its `icon-key`). This allows a single attribute to affect different skills in different ways.
+You can apply different formulas based on a component's metadata (like its `icon-key`), allowing a single attribute to affect skills differently.
 
-**Single Condition (If... Then)**
+#### Single Condition (If... Then)
+
 This formula applies a flat bonus *only if* the skill component has the `icon-key` of `example`. Other skills are unaffected by the attribute.
 
     Damage-value: 'a*0.05+1*v:icon-key=example'
 
-**Multiple Conditions (If... Else)**
-This applies one bonus if the condition is met, and a different, default bonus otherwise. The format is `'<formula_1>:<condition_1>|<default_formula>'`.
+#### Multiple Conditions (If... Else)
+
+This applies one bonus if the condition is met and a different, default bonus otherwise. The format is `'<formula_1>:<condition_1>|<default_formula>'`.
 
     Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'
 
