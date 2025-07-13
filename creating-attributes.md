@@ -109,24 +109,25 @@ Attributes can scale parts of a skill by modifying specific **Mechanic**, **Targ
 
 ### Formula Examples & Techniques
 
-This section shows various ways to scale skill component values. In these formulas, `v` is the component's base value from the skill's level, and `a` is the attribute value.
+This section shows various ways to scale skill component values. In these formulas, `v` is the component's value from the skill's current level, and `a` is the attribute value.
 
 ---
 
 #### Basic Scaling Examples
 
-**Adding a Flat Bonus to a Base Value**
-This is the most common way to scale a value. It takes the skill's base value (`v`) and adds a flat bonus calculated from your attribute points.
+**Adding a Flat Bonus**
+This is the most common scaling method. It takes the skill's current value (`v`) and adds a flat bonus calculated from your attribute points (`a`). This can apply to any component, such as damage, projectiles, or duration.
 
-    Damage-value: 'a*0.02+1*v'
-
-**Scaling a Value from Zero**
-If a component has no base value (e.g., `value: 0`), you can scale it purely off an attribute. This example fires more projectiles based on the attribute level.
-
-    Particle Projectile-amount: 'a*0.5+v'
+* *Example 1: Increasing Damage*
+    
+        Damage-value: 'a*0.02+1*v'
+    
+* *Example 2: Increasing Projectile Count*
+    
+        Particle Projectile-amount: 'a*0.5+v'
 
 **True Percentage Scaling (Recommended)**
-When you want a true percentage-based increase, this is the correct format. The following increases the base value `v` by 2.5% per attribute point.
+When you want a true percentage-based increase relative to the skill's value, this is the correct format. The following formula increases the base value `v` by 2.5% per attribute point.
 
     Damage-value: 'v*(1+a*0.025)'
 
@@ -150,6 +151,8 @@ This applies one bonus if the condition is met, and a different, default bonus o
 -   **Otherwise**: The default formula `a*0.02+1*v` is used.
 
 ---
+
+For more advanced techniques and a full list of available mathematical functions, see the [[Formulas & Scaling|formulas-and-scaling]] page.
 
 ## ✍️ Formula Variables
 
