@@ -19,6 +19,7 @@ Fabled uses a variety of permissions to control access to features for both play
 | Permission | Description | Default |
 |------------|-------------|---------|
 | `fabled.level` | Allows setting or modifying levels and experience. | ❌ op |
+| `fabled.exp.booster.<percentageAmount>` | Give experience boost by percentage amount. | ❌ op |
 | `fabled.points` | Allows setting skill points. | ❌ op |
 | `fabled.attrib` | Allows setting attribute points. | ❌ op |
 | `fabled.reload` | Allows reloading Fabled's config files. | ❌ op |
