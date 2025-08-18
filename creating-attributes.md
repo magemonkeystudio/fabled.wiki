@@ -113,7 +113,7 @@ This section shows common ways to scale skill component values. In these formula
 
 ---
 
-== Dynamic Settings ==
+### Dynamic Settings
 Attributes can modify the settings for dynamic skills. They are organized by their category (Mechanic, Target, or Condition) and have the following format:
 
 `<componentName>-<valueKey>: '<formula>'`
@@ -134,19 +134,16 @@ You can add multiple statements as well to target different groups. This example
 
 `Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'`
 
-== Formulas ==
-For details on how formulas work, see this page:
+---
 
-[[Formula Details|_SkillAPI Formulas]]
-
-== Formula Examples ==
-=== Flat Change ===
+### Formula Examples
+#### Flat Change
 
 `a*<num>+v`
 
 where <num>is the amount to change by per attribute point
 
-=== Percentage Change ===
+#### Percentage Change
 
 `v(a*<num>+1)`
 where <num> is the pertentage as a decimal (e.g. 0.01 for 1%)
