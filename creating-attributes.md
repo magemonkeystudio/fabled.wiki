@@ -140,12 +140,12 @@ You can add multiple statements as well to target different groups. This example
 #### Flat Change
 
 `a*<num>+v`
-where `<num>` is the amount to change by per attribute point
+where <num>is the amount to change by per attribute point
 
 #### Percentage Change
 
 `v(a*<num>+1)`
-where `<num>` is the pertentage as a decimal (e.g. 0.01 for 1%)
+where <num>is the pertentage as a decimal (e.g. 0.01 for 1%)
 
 ---
 
