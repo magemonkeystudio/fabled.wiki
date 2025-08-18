@@ -104,7 +104,7 @@ Attributes can scale parts of a skill by modifying specific **Mechanic**, **Targ
 ### Format:
 
 ```
-<Component>-<Key>: 'formula'
+<componentName>-<valueKey>: '<formula>''
 ```
 
 ### Basic Formula Examples
@@ -113,44 +113,42 @@ This section shows common ways to scale skill component values. In these formula
 
 ---
 
-#### Increase by Flat Damage
+== Dynamic Settings ==
+Attributes can modify the settings for dynamic skills. They are organized by their category (Mechanic, Target, or Condition) and have the following format:
 
-This method takes the skill's current value (`v`) and adds a flat bonus calculated from your attribute points (`a`).
+{{{<componentName>-<valueKey>: '<formula>'}}}
 
-    Damage-value: 'a*0.02+1*v'
+An example which raises damage by 2% per attribute point:
 
-#### Increase by a Percentage
+{{{Damage-value: 'a*0.02+1*v'}}}
 
-To apply a true percentage-based increase relative to the skill's value, this is the recommended format. This example increases the base value `v` by 2.5% per attribute point.
+And another which causes more particle projectiles to be fired out:
 
-    Damage-value: 'v*(1+a*0.025)'
+{{{Particle Projectile-amount: 'a*0.5+v'}}}
 
-#### Increase Projectile Count
+You can add conditions to affect certain samples as well. Here's an example that only changes damage when the component has an Icon Key set to "example":
 
-This applies the same flat bonus logic to a different component. It's useful for things like projectile counts, duration, or range.
+{{{Damage-value: 'a*0.05+1*v:icon-key=example'}}}
 
-    Particle Projectile-amount: 'a*0.5+v'
+You can add multiple statements as well to target different groups. This example increases damage by 5% if the Icon Key is "example", and 2% for all other skills:
 
----
+{{{Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'}}}
 
-### Conditional Scaling
+== Formulas ==
+For details on how formulas work, see this page:
 
-You can apply different formulas based on a component's metadata (like its `icon-key`), allowing a single attribute to affect skills differently.
+[[Formula Details|_SkillAPI Formulas]]
 
-#### Single Condition (If... Then)
+== Formula Examples ==
+=== Flat Change ===
 
-This formula applies a flat bonus *only if* the skill component has the `icon-key` of `example`. Other skills are unaffected by the attribute.
+{{{a*<num>+v}}}
+where <num>is the amount to change by per attribute point
 
-    Damage-value: 'a*0.05+1*v:icon-key=example'
+=== Percentage Change ===
 
-#### Multiple Conditions (If... Else)
-
-This applies one bonus if the condition is met and a different, default bonus otherwise. The format is `'<formula_1>:<condition_1>|<default_formula>'`.
-
-    Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'
-
--   **If `icon-key` is `example`**: The formula `a*0.05+1*v` is used.
--   **Otherwise**: The default formula `a*0.02+1*v` is used.
+{{{v(a*<num>+1)}}}
+where <num> is the pertentage as a decimal (e.g. 0.01 for 1%)
 
 ---
 
