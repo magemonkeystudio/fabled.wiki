@@ -116,23 +116,23 @@ This section shows common ways to scale skill component values. In these formula
 == Dynamic Settings ==
 Attributes can modify the settings for dynamic skills. They are organized by their category (Mechanic, Target, or Condition) and have the following format:
 
-{{{<componentName>-<valueKey>: '<formula>'}}}
+`<componentName>-<valueKey>: '<formula>'`
 
 An example which raises damage by 2% per attribute point:
 
-{{{Damage-value: 'a*0.02+1*v'}}}
+`Damage-value: 'a*0.02+1*v'`
 
 And another which causes more particle projectiles to be fired out:
 
-{{{Particle Projectile-amount: 'a*0.5+v'}}}
+`Particle Projectile-amount: 'a*0.5+v'`
 
 You can add conditions to affect certain samples as well. Here's an example that only changes damage when the component has an Icon Key set to "example":
 
-{{{Damage-value: 'a*0.05+1*v:icon-key=example'}}}
+`Damage-value: 'a*0.05+1*v:icon-key=example'`
 
 You can add multiple statements as well to target different groups. This example increases damage by 5% if the Icon Key is "example", and 2% for all other skills:
 
-{{{Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'}}}
+`Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'`
 
 == Formulas ==
 For details on how formulas work, see this page:
@@ -142,12 +142,13 @@ For details on how formulas work, see this page:
 == Formula Examples ==
 === Flat Change ===
 
-{{{a*<num>+v}}}
+`a*<num>+v`
+
 where <num>is the amount to change by per attribute point
 
 === Percentage Change ===
 
-{{{v(a*<num>+1)}}}
+`v(a*<num>+1)`
 where <num> is the pertentage as a decimal (e.g. 0.01 for 1%)
 
 ---
