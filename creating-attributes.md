@@ -139,12 +139,12 @@ You can add multiple statements as well to target different groups. This example
 ### Formula Examples
 #### Flat Change
 
-`a*&lt;num&gt;+v`
+`a*<num>+v`
 where &lt;num&gt; is the amount to change by per attribute point
 
 #### Percentage Change
 
-`v(a*&lt;num&gt;+1)`
+`v(a*<num>+1)`
 where &lt;num&gt; is the pertentage as a decimal (e.g. 0.01 for 1%)
 
 ---
