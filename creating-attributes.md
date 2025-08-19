@@ -104,7 +104,7 @@ Attributes can scale parts of a skill by modifying specific **Mechanic**, **Targ
 ### Format:
 
 ```
-<componentName>-<valueKey>: '<formula>''
+<componentName>-<valueKey>: '<formula>'
 ```
 
 ### Basic Formula Examples
