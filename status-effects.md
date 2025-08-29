@@ -52,6 +52,9 @@ Negative statuses hinder an entity's ability to perform actions, such as moving,
     * Interrupts any active channeling.
 * **Flag Key**: `silence`
 
+### **Curse**
+* **Effect**: Cuauses the player to take damage instead of being healed. This does not work on mobs.
+
 ---
 
 ## Neutral / Special Statuses
