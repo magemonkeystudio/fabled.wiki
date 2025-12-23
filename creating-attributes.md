@@ -38,6 +38,7 @@ You must select one or more **Stat Modifiers** in the editor to apply attribute 
 | :--- | :--- |
 | `health` | Modifies the player's maximum health. |
 | `mana` | Modifies the player's maximum mana. |
+| `mana-cost` | Modifies the mana cost of which the player casts a skill. |
 | `mana-regen` | Modifies the rate at which the player regenerates mana. |
 | `cooldown` | Reduces the cooldown time for skills. A value of `0.1` represents a 10% reduction. |
 | `exp` | Increases the amount of class experience gained from all sources. |
