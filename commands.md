@@ -7,7 +7,7 @@ Fabled provides a comprehensive set of commands. Below is the full list based on
 ## 🎮 Player Commands
 
 | Command | Description |
-|--------|-------------|
+| -------- | ------------- |
 | `/class` | Root command for class system. |
 | `/class bind <skill>` | Binds a skill to your item. |
 | `/class cast <skill>` | Casts a skill manually. |
@@ -30,6 +30,7 @@ Fabled provides a comprehensive set of commands. Below is the full list based on
 | `/class help <page>` | Shows help message. |
 
 Depending on your config:
+
 - `/class switch <class>` — If `one-per-class` is enabled.
 - `/class acc <accountId>` — If `one-per-class` is disabled.
 - `/class backup` — If using SQL storage.
@@ -43,13 +44,13 @@ Depending on your config:
 | `/class forceaccount <player> <accountId>` | Force change a player's active account. |
 | `/class forceattr <player> [attr] [amount]` | Force refund or assign attributes. |
 | `/class forcecast <player> <skill> [level]` | Forces a player to cast a skill. |
-| `/class forcepoints <add|set> [player] <amount> [group]` | Change skill points. |
+| `/class forcepoints <add\|set> [player] <amount> [group]` | Change skill points. |
 | `/class mobcast <mob_uuid> <skill> [level]` | Makes a mob cast a skill. |
 | `/class forceprofess <player> <class> [-s]` | Forces a class onto a player. |
-| `/class forcereset <player> [account]` | Fully resets a player’s account. |
-| `/class forceskill <player> <up|down|reset> <skill>` | Adjusts a skill’s level for a player. |
+| `/class forcereset <player> [account]` | Fully resets a player's account. |
+| `/class forceskill <player> <up\|down\|reset> <skill>` | Adjusts a skill's level for a player. |
 | `/class changeclass <player> <group> <class>` | Swaps a player's class. |
-| `/class exp [player] <add|remove|set> <amount> [group] [-s]` | Modify player exp. |
+| `/class exp [player] <add\|remove\|set> <amount> [group] [-s]` | Modify player exp. |
 
 ---
 
