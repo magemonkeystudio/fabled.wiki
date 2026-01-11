@@ -190,7 +190,7 @@ When you’re finished configuring the attribute:
    ```
 4. Reload with:
    ```
-   /fabled reload
+   /class reload
    ```
 
 ---

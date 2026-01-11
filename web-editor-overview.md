@@ -30,7 +30,7 @@ The web editor is organized with:
   - 💾 **Save** — Save the current item locally
   - ☁️ **Save to Server** — Upload the current item to the trusted server
   - 📤 **Upload All to Server** — Push all YAML to the server
-  - 🔁 **Reload Fabled** — Run `/fabled reload` remotely
+  - 🔁 **Reload Fabled** — Run `/class reload` remotely
   - ⚙️ **Settings** — Opens the settings modal
 
 ---
@@ -109,7 +109,7 @@ Once exported:
 2. Place them in your server’s `plugins/Fabled/` folder.
 3. Run:
    ```
-   /fabled reload
+   /class reload
    ```
 
 ---

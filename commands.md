@@ -40,7 +40,7 @@ Depending on your config:
 ## 🛠 Console / Admin / Force Commands
 
 | Command | Description |
-|---------|-------------|
+| ------- | ----------- |
 | `/class forceaccount <player> <accountId>` | Force change a player's active account. |
 | `/class forceattr <player> [attr] [amount]` | Force refund or assign attributes. |
 | `/class forcecast <player> <skill> [level]` | Forces a player to cast a skill. |
@@ -57,7 +57,7 @@ Depending on your config:
 ## 🧪 Combo & Testing
 
 | Command | Description |
-|---------|-------------|
+| ------- | ----------- |
 | `/combo <skill> <clicks>` | Assigns a combo pattern to a skill. |
 | `/skill cast <skill>` | Directly casts a skill. |
 | `/skill castas <player> <skill>` | Forces another player to cast. |

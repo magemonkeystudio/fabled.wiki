@@ -23,7 +23,7 @@ You can launch it from:
 
 > 🌐 [https://fabled.travja.dev](https://fabled.travja.dev)
 
-Use `/fabled backup` or manually upload your exported `.yml` files from the editor to your server.
+Use `/class backup` or manually upload your exported `.yml` files from the editor to your server.
 
 ---
 
@@ -126,7 +126,7 @@ Yes. You can show values like `{level}`, `{mana}`, or `{attr:strength}` in score
 Use:
 
 ```
-/fabled reload
+/class reload
 ```
 
 Or restart your server. Be sure to save changes in the Web Editor and upload them to the correct folder before reloading.

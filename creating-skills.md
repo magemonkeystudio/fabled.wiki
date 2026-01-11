@@ -78,13 +78,15 @@ Once you're done:
 - Use the 💾 **Save** button to export just this skill.
 - Or use the 📤 **Upload All to Server** to export all entries.
 - Skill files are saved in:
-  ```
+
+  ```txt
   /plugins/Fabled/skills.yml
   ```
 
 Reload the plugin with:
-```
-/fabled reload
+
+```txt
+/class reload
 ```
 
 ---
@@ -94,7 +96,6 @@ Reload the plugin with:
 - Equip the class that includes this skill.
 - Open your skill bar or skill GUI to bind it.
 - Cast using your server's configured casting mode.
-- Use `/fabled debug` to help test visual effects and values.
 
 ---
 

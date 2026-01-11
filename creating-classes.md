@@ -123,7 +123,7 @@ Class files are saved in:
 
 Reload the plugin using:
 ```
-/fabled reload
+/class reload
 ```
 
 ---
